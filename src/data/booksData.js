@@ -1,3 +1,13 @@
+export const ALL_KEYWORDS = [
+  '불확실성·확률',
+  '인센티브',
+  '시스템 역설',
+  '현장 지식',
+  '적응적 설계·장인정신',
+  '에너지·문명 거시사',
+  '역발상·지적 독립성',
+];
+
 export const CURATOR_POOL = [
   {
     "id": "munger",
@@ -134,6 +144,7 @@ export const KOREAN_BOOKS_DB = [
     "publisher": "반니",
     "year": 2016,
     "status": "출간됨",
+    "priority": "일반",
     "goodreadsRating": 4.24,
     "shelves": [
       "history",
@@ -160,6 +171,7 @@ export const KOREAN_BOOKS_DB = [
     "publisher": "더퀘스트",
     "year": 2013,
     "status": "출간됨",
+    "priority": "일반",
     "goodreadsRating": 4.05,
     "shelves": [
       "probability",
@@ -186,6 +198,7 @@ export const KOREAN_BOOKS_DB = [
     "publisher": "부키",
     "year": 2008,
     "status": "출간됨",
+    "priority": "일반",
     "goodreadsRating": 3.98,
     "shelves": [
       "management",
@@ -213,6 +226,7 @@ export const KOREAN_BOOKS_DB = [
     "publisher": "폴리테이아",
     "year": 2015,
     "status": "출간됨",
+    "priority": "일반",
     "goodreadsRating": 4.31,
     "shelves": [
       "economics",
@@ -240,6 +254,7 @@ export const KOREAN_BOOKS_DB = [
     "publisher": "한국경제신문i",
     "year": 2010,
     "status": "출간됨",
+    "priority": "일반",
     "goodreadsRating": 4.02,
     "shelves": [
       "business",
@@ -266,6 +281,7 @@ export const KOREAN_BOOKS_DB = [
     "publisher": "알에이치코리아",
     "year": 2013,
     "status": "절판/희귀",
+    "priority": "일반",
     "goodreadsRating": 4.31,
     "shelves": [
       "systems-thinking",
@@ -294,6 +310,7 @@ export const KOREAN_BOOKS_DB = [
     "publisher": "와이즈베리",
     "year": 2013,
     "status": "출간됨",
+    "priority": "일반",
     "goodreadsRating": 4.11,
     "shelves": [
       "philosophy",
@@ -322,6 +339,7 @@ export const KOREAN_BOOKS_DB = [
     "publisher": "중앙북스",
     "year": 2011,
     "status": "출간됨",
+    "priority": "일반",
     "goodreadsRating": 4.09,
     "shelves": [
       "probability",
@@ -349,6 +367,7 @@ export const KOREAN_BOOKS_DB = [
     "publisher": "김영사",
     "year": 2018,
     "status": "출간됨",
+    "priority": "일반",
     "goodreadsRating": 4.18,
     "shelves": [
       "psychology",
@@ -376,6 +395,7 @@ export const KOREAN_BOOKS_DB = [
     "publisher": "페이지2북스",
     "year": 2024,
     "status": "출간됨",
+    "priority": "일반",
     "goodreadsRating": 4.46,
     "shelves": [
       "mental-models",
@@ -405,6 +425,7 @@ export const KOREAN_BOOKS_DB = [
     "publisher": "리더스북",
     "year": 2009,
     "status": "출간됨",
+    "priority": "일반",
     "goodreadsRating": 3.84,
     "shelves": [
       "behavioral-economics",
@@ -431,6 +452,7 @@ export const KOREAN_BOOKS_DB = [
     "publisher": "웅진지식하우스",
     "year": 2006,
     "status": "출간됨",
+    "priority": "일반",
     "goodreadsRating": 4.0,
     "shelves": [
       "economics",
@@ -458,6 +480,7 @@ export const KOREAN_BOOKS_DB = [
     "publisher": "에코리브르",
     "year": 2012,
     "status": "절판/희귀",
+    "priority": "일반",
     "goodreadsRating": 4.12,
     "shelves": [
       "economics",
@@ -484,6 +507,7 @@ export const KOREAN_BOOKS_DB = [
     "publisher": "김영사",
     "year": 2015,
     "status": "출간됨",
+    "priority": "일반",
     "goodreadsRating": 4.35,
     "shelves": [
       "history",
@@ -510,6 +534,7 @@ export const KOREAN_BOOKS_DB = [
     "publisher": "창비",
     "year": 2021,
     "status": "출간됨",
+    "priority": "일반",
     "goodreadsRating": 4.19,
     "shelves": [
       "energy",
@@ -536,6 +561,7 @@ export const KOREAN_BOOKS_DB = [
     "publisher": "김영사",
     "year": 2018,
     "status": "출간됨",
+    "priority": "일반",
     "goodreadsRating": 4.04,
     "shelves": [
       "complexity",
@@ -563,6 +589,7 @@ export const KOREAN_BOOKS_DB = [
     "publisher": "21세기북스",
     "year": 2010,
     "status": "출간됨",
+    "priority": "일반",
     "goodreadsRating": 3.95,
     "shelves": [
       "sociology",
@@ -588,6 +615,7 @@ export const KOREAN_BOOKS_DB = [
     "publisher": "인사이트",
     "year": 2020,
     "status": "출간됨",
+    "priority": "일반",
     "goodreadsRating": 4.34,
     "shelves": [
       "product-management",
@@ -614,6 +642,7 @@ export const KOREAN_BOOKS_DB = [
     "publisher": "부키",
     "year": 2010,
     "status": "출간됨",
+    "priority": "일반",
     "goodreadsRating": 4.1,
     "shelves": [
       "medicine",
@@ -643,6 +672,7 @@ export const KOREAN_BOOKS_DB = [
     "publisher": "한빛비즈",
     "year": 2018,
     "status": "출간됨",
+    "priority": "일반",
     "goodreadsRating": 4.09,
     "shelves": [
       "business",
@@ -670,6 +700,7 @@ export const KOREAN_BOOKS_DB = [
     "publisher": "시공사",
     "year": 2012,
     "status": "출간됨",
+    "priority": "일반",
     "goodreadsRating": 4.13,
     "shelves": [
       "economics",
@@ -697,6 +728,7 @@ export const KOREAN_BOOKS_DB = [
     "publisher": "동아엠앤비",
     "year": 2024,
     "status": "출간됨",
+    "priority": "일반",
     "goodreadsRating": 4.21,
     "shelves": [
       "philosophy",
@@ -724,6 +756,7 @@ export const KOREAN_BOOKS_DB = [
     "publisher": "동녘사이언스",
     "year": 2008,
     "status": "출간됨",
+    "priority": "일반",
     "goodreadsRating": 3.96,
     "shelves": [
       "probability",
@@ -750,6 +783,7 @@ export const KOREAN_BOOKS_DB = [
     "publisher": "비즈니스북스",
     "year": 2019,
     "status": "출간됨",
+    "priority": "일반",
     "goodreadsRating": 4.17,
     "shelves": [
       "philosophy",
@@ -778,6 +812,7 @@ export const KOREAN_BOOKS_DB = [
     "publisher": "청림출판",
     "year": 2016,
     "status": "출간됨",
+    "priority": "일반",
     "goodreadsRating": 4.16,
     "shelves": [
       "psychology",
@@ -804,6 +839,7 @@ export const KOREAN_BOOKS_DB = [
     "publisher": "김영사",
     "year": 2021,
     "status": "출간됨",
+    "priority": "일반",
     "goodreadsRating": 3.85,
     "shelves": [
       "psychology",
@@ -830,6 +866,7 @@ export const KOREAN_BOOKS_DB = [
     "publisher": "청림출판",
     "year": 2017,
     "status": "출간됨",
+    "priority": "일반",
     "goodreadsRating": 4.14,
     "shelves": [
       "computer-science",
@@ -856,6 +893,7 @@ export const KOREAN_BOOKS_DB = [
     "publisher": "까치",
     "year": 2009,
     "status": "출간됨",
+    "priority": "일반",
     "goodreadsRating": 4.07,
     "shelves": [
       "mathematics",
@@ -881,6 +919,7 @@ export const KOREAN_BOOKS_DB = [
     "publisher": "시공사",
     "year": 2005,
     "status": "출간됨",
+    "priority": "일반",
     "goodreadsRating": 4.05,
     "shelves": [
       "history",
@@ -907,6 +946,7 @@ export const KOREAN_BOOKS_DB = [
     "publisher": "더퀘스트",
     "year": 2025,
     "status": "출간됨",
+    "priority": "일반",
     "goodreadsRating": 4.01,
     "shelves": [
       "probability",
@@ -933,6 +973,7 @@ export const KOREAN_BOOKS_DB = [
     "publisher": "비즈니스북스",
     "year": 2019,
     "status": "출간됨",
+    "priority": "일반",
     "goodreadsRating": 4.03,
     "shelves": [
       "decision-making",
@@ -959,6 +1000,7 @@ export const KOREAN_BOOKS_DB = [
     "publisher": "알에이치코리아",
     "year": 2023,
     "status": "출간됨",
+    "priority": "일반",
     "goodreadsRating": 3.99,
     "shelves": [
       "decision-making",
@@ -985,6 +1027,7 @@ export const KOREAN_BOOKS_DB = [
     "publisher": "웅진지식하우스",
     "year": 2016,
     "status": "출간됨",
+    "priority": "일반",
     "goodreadsRating": 4.13,
     "shelves": [
       "economics",
@@ -1011,6 +1054,7 @@ export const KOREAN_BOOKS_DB = [
     "publisher": "21세기북스",
     "year": 2013,
     "status": "출간됨",
+    "priority": "일반",
     "goodreadsRating": 4.21,
     "shelves": [
       "psychology",
@@ -1036,6 +1080,7 @@ export const KOREAN_BOOKS_DB = [
     "publisher": "세종의서재",
     "year": 2010,
     "status": "절판/희귀",
+    "priority": "일반",
     "goodreadsRating": 4.08,
     "shelves": [
       "psychology",
@@ -1062,6 +1107,7 @@ export const KOREAN_BOOKS_DB = [
     "publisher": "더퀘스트",
     "year": 2018,
     "status": "출간됨",
+    "priority": "일반",
     "goodreadsRating": 3.92,
     "shelves": [
       "data-science",
@@ -1087,6 +1133,7 @@ export const KOREAN_BOOKS_DB = [
     "publisher": "웅진지식하우스",
     "year": 2020,
     "status": "출간됨",
+    "priority": "일반",
     "goodreadsRating": 4.15,
     "shelves": [
       "statistics",
@@ -1111,6 +1158,7 @@ export const KOREAN_BOOKS_DB = [
     "publisher": "창해",
     "year": 2005,
     "status": "절판/희귀",
+    "priority": "일반",
     "goodreadsRating": 3.88,
     "shelves": [
       "history",
@@ -1136,6 +1184,7 @@ export const KOREAN_BOOKS_DB = [
     "publisher": "비즈니스북스",
     "year": 2009,
     "status": "출간됨",
+    "priority": "일반",
     "goodreadsRating": 4.04,
     "shelves": [
       "finance",
@@ -1162,6 +1211,7 @@ export const KOREAN_BOOKS_DB = [
     "publisher": "인플루엔셜",
     "year": 2021,
     "status": "출간됨",
+    "priority": "일반",
     "goodreadsRating": 4.3,
     "shelves": [
       "finance",
@@ -1188,6 +1238,7 @@ export const KOREAN_BOOKS_DB = [
     "publisher": "서삼독",
     "year": 2024,
     "status": "출간됨",
+    "priority": "일반",
     "goodreadsRating": 4.12,
     "shelves": [
       "history",
@@ -1214,6 +1265,7 @@ export const KOREAN_BOOKS_DB = [
     "publisher": "비즈니스북스",
     "year": 2013,
     "status": "출간됨",
+    "priority": "일반",
     "goodreadsRating": 4.28,
     "shelves": [
       "investing",
@@ -1240,6 +1292,7 @@ export const KOREAN_BOOKS_DB = [
     "publisher": "비즈니스북스",
     "year": 2019,
     "status": "출간됨",
+    "priority": "일반",
     "goodreadsRating": 4.19,
     "shelves": [
       "investing",
@@ -1265,6 +1318,7 @@ export const KOREAN_BOOKS_DB = [
     "publisher": "국일증권경제연구소",
     "year": 2018,
     "status": "출간됨",
+    "priority": "일반",
     "goodreadsRating": 4.24,
     "shelves": [
       "investing",
@@ -1290,6 +1344,7 @@ export const KOREAN_BOOKS_DB = [
     "publisher": "에프엔미디어",
     "year": 2018,
     "status": "출간됨",
+    "priority": "일반",
     "goodreadsRating": 4.38,
     "shelves": [
       "investing",
@@ -1316,6 +1371,7 @@ export const KOREAN_BOOKS_DB = [
     "publisher": "자유기업원",
     "year": 2006,
     "status": "출간됨",
+    "priority": "일반",
     "goodreadsRating": 4.18,
     "shelves": [
       "economics",
@@ -1342,6 +1398,7 @@ export const KOREAN_BOOKS_DB = [
     "publisher": "자유기업원",
     "year": 2006,
     "status": "출간됨",
+    "priority": "일반",
     "goodreadsRating": 4.15,
     "shelves": [
       "economics",
@@ -1369,6 +1426,7 @@ export const KOREAN_BOOKS_DB = [
     "publisher": "자유기업원",
     "year": 2010,
     "status": "절판/희귀",
+    "priority": "일반",
     "goodreadsRating": 4.06,
     "shelves": [
       "philosophy",
@@ -1394,6 +1452,7 @@ export const KOREAN_BOOKS_DB = [
     "publisher": "비봉출판사",
     "year": 2007,
     "status": "출간됨",
+    "priority": "일반",
     "goodreadsRating": 3.94,
     "shelves": [
       "economics",
@@ -1420,6 +1479,7 @@ export const KOREAN_BOOKS_DB = [
     "publisher": "비봉출판사",
     "year": 2009,
     "status": "출간됨",
+    "priority": "일반",
     "goodreadsRating": 4.09,
     "shelves": [
       "philosophy",
@@ -1445,6 +1505,7 @@ export const KOREAN_BOOKS_DB = [
     "publisher": "김영사",
     "year": 2009,
     "status": "출간됨",
+    "priority": "일반",
     "goodreadsRating": 4.02,
     "shelves": [
       "economics",
@@ -1470,6 +1531,7 @@ export const KOREAN_BOOKS_DB = [
     "publisher": "한국경제신문i",
     "year": 2014,
     "status": "출간됨",
+    "priority": "일반",
     "goodreadsRating": 4.05,
     "shelves": [
       "economics",
@@ -1495,6 +1557,7 @@ export const KOREAN_BOOKS_DB = [
     "publisher": "리버티",
     "year": 2016,
     "status": "출간됨",
+    "priority": "일반",
     "goodreadsRating": 4.26,
     "shelves": [
       "economics",
@@ -1522,6 +1585,7 @@ export const KOREAN_BOOKS_DB = [
     "publisher": "웅진지식하우스",
     "year": 2011,
     "status": "출간됨",
+    "priority": "일반",
     "goodreadsRating": 4.13,
     "shelves": [
       "economics",
@@ -1547,6 +1611,7 @@ export const KOREAN_BOOKS_DB = [
     "publisher": "한국경제신문i",
     "year": 2014,
     "status": "출간됨",
+    "priority": "일반",
     "goodreadsRating": 4.18,
     "shelves": [
       "business",
@@ -1575,6 +1640,7 @@ export const KOREAN_BOOKS_DB = [
     "publisher": "한국경제신문i",
     "year": 2014,
     "status": "출간됨",
+    "priority": "일반",
     "goodreadsRating": 4.22,
     "shelves": [
       "business",
@@ -1601,6 +1667,7 @@ export const KOREAN_BOOKS_DB = [
     "publisher": "세종서적",
     "year": 2009,
     "status": "출간됨",
+    "priority": "일반",
     "goodreadsRating": 4.05,
     "shelves": [
       "business",
@@ -1627,6 +1694,7 @@ export const KOREAN_BOOKS_DB = [
     "publisher": "김영사",
     "year": 2002,
     "status": "출간됨",
+    "priority": "일반",
     "goodreadsRating": 4.1,
     "shelves": [
       "business",
@@ -1652,6 +1720,7 @@ export const KOREAN_BOOKS_DB = [
     "publisher": "쌤앤파커스",
     "year": 2015,
     "status": "출간됨",
+    "priority": "일반",
     "goodreadsRating": 4.01,
     "shelves": [
       "business",
@@ -1679,6 +1748,7 @@ export const KOREAN_BOOKS_DB = [
     "publisher": "에프엔미디어",
     "year": 2016,
     "status": "출간됨",
+    "priority": "일반",
     "goodreadsRating": 4.29,
     "shelves": [
       "business",
@@ -1705,6 +1775,7 @@ export const KOREAN_BOOKS_DB = [
     "publisher": "사회평론",
     "year": 2016,
     "status": "출간됨",
+    "priority": "일반",
     "goodreadsRating": 4.48,
     "shelves": [
       "biography",
@@ -1731,6 +1802,7 @@ export const KOREAN_BOOKS_DB = [
     "publisher": "21세기북스",
     "year": 2023,
     "status": "출간됨",
+    "priority": "일반",
     "goodreadsRating": 4.32,
     "shelves": [
       "biography",
@@ -1758,6 +1830,7 @@ export const KOREAN_BOOKS_DB = [
     "publisher": "21세기북스",
     "year": 2014,
     "status": "출간됨",
+    "priority": "일반",
     "goodreadsRating": 4.19,
     "shelves": [
       "business",
@@ -1784,6 +1857,7 @@ export const KOREAN_BOOKS_DB = [
     "publisher": "한국경제신문i",
     "year": 2014,
     "status": "출간됨",
+    "priority": "일반",
     "goodreadsRating": 3.91,
     "shelves": [
       "business",
@@ -1810,6 +1884,7 @@ export const KOREAN_BOOKS_DB = [
     "publisher": "부키",
     "year": 2019,
     "status": "출간됨",
+    "priority": "일반",
     "goodreadsRating": 3.94,
     "shelves": [
       "business",
@@ -1835,6 +1910,7 @@ export const KOREAN_BOOKS_DB = [
     "publisher": "인사이트",
     "year": 2014,
     "status": "출간됨",
+    "priority": "일반",
     "goodreadsRating": 4.18,
     "shelves": [
       "software",
@@ -1860,6 +1936,7 @@ export const KOREAN_BOOKS_DB = [
     "publisher": "인사이트",
     "year": 2015,
     "status": "출간됨",
+    "priority": "일반",
     "goodreadsRating": 4.05,
     "shelves": [
       "software",
@@ -1886,6 +1963,7 @@ export const KOREAN_BOOKS_DB = [
     "publisher": "인사이트",
     "year": 2022,
     "status": "출간됨",
+    "priority": "일반",
     "goodreadsRating": 4.33,
     "shelves": [
       "software",
@@ -1911,6 +1989,7 @@ export const KOREAN_BOOKS_DB = [
     "publisher": "문학사상",
     "year": 2005,
     "status": "출간됨",
+    "priority": "일반",
     "goodreadsRating": 4.05,
     "shelves": [
       "history",
@@ -1936,6 +2015,7 @@ export const KOREAN_BOOKS_DB = [
     "publisher": "김영사",
     "year": 2010,
     "status": "출간됨",
+    "priority": "일반",
     "goodreadsRating": 3.94,
     "shelves": [
       "history",
@@ -1961,6 +2041,7 @@ export const KOREAN_BOOKS_DB = [
     "publisher": "글항아리",
     "year": 2014,
     "status": "출간됨",
+    "priority": "일반",
     "goodreadsRating": 4.16,
     "shelves": [
       "history",
@@ -1986,6 +2067,7 @@ export const KOREAN_BOOKS_DB = [
     "publisher": "반니",
     "year": 2016,
     "status": "출간됨",
+    "priority": "일반",
     "goodreadsRating": 4.1,
     "shelves": [
       "history",
@@ -2011,6 +2093,7 @@ export const KOREAN_BOOKS_DB = [
     "publisher": "김영사",
     "year": 2023,
     "status": "출간됨",
+    "priority": "일반",
     "goodreadsRating": 4.01,
     "shelves": [
       "science",
@@ -2037,6 +2120,7 @@ export const KOREAN_BOOKS_DB = [
     "publisher": "다산사이언스",
     "year": 2021,
     "status": "출간됨",
+    "priority": "일반",
     "goodreadsRating": 3.97,
     "shelves": [
       "science",
@@ -2063,6 +2147,7 @@ export const KOREAN_BOOKS_DB = [
     "publisher": "창비",
     "year": 2012,
     "status": "출간됨",
+    "priority": "일반",
     "goodreadsRating": 3.89,
     "shelves": [
       "energy",
@@ -2088,6 +2173,7 @@ export const KOREAN_BOOKS_DB = [
     "publisher": "김영사",
     "year": 2019,
     "status": "출간됨",
+    "priority": "일반",
     "goodreadsRating": 4.36,
     "shelves": [
       "nonfiction",
@@ -2114,6 +2200,7 @@ export const KOREAN_BOOKS_DB = [
     "publisher": "비즈니스북스",
     "year": 2013,
     "status": "출간됨",
+    "priority": "일반",
     "goodreadsRating": 4.08,
     "shelves": [
       "technology",
@@ -2140,6 +2227,7 @@ export const KOREAN_BOOKS_DB = [
     "publisher": "김영사",
     "year": 2011,
     "status": "출간됨",
+    "priority": "일반",
     "goodreadsRating": 4.11,
     "shelves": [
       "history",
@@ -2166,6 +2254,7 @@ export const KOREAN_BOOKS_DB = [
     "publisher": "웅진지식하우스",
     "year": 2021,
     "status": "출간됨",
+    "priority": "일반",
     "goodreadsRating": 4.05,
     "shelves": [
       "science",
@@ -2192,6 +2281,7 @@ export const KOREAN_BOOKS_DB = [
     "publisher": "을유문화사",
     "year": 2018,
     "status": "출간됨",
+    "priority": "일반",
     "goodreadsRating": 4.16,
     "shelves": [
       "science",
@@ -2217,6 +2307,7 @@ export const KOREAN_BOOKS_DB = [
     "publisher": "에코리브르",
     "year": 2013,
     "status": "출간됨",
+    "priority": "일반",
     "goodreadsRating": 4.25,
     "shelves": [
       "systems-thinking",
@@ -2243,6 +2334,7 @@ export const KOREAN_BOOKS_DB = [
     "publisher": "동아시아",
     "year": 2013,
     "status": "출간됨",
+    "priority": "일반",
     "goodreadsRating": 4.04,
     "shelves": [
       "science",
@@ -2269,6 +2361,7 @@ export const KOREAN_BOOKS_DB = [
     "publisher": "동아시아",
     "year": 2017,
     "status": "출간됨",
+    "priority": "일반",
     "goodreadsRating": 4.08,
     "shelves": [
       "science",
@@ -2295,6 +2388,7 @@ export const KOREAN_BOOKS_DB = [
     "publisher": "세종연구원",
     "year": 2015,
     "status": "출간됨",
+    "priority": "일반",
     "goodreadsRating": 3.86,
     "shelves": [
       "science",
@@ -2320,6 +2414,7 @@ export const KOREAN_BOOKS_DB = [
     "publisher": "더퀘스트",
     "year": 2015,
     "status": "출간됨",
+    "priority": "일반",
     "goodreadsRating": 4.19,
     "shelves": [
       "science",
@@ -2345,6 +2440,7 @@ export const KOREAN_BOOKS_DB = [
     "publisher": "지호",
     "year": 2008,
     "status": "절판/희귀",
+    "priority": "일반",
     "goodreadsRating": 4.03,
     "shelves": [
       "engineering",
@@ -2372,6 +2468,7 @@ export const KOREAN_BOOKS_DB = [
     "publisher": "안그라픽스",
     "year": 2007,
     "status": "출간됨",
+    "priority": "일반",
     "goodreadsRating": 4.12,
     "shelves": [
       "design",
@@ -2397,6 +2494,7 @@ export const KOREAN_BOOKS_DB = [
     "publisher": "학지사",
     "year": 2016,
     "status": "출간됨",
+    "priority": "일반",
     "goodreadsRating": 4.15,
     "shelves": [
       "design",
@@ -2423,6 +2521,7 @@ export const KOREAN_BOOKS_DB = [
     "publisher": "에코의서재",
     "year": 2007,
     "status": "출간됨",
+    "priority": "일반",
     "goodreadsRating": 4.14,
     "shelves": [
       "creativity",
@@ -2449,6 +2548,7 @@ export const KOREAN_BOOKS_DB = [
     "publisher": "비즈니스북스",
     "year": 2020,
     "status": "출간됨",
+    "priority": "일반",
     "goodreadsRating": 4.02,
     "shelves": [
       "mental-models",
@@ -2475,6 +2575,7 @@ export const KOREAN_BOOKS_DB = [
     "publisher": "문학과지성사",
     "year": 2016,
     "status": "출간됨",
+    "priority": "일반",
     "goodreadsRating": 3.92,
     "shelves": [
       "philosophy",
@@ -2499,6 +2600,7 @@ export const KOREAN_BOOKS_DB = [
     "publisher": "숲",
     "year": 2015,
     "status": "출간됨",
+    "priority": "일반",
     "goodreadsRating": 4.24,
     "shelves": [
       "philosophy",
@@ -2525,6 +2627,7 @@ export const KOREAN_BOOKS_DB = [
     "publisher": "숲",
     "year": 2012,
     "status": "출간됨",
+    "priority": "일반",
     "goodreadsRating": 4.27,
     "shelves": [
       "philosophy",
@@ -2550,6 +2653,7 @@ export const KOREAN_BOOKS_DB = [
     "publisher": "숲",
     "year": 2017,
     "status": "출간됨",
+    "priority": "일반",
     "goodreadsRating": 4.21,
     "shelves": [
       "philosophy",
@@ -2573,6 +2677,7 @@ export const KOREAN_BOOKS_DB = [
     "publisher": "동서문화사",
     "year": 2014,
     "status": "출간됨",
+    "priority": "일반",
     "goodreadsRating": 4.18,
     "shelves": [
       "philosophy",
@@ -2598,6 +2703,7 @@ export const KOREAN_BOOKS_DB = [
     "publisher": "책세상",
     "year": 2005,
     "status": "출간됨",
+    "priority": "일반",
     "goodreadsRating": 4.11,
     "shelves": [
       "philosophy",
@@ -2624,6 +2730,7 @@ export const KOREAN_BOOKS_DB = [
     "publisher": "동서문화사",
     "year": 2016,
     "status": "출간됨",
+    "priority": "일반",
     "goodreadsRating": 4.03,
     "shelves": [
       "history",
@@ -2649,6 +2756,7 @@ export const KOREAN_BOOKS_DB = [
     "publisher": "한길사",
     "year": 1995,
     "status": "출간됨",
+    "priority": "일반",
     "goodreadsRating": 4.15,
     "shelves": [
       "history",
@@ -2676,6 +2784,7 @@ export const KOREAN_BOOKS_DB = [
     "publisher": "글항아리",
     "year": 2013,
     "status": "출간됨",
+    "priority": "일반",
     "goodreadsRating": 4.26,
     "shelves": [
       "strategy",
@@ -2703,6 +2812,7 @@ export const KOREAN_BOOKS_DB = [
     "publisher": "와이즈베리",
     "year": 2014,
     "status": "출간됨",
+    "priority": "일반",
     "goodreadsRating": 4.25,
     "shelves": [
       "business",
