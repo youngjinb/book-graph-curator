@@ -632,3 +632,6 @@ export default function BookGraphCurator() {
           </div>
         </div>
       )}
+    </div>
+  );
+}
