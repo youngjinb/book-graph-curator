@@ -12,6 +12,8 @@ import {
   Filter,
   Compass,
   RotateCcw,
+  Eye,
+  EyeOff,
 } from 'lucide-react';
 import { CURATOR_POOL, MASTER_BOOKS_DB, PRESETS } from './data/booksData';
 
@@ -38,6 +40,7 @@ export default function BookGraphCurator() {
   const [keywordModes, setKeywordModes] = useState({}); // 'boost' | 'exclude'
   const [statusFilter, setStatusFilter] = useState('ALL');
   const [activeBook, setActiveBook] = useState(null);
+  const [showFocusTags, setShowFocusTags] = useState(true);
 
   const visibleBooksPool = useMemo(() => {
     return MASTER_BOOKS_DB.filter((b) => b.hasKoreanEdition !== false);
@@ -262,10 +265,22 @@ export default function BookGraphCurator() {
             </div>
 
             <div className="mt-4">
-              <div className="mb-2 flex items-center justify-between">
+              <div className="mb-2 flex items-center justify-between gap-2">
                 <span className="text-xs font-semibold text-stone-700">
                   인물 풀 ({selectedCurators.length}명 선택 / 전체 {CURATOR_POOL.length}명)
                 </span>
+                <button
+                  type="button"
+                  onClick={() => setShowFocusTags((prev) => !prev)}
+                  className={`inline-flex items-center gap-1 rounded-lg border px-2 py-1 text-[11px] font-medium transition ${
+                    showFocusTags
+                      ? 'border-amber-300 bg-amber-50 text-amber-900'
+                      : 'border-stone-200 bg-stone-50 text-stone-500 hover:bg-stone-100'
+                  }`}
+                >
+                  {showFocusTags ? <Eye className="h-3 w-3" /> : <EyeOff className="h-3 w-3" />}
+                  {showFocusTags ? '고유 태그 포함' : '고유 태그 미포함'}
+                </button>
               </div>
               <div className="flex flex-wrap gap-2">
                 {CURATOR_POOL.map((curator) => {
@@ -287,28 +302,29 @@ export default function BookGraphCurator() {
                 })}
               </div>
 
-              {activeCuratorObjs.some((c) => Array.isArray(c.focusTags) && c.focusTags.length > 0) && (
-                <div className="mt-3 rounded-xl bg-amber-50/70 border border-amber-200/80 p-3 text-xs">
-                  <div className="font-semibold text-amber-900 mb-1.5">선택 인물 고유 관점 태그 (선택)</div>
-                  <div className="space-y-1">
-                    {activeCuratorObjs
-                      .filter((c) => Array.isArray(c.focusTags) && c.focusTags.length > 0)
-                      .map((c) => (
-                        <div key={c.id} className="flex flex-wrap items-center gap-1">
-                          <span className="font-medium text-stone-700 mr-1">{c.name}:</span>
-                          {c.focusTags.map((ft) => (
-                            <span
-                              key={ft}
-                              className="rounded-md bg-amber-100 px-2 py-0.5 text-[11px] font-medium text-amber-900"
-                            >
-                              #{ft}
-                            </span>
-                          ))}
-                        </div>
-                      ))}
+              {showFocusTags &&
+                activeCuratorObjs.some((c) => Array.isArray(c.focusTags) && c.focusTags.length > 0) && (
+                  <div className="mt-3 rounded-xl bg-amber-50/70 border border-amber-200/80 p-3 text-xs">
+                    <div className="font-semibold text-amber-900 mb-1.5">선택 인물 고유 관점 태그 (선택)</div>
+                    <div className="space-y-1">
+                      {activeCuratorObjs
+                        .filter((c) => Array.isArray(c.focusTags) && c.focusTags.length > 0)
+                        .map((c) => (
+                          <div key={c.id} className="flex flex-wrap items-center gap-1">
+                            <span className="font-medium text-stone-700 mr-1">{c.name}:</span>
+                            {c.focusTags.map((ft) => (
+                              <span
+                                key={ft}
+                                className="rounded-md bg-amber-100 px-2 py-0.5 text-[11px] font-medium text-amber-900"
+                              >
+                                #{ft}
+                              </span>
+                            ))}
+                          </div>
+                        ))}
+                    </div>
                   </div>
-                </div>
-              )}
+                )}
             </div>
 
             <div className="mt-5">
@@ -472,7 +488,8 @@ export default function BookGraphCurator() {
                           #{kw}
                         </span>
                       ))}
-                      {Array.isArray(book.focusTags) &&
+                      {showFocusTags &&
+                        Array.isArray(book.focusTags) &&
                         book.focusTags.map((ft) => (
                           <span
                             key={ft}
@@ -529,7 +546,7 @@ export default function BookGraphCurator() {
               <p className="mt-4 text-sm leading-relaxed text-stone-700">{activeBook.reason}</p>
             )}
 
-            {Array.isArray(activeBook.focusTags) && activeBook.focusTags.length > 0 && (
+            {showFocusTags && Array.isArray(activeBook.focusTags) && activeBook.focusTags.length > 0 && (
               <div className="mt-4">
                 <div className="text-xs font-semibold text-stone-500">고유 관점 태그 (선택)</div>
                 <div className="mt-1.5 flex flex-wrap gap-1.5">
