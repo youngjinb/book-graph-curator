@@ -1,6 +1,5 @@
 import React, { useMemo, useState } from 'react';
 import {
-  BookOpen,
   Search,
   Sparkles,
   Tag,
@@ -214,21 +213,6 @@ const KOREAN_BOOKS_DB = [
     reason: '작품 구상과 현장 제작 과정에서 겪은 고민, 손의 감각과 시대 인식을 담은 에세이집입니다.',
     excerpt: '지금 이 시대에 무엇을 그려야 하는지는 책상 위보다 현장에서 더 선명해진다.',
   },
-  {
-    id: 'kr-8',
-    title: '가디언스 오브 더 코먼즈 (공유지의 비극 관련 국내 논집·해설)',
-    author: '개릿 하딘 맥락 큐레이션 노트',
-    translator: '호라이즌프레스 편집부',
-    publisher: '호라이즌프레스 (기획 아카이브)',
-    year: 2025,
-    status: '호라이즌프레스 출간작·예정작',
-    goodreadsRating: 4.29,
-    shelves: ['systems-thinking', 'ecology', 'critical-thinking'],
-    keywords: ['시스템 역설', '불확실성·확률', '인센티브'],
-    curators: ['munger', 'taleb', 'sowell', 'silver'],
-    reason: '문해력·수리력·시스템 연쇄 효과를 따져 허술한 주장과 과잉 개입을 걸러내는 사고 틀을 다룹니다.',
-    excerpt: '복잡한 시스템에서는 결코 한 가지만 건드릴 수 없다.',
-  },
 ];
 
 const PRESETS = [
@@ -255,16 +239,20 @@ const PRESETS = [
 const STATUS_BADGE = {
   '출간됨': 'bg-emerald-50 text-emerald-700 border-emerald-200',
   '절판/희귀': 'bg-amber-50 text-amber-800 border-amber-200',
-  '호라이즌프레스 출간작·예정작': 'bg-indigo-50 text-indigo-700 border-indigo-200',
 };
 
 export default function BookGraphCurator() {
-  const [selectedCurators, setSelectedCurators] = useState(['munger', 'taleb']);
-  const [selectedAnchors, setSelectedAnchors] = useState(['anchor-thinking-fast-slow']);
+  const [selectedCurators, setSelectedCurators] = useState([]);
+  const [selectedAnchors, setSelectedAnchors] = useState([]);
   const [customQuery, setCustomQuery] = useState('');
   const [keywordModes, setKeywordModes] = useState({}); // 'boost' | 'exclude'
   const [statusFilter, setStatusFilter] = useState('ALL');
   const [activeBook, setActiveBook] = useState(null);
+
+  const hasAnySelection =
+    selectedCurators.length > 0 ||
+    selectedAnchors.length > 0 ||
+    customQuery.trim().length > 0;
 
   const toggleCurator = (id) => {
     setSelectedCurators((prev) =>
@@ -332,6 +320,8 @@ export default function BookGraphCurator() {
   }, [selectedCurators, selectedAnchors, customQuery]);
 
   const rankedBooks = useMemo(() => {
+    if (!hasAnySelection) return [];
+
     const excluded = Object.entries(keywordModes)
       .filter(([, mode]) => mode === 'exclude')
       .map(([kw]) => kw);
@@ -361,22 +351,20 @@ export default function BookGraphCurator() {
           });
         }
 
-        const score =
-          curatorMatches * 3.0 +
-          keywordMatches * 1.5 +
-          boostBonus +
-          queryBonus +
-          (book.goodreadsRating - 3.8) * 1.2;
+        const relevancePoints = curatorMatches * 3.0 + keywordMatches * 1.5 + boostBonus + queryBonus;
+        const score = relevancePoints > 0 ? relevancePoints + (book.goodreadsRating - 3.8) * 1.2 : 0;
 
         return {
           ...book,
           curatorMatches,
           keywordMatches,
+          relevancePoints,
           score,
         };
       })
+      .filter((book) => book.relevancePoints > 0)
       .sort((a, b) => b.score - a.score);
-  }, [selectedCurators, extractedKeywords, keywordModes, statusFilter, customQuery]);
+  }, [hasAnySelection, selectedCurators, extractedKeywords, keywordModes, statusFilter, customQuery]);
 
   const applyPreset = (preset) => {
     setSelectedCurators(preset.curators);
@@ -569,7 +557,7 @@ export default function BookGraphCurator() {
 
             <div className="flex flex-wrap items-center gap-1.5">
               <Filter className="mr-1 h-3.5 w-3.5 text-stone-400" />
-              {['ALL', '출간됨', '절판/희귀', '호라이즌프레스 출간작·예정작'].map((st) => (
+              {['ALL', '출간됨', '절판/희귀'].map((st) => (
                 <button
                   key={st}
                   onClick={() => setStatusFilter(st)}
@@ -585,56 +573,73 @@ export default function BookGraphCurator() {
             </div>
           </div>
 
-          <div className="space-y-3">
-            {rankedBooks.map((book) => (
-              <article
-                key={book.id}
-                onClick={() => setActiveBook(book)}
-                className="cursor-pointer rounded-2xl border border-stone-200 bg-white p-5 shadow-sm transition hover:border-stone-400"
-              >
-                <div className="flex flex-wrap items-start justify-between gap-2">
-                  <div>
-                    <div className="flex flex-wrap items-center gap-2">
-                      <h3 className="text-base font-bold text-stone-900">{book.title}</h3>
-                      <span
-                        className={`rounded-full border px-2.5 py-0.5 text-[11px] font-medium ${
-                          STATUS_BADGE[book.status] || 'bg-stone-100 text-stone-700'
-                        }`}
-                      >
-                        {book.status}
+          {!hasAnySelection ? (
+            <div className="rounded-2xl border border-dashed border-stone-300 bg-white/70 px-6 py-12 text-center">
+              <p className="text-sm font-medium text-stone-600">
+                왼쪽 STEP 01에서 인물이나 기준 도서를 선택하거나 관심 주제를 입력해 보세요.
+              </p>
+              <p className="mt-1 text-xs text-stone-400">
+                선택한 시드의 사고 키워드와 일치하는 한국 도서만 이곳에 나타납니다.
+              </p>
+            </div>
+          ) : rankedBooks.length === 0 ? (
+            <div className="rounded-2xl border border-stone-200 bg-white px-6 py-10 text-center">
+              <p className="text-sm font-medium text-stone-600">
+                현재 선택한 조건과 필터에 일치하는 도서가 없습니다.
+              </p>
+            </div>
+          ) : (
+            <div className="space-y-3">
+              {rankedBooks.map((book) => (
+                <article
+                  key={book.id}
+                  onClick={() => setActiveBook(book)}
+                  className="cursor-pointer rounded-2xl border border-stone-200 bg-white p-5 shadow-sm transition hover:border-stone-400"
+                >
+                  <div className="flex flex-wrap items-start justify-between gap-2">
+                    <div>
+                      <div className="flex flex-wrap items-center gap-2">
+                        <h3 className="text-base font-bold text-stone-900">{book.title}</h3>
+                        <span
+                          className={`rounded-full border px-2.5 py-0.5 text-[11px] font-medium ${
+                            STATUS_BADGE[book.status] || 'bg-stone-100 text-stone-700'
+                          }`}
+                        >
+                          {book.status}
+                        </span>
+                      </div>
+                      <p className="mt-0.5 text-xs text-stone-500">
+                        {book.author} · {book.publisher} ({book.year}) · Goodreads ★ {book.goodreadsRating}
+                      </p>
+                    </div>
+                    <div className="text-right">
+                      <span className="inline-block rounded-lg bg-stone-100 px-2.5 py-1 text-xs font-bold text-stone-800">
+                        매칭 {book.score.toFixed(1)}
                       </span>
                     </div>
-                    <p className="mt-0.5 text-xs text-stone-500">
-                      {book.author} · {book.publisher} ({book.year}) · Goodreads ★ {book.goodreadsRating}
-                    </p>
                   </div>
-                  <div className="text-right">
-                    <span className="inline-block rounded-lg bg-stone-100 px-2.5 py-1 text-xs font-bold text-stone-800">
-                      매칭 {book.score.toFixed(1)}
+
+                  <p className="mt-3 text-sm leading-relaxed text-stone-700">{book.reason}</p>
+
+                  <div className="mt-3 flex flex-wrap items-center justify-between gap-2">
+                    <div className="flex flex-wrap gap-1.5">
+                      {book.keywords.map((kw) => (
+                        <span
+                          key={kw}
+                          className="rounded-md bg-stone-100 px-2 py-0.5 text-[11px] font-medium text-stone-700"
+                        >
+                          #{kw}
+                        </span>
+                      ))}
+                    </div>
+                    <span className="inline-flex items-center gap-1 text-xs font-medium text-stone-500">
+                      상세 보기 <ExternalLink className="h-3 w-3" />
                     </span>
                   </div>
-                </div>
-
-                <p className="mt-3 text-sm leading-relaxed text-stone-700">{book.reason}</p>
-
-                <div className="mt-3 flex flex-wrap items-center justify-between gap-2">
-                  <div className="flex flex-wrap gap-1.5">
-                    {book.keywords.map((kw) => (
-                      <span
-                        key={kw}
-                        className="rounded-md bg-stone-100 px-2 py-0.5 text-[11px] font-medium text-stone-700"
-                      >
-                        #{kw}
-                      </span>
-                    ))}
-                  </div>
-                  <span className="inline-flex items-center gap-1 text-xs font-medium text-stone-500">
-                    상세 보기 <ExternalLink className="h-3 w-3" />
-                  </span>
-                </div>
-              </article>
-            ))}
-          </div>
+                </article>
+              ))}
+            </div>
+          )}
         </section>
       </main>
 
