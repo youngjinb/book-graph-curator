@@ -17,99 +17,23 @@ import {
 } from 'lucide-react';
 import {
   CURATOR_POOL as INITIAL_CURATORS,
-  KOREAN_BOOKS_DB as INITIAL_BOOKS,
+  MASTER_BOOKS_DB as INITIAL_BOOKS,
   PRESETS,
 } from './data/booksData';
+import {
+  extractDistinctiveAnchorBooks,
+  extractKeywordsFromSeeds,
+  matchAndRouteBooks,
+} from './utils/matchingEngine';
 import EditorialWorkbench from './EditorialWorkbench';
 
-const STORAGE_BOOKS_KEY = 'bgc_editorial_books_v6';
-const STORAGE_CURATORS_KEY = 'bgc_editorial_curators_v6';
+const STORAGE_BOOKS_KEY = 'bgc_master_books_v8_250';
+const STORAGE_CURATORS_KEY = 'bgc_master_curators_v8_250';
 
 const STATUS_BADGE = {
   '출간됨': 'bg-emerald-50 text-emerald-700 border-emerald-200',
   '절판/희귀': 'bg-amber-50 text-amber-800 border-amber-200',
 };
-
-const AUTHOR_NAME_TO_CURATOR_ID = {
-  '찰리 멍거': 'munger',
-  '나심 니콜라스 탈레브': 'taleb',
-  '나심 탈레브': 'taleb',
-  '제이슨 프라이드': 'fried',
-  '제프 베조스': 'bezos',
-  '토머스 소웰': 'sowell',
-  '네이트 실버': 'silver',
-  '필 로젠츠바이크': 'rosenzweig',
-  '이언 모리스': 'morris',
-  '나발 라비칸트': 'naval',
-  '일론 머스크': 'musk',
-  '존 콜리슨': 'collison',
-};
-
-function isBookWrittenBySelectedCurator(book, selectedCurators) {
-  if (selectedCurators.length === 0) return false;
-  const normalized = book.author.split('·')[0].trim();
-  const matchedCuratorId =
-    AUTHOR_NAME_TO_CURATOR_ID[normalized] || AUTHOR_NAME_TO_CURATOR_ID[book.author.trim()];
-  return Boolean(matchedCuratorId && selectedCurators.includes(matchedCuratorId));
-}
-
-function extractDistinctiveAnchorBooks(books, count = 5, offset = 0) {
-  const total = books.length;
-  if (total === 0) return [];
-
-  const scored = books
-    .filter((b) => b.status === '출간됨' && b.keywords.length >= 2)
-    .map((candidate) => {
-      const overlappingBooks = books.filter(
-        (other) =>
-          other.id !== candidate.id &&
-          other.keywords.some((kw) => candidate.keywords.includes(kw))
-      ).length;
-      const overlapRatio = overlappingBooks / Math.max(1, total - 1);
-      const selectivityScore = Math.max(0, 1 - Math.abs(overlapRatio - 0.38) * 2.2);
-      const keywordBreadth = Math.min(1, candidate.keywords.length / 3);
-      const curatorBridge = Math.min(1, candidate.curators.length / 4);
-      const qualityBonus = Math.max(0, (candidate.goodreadsRating - 3.9) * 0.5);
-
-      const anchorScore =
-        selectivityScore * 4.0 +
-        curatorBridge * 2.5 +
-        keywordBreadth * 2.0 +
-        qualityBonus;
-
-      return {
-        ...candidate,
-        overlapRatio,
-        anchorScore,
-      };
-    })
-    .sort((a, b) => b.anchorScore - a.anchorScore);
-
-  const pool = scored.slice(0, Math.max(count * 3, 15));
-  if (pool.length === 0) return [];
-  const rotated = [...pool.slice(offset % pool.length), ...pool.slice(0, offset % pool.length)];
-
-  const picked = [];
-  const usedPrimaryKeywords = new Set();
-
-  for (const book of rotated) {
-    if (picked.length >= count) break;
-    const primaryKw = book.keywords[0];
-    if (!usedPrimaryKeywords.has(primaryKw)) {
-      picked.push(book);
-      usedPrimaryKeywords.add(primaryKw);
-    }
-  }
-
-  for (const book of rotated) {
-    if (picked.length >= count) break;
-    if (!picked.some((p) => p.id === book.id)) {
-      picked.push(book);
-    }
-  }
-
-  return picked;
-}
 
 export default function BookGraphCurator() {
   const [isEditorialMode, setIsEditorialMode] = useState(() => {
@@ -180,12 +104,6 @@ export default function BookGraphCurator() {
     setIsEditorialMode(false);
   };
 
-  // Public books exclude internal '미출간 검토' items
-  const publicBooks = useMemo(
-    () => books.filter((b) => b.status !== '미출간 검토'),
-    [books]
-  );
-
   const [selectedCurators, setSelectedCurators] = useState([]);
   const [selectedAnchors, setSelectedAnchors] = useState([]);
   const [customQuery, setCustomQuery] = useState('');
@@ -195,9 +113,14 @@ export default function BookGraphCurator() {
   const [anchorRotation, setAnchorRotation] = useState(0);
   const [activeBook, setActiveBook] = useState(null);
 
+  const koreanBooksCount = useMemo(
+    () => books.filter((b) => b.hasKoreanEdition).length,
+    [books]
+  );
+
   const dynamicAnchorBooks = useMemo(
-    () => extractDistinctiveAnchorBooks(publicBooks, 5, anchorRotation),
-    [publicBooks, anchorRotation]
+    () => extractDistinctiveAnchorBooks(books, 5, anchorRotation),
+    [books, anchorRotation]
   );
 
   const hasAnySelection =
@@ -225,122 +148,33 @@ export default function BookGraphCurator() {
     });
   };
 
-  const extractedKeywords = useMemo(() => {
-    const counts = {};
-    selectedCurators.forEach((cid) => {
-      const c = curators.find((x) => x.id === cid);
-      c?.keywords.forEach((kw) => {
-        counts[kw] = (counts[kw] || 0) + 1;
-      });
-    });
-    selectedAnchors.forEach((aid) => {
-      const a = publicBooks.find((x) => x.id === aid);
-      a?.keywords.forEach((kw) => {
-        counts[kw] = (counts[kw] || 0) + 1;
-      });
-    });
-
-    if (customQuery.trim()) {
-      const q = customQuery.toLowerCase();
-      if (q.includes('확률') || q.includes('통계') || q.includes('불확실') || q.includes('리스크')) {
-        counts['불확실성·확률'] = (counts['불확실성·확률'] || 0) + 1;
-      }
-      if (q.includes('시스템') || q.includes('복잡') || q.includes('연쇄')) {
-        counts['시스템 역설'] = (counts['시스템 역설'] || 0) + 1;
-      }
-      if (q.includes('인센티브') || q.includes('제도') || q.includes('관료')) {
-        counts['인센티브'] = (counts['인센티브'] || 0) + 1;
-      }
-      if (q.includes('현장') || q.includes('실무') || q.includes('비전')) {
-        counts['현장 지식'] = (counts['현장 지식'] || 0) + 1;
-      }
-      if (q.includes('설계') || q.includes('장인') || q.includes('단순') || q.includes('작은')) {
-        counts['적응적 설계·장인정신'] = (counts['적응적 설계·장인정신'] || 0) + 1;
-      }
-      if (q.includes('역사') || q.includes('문명') || q.includes('에너지')) {
-        counts['에너지·문명 거시사'] = (counts['에너지·문명 거시사'] || 0) + 1;
-      }
-      if (q.includes('역발상') || q.includes('독립') || q.includes('편향')) {
-        counts['역발상·지적 독립성'] = (counts['역발상·지적 독립성'] || 0) + 1;
-      }
-    }
-
-    return Object.entries(counts)
-      .sort((a, b) => b[1] - a[1])
-      .map(([keyword, count]) => ({ keyword, count }));
-  }, [selectedCurators, selectedAnchors, customQuery, curators, publicBooks]);
+  const extractedKeywords = useMemo(
+    () =>
+      extractKeywordsFromSeeds({
+        selectedCurators,
+        selectedAnchors,
+        customQuery,
+        curators,
+        books,
+      }),
+    [selectedCurators, selectedAnchors, customQuery, curators, books]
+  );
 
   const rankedBooks = useMemo(() => {
-    if (!hasAnySelection) return [];
+    const { publicMatches } = matchAndRouteBooks({
+      books,
+      selectedCurators,
+      selectedAnchors,
+      extractedKeywords,
+      keywordModes,
+      customQuery,
+      excludeOwnBooks,
+    });
 
-    const excluded = Object.entries(keywordModes)
-      .filter(([, mode]) => mode === 'exclude')
-      .map(([kw]) => kw);
-
-    const boosted = Object.entries(keywordModes)
-      .filter(([, mode]) => mode === 'boost')
-      .map(([kw]) => kw);
-
-    const activeKeywords = extractedKeywords.map((ek) => ek.keyword);
-    const queryTerms = customQuery.trim()
-      ? customQuery.toLowerCase().split(/\s+/).filter(Boolean)
-      : [];
-
-    const maxPossiblePoints = Math.max(
-      1,
-      selectedCurators.length * 3.0 +
-        activeKeywords.length * 1.5 +
-        boosted.length * 2.2 +
-        queryTerms.length * 1.5
-    );
-
-    return publicBooks
-      .filter((book) => {
-        if (selectedAnchors.includes(book.id)) return false;
-        if (statusFilter !== 'ALL' && book.status !== statusFilter) return false;
-        if (excluded.some((ex) => book.keywords.includes(ex))) return false;
-        if (excludeOwnBooks && isBookWrittenBySelectedCurator(book, selectedCurators)) return false;
-        return true;
-      })
-      .map((book) => {
-        const curatorMatches = book.curators.filter((c) => selectedCurators.includes(c)).length;
-        const keywordMatches = book.keywords.filter((k) => activeKeywords.includes(k)).length;
-        const boostBonus = book.keywords.filter((k) => boosted.includes(k)).length * 2.2;
-
-        let queryBonus = 0;
-        if (queryTerms.length > 0) {
-          const haystack = `${book.title} ${book.author} ${book.reason} ${book.keywords.join(' ')} ${book.shelves.join(' ')}`.toLowerCase();
-          queryTerms.forEach((t) => {
-            if (haystack.includes(t)) queryBonus += 1.5;
-          });
-        }
-
-        const relevancePoints = curatorMatches * 3.0 + keywordMatches * 1.5 + boostBonus + queryBonus;
-        const matchPercent =
-          relevancePoints > 0
-            ? Math.min(100, Math.round((relevancePoints / maxPossiblePoints) * 100))
-            : 0;
-        const tieBreaker =
-          relevancePoints > 0 ? relevancePoints + (book.goodreadsRating - 3.8) * 0.2 : 0;
-
-        const overlapSummaryParts = [];
-        if (curatorMatches > 0) overlapSummaryParts.push(`인물 ${curatorMatches}`);
-        if (keywordMatches > 0) overlapSummaryParts.push(`키워드 ${keywordMatches}`);
-
-        return {
-          ...book,
-          curatorMatches,
-          keywordMatches,
-          relevancePoints,
-          matchPercent,
-          tieBreaker,
-          overlapSummary: overlapSummaryParts.join(' · ') || '검색어 일치',
-        };
-      })
-      .filter((book) => book.relevancePoints > 0)
-      .sort((a, b) => b.tieBreaker - a.tieBreaker);
+    if (statusFilter === 'ALL') return publicMatches;
+    return publicMatches.filter((b) => b.status === statusFilter);
   }, [
-    hasAnySelection,
+    books,
     selectedCurators,
     selectedAnchors,
     extractedKeywords,
@@ -348,7 +182,6 @@ export default function BookGraphCurator() {
     statusFilter,
     customQuery,
     excludeOwnBooks,
-    publicBooks,
   ]);
 
   const applyPreset = (preset) => {
@@ -388,23 +221,23 @@ export default function BookGraphCurator() {
             <div>
               <div className="inline-flex items-center gap-2 rounded-full bg-stone-100 px-3 py-1 text-xs font-medium text-stone-700">
                 <Compass className="h-3.5 w-3.5" />
-                사유 기반 도서 큐레이션 · DB {publicBooks.length}권 탑재
+                사유 기반 도서 큐레이션 · 국내 번역서 {koreanBooksCount}권
               </div>
               <h1 className="font-editorial mt-2 text-2xl font-bold tracking-tight text-stone-900 sm:text-3xl">
                 인물·도서 시드에서 추출하는 한국 도서 추천 엔진
               </h1>
               <p className="mt-1 text-sm text-stone-600">
-                선택한 사상가·실천가나 기준 도서에서 사고 키워드를 뽑아 국내 출간 도서 {publicBooks.length}권 풀과 Goodreads 맥락에 매칭합니다.
+                선택한 사상가·실천가나 기준 도서에서 사고 키워드를 뽑아 국내 출간 번역서와 Goodreads 맥락에 매칭합니다.
               </p>
             </div>
             <div className="flex items-center gap-2">
               <button
                 onClick={enterEditorialMode}
                 className="inline-flex items-center gap-1.5 rounded-lg border border-stone-200 bg-stone-50 px-3 py-2 text-xs font-medium text-stone-600 hover:border-stone-400 hover:text-stone-900"
-                title="엑셀형 DB 관리 워크벤치 열기 (?mode=editorial)"
+                title="추천자 시드 분기 & DB 워크벤치 열기 (?mode=editorial)"
               >
                 <Table2 className="h-3.5 w-3.5" />
-                DB 표 관리
+                편집자 워크벤치
               </button>
               <button
                 onClick={resetAll}
@@ -433,7 +266,6 @@ export default function BookGraphCurator() {
       </header>
 
       <main className="mx-auto grid max-w-6xl grid-cols-1 gap-6 px-4 py-6 sm:px-6 lg:grid-cols-12">
-        {/* Left: Step 01 & Step 02 */}
         <section className="space-y-6 lg:col-span-5">
           <div className="rounded-2xl border border-stone-200 bg-white p-5 shadow-sm">
             <div className="flex items-center gap-2 text-xs font-bold uppercase tracking-wider text-stone-500">
@@ -524,7 +356,6 @@ export default function BookGraphCurator() {
             </div>
           </div>
 
-          {/* Step 02: Dynamic Keywords */}
           <div className="rounded-2xl border border-stone-200 bg-white p-5 shadow-sm">
             <div className="flex items-center gap-2 text-xs font-bold uppercase tracking-wider text-stone-500">
               <Tag className="h-4 w-4 text-stone-700" />
@@ -565,13 +396,12 @@ export default function BookGraphCurator() {
           </div>
         </section>
 
-        {/* Right: Step 03 Matched Books */}
         <section className="space-y-4 lg:col-span-7">
           <div className="flex flex-wrap items-center justify-between gap-3 rounded-2xl border border-stone-200 bg-white px-5 py-4 shadow-sm">
             <div className="flex items-center gap-2">
               <Layers className="h-4 w-4 text-stone-700" />
               <h2 className="text-sm font-bold text-stone-900">
-                STEP 03 · 매칭된 한국 도서 ({rankedBooks.length}권)
+                STEP 03 · 매칭된 한국 번역서 ({rankedBooks.length}권)
               </h2>
             </div>
 
@@ -611,7 +441,7 @@ export default function BookGraphCurator() {
                 왼쪽 STEP 01에서 인물이나 기준 도서를 선택하거나 관심 주제를 입력해 보세요.
               </p>
               <p className="mt-1 text-xs text-stone-400">
-                선택한 시드의 사고 키워드와 일치하는 한국 도서만 이곳에 나타납니다.
+                선택한 시드 조합과 일치하는 국내 출간 번역서만 이곳에 나타납니다.
               </p>
             </div>
           ) : rankedBooks.length === 0 ? (

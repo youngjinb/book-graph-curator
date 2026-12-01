@@ -135,14 +135,16 @@ export const CURATOR_POOL = [
   }
 ];
 
-export const KOREAN_BOOKS_DB = [
+export const MASTER_BOOKS_DB = [
   {
     "id": "kr-1",
     "title": "가치관의 탄생",
+    "originalTitle": "Foragers, Farmers, and Fossil Fuels",
     "author": "이언 모리스",
     "translator": "김명남",
     "publisher": "반니",
     "year": 2016,
+    "hasKoreanEdition": true,
     "status": "출간됨",
     "priority": "일반",
     "goodreadsRating": 4.24,
@@ -166,10 +168,12 @@ export const KOREAN_BOOKS_DB = [
   {
     "id": "kr-2",
     "title": "신호와 소음",
+    "originalTitle": "The Signal and the Noise",
     "author": "네이트 실버",
     "translator": "이건",
     "publisher": "더퀘스트",
     "year": 2013,
+    "hasKoreanEdition": true,
     "status": "출간됨",
     "priority": "일반",
     "goodreadsRating": 4.05,
@@ -193,10 +197,12 @@ export const KOREAN_BOOKS_DB = [
   {
     "id": "kr-3",
     "title": "헤일로 이펙트",
+    "originalTitle": "The Halo Effect",
     "author": "필 로젠츠바이크",
     "translator": "이진원",
     "publisher": "부키",
     "year": 2008,
+    "hasKoreanEdition": true,
     "status": "출간됨",
     "priority": "일반",
     "goodreadsRating": 3.98,
@@ -221,10 +227,12 @@ export const KOREAN_BOOKS_DB = [
   {
     "id": "kr-4",
     "title": "비전의 충돌",
+    "originalTitle": "A Conflict of Visions",
     "author": "토머스 소웰",
     "translator": "김이재",
     "publisher": "폴리테이아",
     "year": 2015,
+    "hasKoreanEdition": true,
     "status": "출간됨",
     "priority": "일반",
     "goodreadsRating": 4.31,
@@ -249,10 +257,12 @@ export const KOREAN_BOOKS_DB = [
   {
     "id": "kr-5",
     "title": "리워크",
+    "originalTitle": "Rework",
     "author": "제이슨 프라이드 · 데이비드 하이네마이어 핸슨",
     "translator": "박세령",
     "publisher": "한국경제신문i",
     "year": 2010,
+    "hasKoreanEdition": true,
     "status": "출간됨",
     "priority": "일반",
     "goodreadsRating": 4.02,
@@ -276,10 +286,12 @@ export const KOREAN_BOOKS_DB = [
   {
     "id": "kr-6",
     "title": "무엇이 재앙을 만드는가",
+    "originalTitle": "Normal Accidents",
     "author": "찰스 페로",
     "translator": "이창신",
     "publisher": "알에이치코리아",
     "year": 2013,
+    "hasKoreanEdition": true,
     "status": "절판/희귀",
     "priority": "일반",
     "goodreadsRating": 4.31,
@@ -305,10 +317,12 @@ export const KOREAN_BOOKS_DB = [
   {
     "id": "kr-7",
     "title": "안티프래질",
+    "originalTitle": "Antifragile",
     "author": "나심 니콜라스 탈레브",
     "translator": "안세민",
     "publisher": "와이즈베리",
     "year": 2013,
+    "hasKoreanEdition": true,
     "status": "출간됨",
     "priority": "일반",
     "goodreadsRating": 4.11,
@@ -334,10 +348,12 @@ export const KOREAN_BOOKS_DB = [
   {
     "id": "kr-8",
     "title": "행운에 속지 마라",
+    "originalTitle": "Fooled by Randomness",
     "author": "나심 니콜라스 탈레브",
     "translator": "이건",
     "publisher": "중앙북스",
     "year": 2011,
+    "hasKoreanEdition": true,
     "status": "출간됨",
     "priority": "일반",
     "goodreadsRating": 4.09,
@@ -362,10 +378,12 @@ export const KOREAN_BOOKS_DB = [
   {
     "id": "kr-9",
     "title": "생각에 관한 생각",
+    "originalTitle": "Thinking, Fast and Slow",
     "author": "대니얼 카너먼",
     "translator": "이창신",
     "publisher": "김영사",
     "year": 2018,
+    "hasKoreanEdition": true,
     "status": "출간됨",
     "priority": "일반",
     "goodreadsRating": 4.18,
@@ -390,10 +408,12 @@ export const KOREAN_BOOKS_DB = [
   {
     "id": "kr-10",
     "title": "가난한 찰리의 연감",
+    "originalTitle": "Poor Charlie's Almanack",
     "author": "찰리 멍거 · 피터 카우프만 엮음",
     "translator": "김재현",
     "publisher": "페이지2북스",
     "year": 2024,
+    "hasKoreanEdition": true,
     "status": "출간됨",
     "priority": "일반",
     "goodreadsRating": 4.46,
@@ -420,10 +440,12 @@ export const KOREAN_BOOKS_DB = [
   {
     "id": "kr-11",
     "title": "넛지",
+    "originalTitle": "Nudge",
     "author": "리처드 탈러 · 캐스 선스타인",
     "translator": "안진환",
     "publisher": "리더스북",
     "year": 2009,
+    "hasKoreanEdition": true,
     "status": "출간됨",
     "priority": "일반",
     "goodreadsRating": 3.84,
@@ -447,10 +469,12 @@ export const KOREAN_BOOKS_DB = [
   {
     "id": "kr-12",
     "title": "괴짜경제학",
+    "originalTitle": "Freakonomics",
     "author": "스티븐 레빗 · 스티븐 더브너",
     "translator": "안진환",
     "publisher": "웅진지식하우스",
     "year": 2006,
+    "hasKoreanEdition": true,
     "status": "출간됨",
     "priority": "일반",
     "goodreadsRating": 4.0,
@@ -475,10 +499,12 @@ export const KOREAN_BOOKS_DB = [
   {
     "id": "kr-13",
     "title": "보이지 않는 가슴",
+    "originalTitle": "The Invisible Heart",
     "author": "러셀 로버츠",
     "translator": "이수영",
     "publisher": "에코리브르",
     "year": 2012,
+    "hasKoreanEdition": true,
     "status": "절판/희귀",
     "priority": "일반",
     "goodreadsRating": 4.12,
@@ -502,10 +528,12 @@ export const KOREAN_BOOKS_DB = [
   {
     "id": "kr-14",
     "title": "사피엔스",
+    "originalTitle": "Sapiens",
     "author": "유발 하라리",
     "translator": "조현욱",
     "publisher": "김영사",
     "year": 2015,
+    "hasKoreanEdition": true,
     "status": "출간됨",
     "priority": "일반",
     "goodreadsRating": 4.35,
@@ -529,10 +557,12 @@ export const KOREAN_BOOKS_DB = [
   {
     "id": "kr-15",
     "title": "에너지와 문명",
+    "originalTitle": "Energy and Civilization",
     "author": "바츨라프 스밀",
     "translator": "강창우",
     "publisher": "창비",
     "year": 2021,
+    "hasKoreanEdition": true,
     "status": "출간됨",
     "priority": "일반",
     "goodreadsRating": 4.19,
@@ -556,10 +586,12 @@ export const KOREAN_BOOKS_DB = [
   {
     "id": "kr-16",
     "title": "스케일",
+    "originalTitle": "Scale",
     "author": "제프리 웨스트",
     "translator": "이한음",
     "publisher": "김영사",
     "year": 2018,
+    "hasKoreanEdition": true,
     "status": "출간됨",
     "priority": "일반",
     "goodreadsRating": 4.04,
@@ -584,10 +616,12 @@ export const KOREAN_BOOKS_DB = [
   {
     "id": "kr-17",
     "title": "장인",
+    "originalTitle": "The Craftsman",
     "author": "리처드 세넷",
     "translator": "김홍식",
     "publisher": "21세기북스",
     "year": 2010,
+    "hasKoreanEdition": true,
     "status": "출간됨",
     "priority": "일반",
     "goodreadsRating": 3.95,
@@ -610,10 +644,12 @@ export const KOREAN_BOOKS_DB = [
   {
     "id": "kr-18",
     "title": "똑바로 일하라",
+    "originalTitle": "Shape Up",
     "author": "라이언 싱어",
     "translator": "김은아",
     "publisher": "인사이트",
     "year": 2020,
+    "hasKoreanEdition": true,
     "status": "출간됨",
     "priority": "일반",
     "goodreadsRating": 4.34,
@@ -637,10 +673,12 @@ export const KOREAN_BOOKS_DB = [
   {
     "id": "kr-19",
     "title": "체크리스트",
+    "originalTitle": "The Checklist Manifesto",
     "author": "아툴 가완디",
     "translator": "송윤정",
     "publisher": "부키",
     "year": 2010,
+    "hasKoreanEdition": true,
     "status": "출간됨",
     "priority": "일반",
     "goodreadsRating": 4.1,
@@ -667,10 +705,12 @@ export const KOREAN_BOOKS_DB = [
   {
     "id": "kr-20",
     "title": "원칙",
+    "originalTitle": "Principles",
     "author": "레이 달리오",
     "translator": "고영태",
     "publisher": "한빛비즈",
     "year": 2018,
+    "hasKoreanEdition": true,
     "status": "출간됨",
     "priority": "일반",
     "goodreadsRating": 4.09,
@@ -695,10 +735,12 @@ export const KOREAN_BOOKS_DB = [
   {
     "id": "kr-21",
     "title": "국가는 왜 실패하는가",
+    "originalTitle": "Why Nations Fail",
     "author": "대런 애쓰모글루 · 제임스 로빈슨",
     "translator": "최완규",
     "publisher": "시공사",
     "year": 2012,
+    "hasKoreanEdition": true,
     "status": "출간됨",
     "priority": "일반",
     "goodreadsRating": 4.13,
@@ -723,10 +765,12 @@ export const KOREAN_BOOKS_DB = [
   {
     "id": "kr-22",
     "title": "나발 라비칸트의 부와 행복의 원칙",
+    "originalTitle": "The Almanack of Naval Ravikant",
     "author": "에릭 조겐슨 엮음",
     "translator": "홍석윤",
     "publisher": "동아엠앤비",
     "year": 2024,
+    "hasKoreanEdition": true,
     "status": "출간됨",
     "priority": "일반",
     "goodreadsRating": 4.21,
@@ -751,10 +795,12 @@ export const KOREAN_BOOKS_DB = [
   {
     "id": "kr-23",
     "title": "블랙 스완",
+    "originalTitle": "The Black Swan",
     "author": "나심 니콜라스 탈레브",
     "translator": "차익현",
     "publisher": "동녘사이언스",
     "year": 2008,
+    "hasKoreanEdition": true,
     "status": "출간됨",
     "priority": "일반",
     "goodreadsRating": 3.96,
@@ -778,10 +824,12 @@ export const KOREAN_BOOKS_DB = [
   {
     "id": "kr-24",
     "title": "스킨 인 더 게임",
+    "originalTitle": "Skin in the Game",
     "author": "나심 니콜라스 탈레브",
     "translator": "김영진",
     "publisher": "비즈니스북스",
     "year": 2019,
+    "hasKoreanEdition": true,
     "status": "출간됨",
     "priority": "일반",
     "goodreadsRating": 4.17,
@@ -807,10 +855,12 @@ export const KOREAN_BOOKS_DB = [
   {
     "id": "kr-25",
     "title": "초예측",
+    "originalTitle": "Superforecasting",
     "author": "필립 테틀록 · 댄 가드너",
     "translator": "강주헌",
     "publisher": "청림출판",
     "year": 2016,
+    "hasKoreanEdition": true,
     "status": "출간됨",
     "priority": "일반",
     "goodreadsRating": 4.16,
@@ -834,10 +884,12 @@ export const KOREAN_BOOKS_DB = [
   {
     "id": "kr-26",
     "title": "소음",
+    "originalTitle": "Noise",
     "author": "대니얼 카너먼 · 올리비에 시보니 · 캐스 선스타인",
     "translator": "이창신",
     "publisher": "김영사",
     "year": 2021,
+    "hasKoreanEdition": true,
     "status": "출간됨",
     "priority": "일반",
     "goodreadsRating": 3.85,
@@ -861,10 +913,12 @@ export const KOREAN_BOOKS_DB = [
   {
     "id": "kr-27",
     "title": "생각의 알고리즘",
+    "originalTitle": "Algorithms to Live By",
     "author": "브라이언 크리스천 · 톰 그리피스",
     "translator": "이한음",
     "publisher": "청림출판",
     "year": 2017,
+    "hasKoreanEdition": true,
     "status": "출간됨",
     "priority": "일반",
     "goodreadsRating": 4.14,
@@ -888,10 +942,12 @@ export const KOREAN_BOOKS_DB = [
   {
     "id": "kr-28",
     "title": "확률의 함정",
+    "originalTitle": "The Drunkard's Walk",
     "author": "레오나르드 믈로디노프",
     "translator": "김명남",
     "publisher": "까치",
     "year": 2009,
+    "hasKoreanEdition": true,
     "status": "출간됨",
     "priority": "일반",
     "goodreadsRating": 4.07,
@@ -914,10 +970,12 @@ export const KOREAN_BOOKS_DB = [
   {
     "id": "kr-29",
     "title": "리스크",
+    "originalTitle": "Against the Gods",
     "author": "피터 번스타인",
     "translator": "승영조",
     "publisher": "시공사",
     "year": 2005,
+    "hasKoreanEdition": true,
     "status": "출간됨",
     "priority": "일반",
     "goodreadsRating": 4.05,
@@ -941,10 +999,12 @@ export const KOREAN_BOOKS_DB = [
   {
     "id": "kr-30",
     "title": "모든 것은 예측 가능하다",
+    "originalTitle": "On the Edge",
     "author": "네이트 실버",
     "translator": "김고명",
     "publisher": "더퀘스트",
     "year": 2025,
+    "hasKoreanEdition": true,
     "status": "출간됨",
     "priority": "일반",
     "goodreadsRating": 4.01,
@@ -968,10 +1028,12 @@ export const KOREAN_BOOKS_DB = [
   {
     "id": "kr-31",
     "title": "불확실한 날들의 선택",
+    "originalTitle": "Thinking in Bets",
     "author": "애니 듀크",
     "translator": "이한이",
     "publisher": "비즈니스북스",
     "year": 2019,
+    "hasKoreanEdition": true,
     "status": "출간됨",
     "priority": "일반",
     "goodreadsRating": 4.03,
@@ -995,10 +1057,12 @@ export const KOREAN_BOOKS_DB = [
   {
     "id": "kr-32",
     "title": "그만두기의 기술",
+    "originalTitle": "Quit",
     "author": "애니 듀크",
     "translator": "김미정",
     "publisher": "알에이치코리아",
     "year": 2023,
+    "hasKoreanEdition": true,
     "status": "출간됨",
     "priority": "일반",
     "goodreadsRating": 3.99,
@@ -1022,10 +1086,12 @@ export const KOREAN_BOOKS_DB = [
   {
     "id": "kr-33",
     "title": "미스비헤이빙",
+    "originalTitle": "Misbehaving",
     "author": "리처드 탈러",
     "translator": "이경식",
     "publisher": "웅진지식하우스",
     "year": 2016,
+    "hasKoreanEdition": true,
     "status": "출간됨",
     "priority": "일반",
     "goodreadsRating": 4.13,
@@ -1049,10 +1115,12 @@ export const KOREAN_BOOKS_DB = [
   {
     "id": "kr-34",
     "title": "설득의 심리학",
+    "originalTitle": "Influence",
     "author": "로버트 치알디니",
     "translator": "이현우",
     "publisher": "21세기북스",
     "year": 2013,
+    "hasKoreanEdition": true,
     "status": "출간됨",
     "priority": "일반",
     "goodreadsRating": 4.21,
@@ -1075,10 +1143,12 @@ export const KOREAN_BOOKS_DB = [
   {
     "id": "kr-35",
     "title": "오판의 심리학",
+    "originalTitle": "How We Know What Isn't So",
     "author": "토머스 길로비치",
     "translator": "이영진",
     "publisher": "세종의서재",
     "year": 2010,
+    "hasKoreanEdition": true,
     "status": "절판/희귀",
     "priority": "일반",
     "goodreadsRating": 4.08,
@@ -1102,10 +1172,12 @@ export const KOREAN_BOOKS_DB = [
   {
     "id": "kr-36",
     "title": "데이터는 어떻게 인생의 답이 되는가",
+    "originalTitle": "Everybody Lies",
     "author": "세스 스티븐스 다위도위츠",
     "translator": "이영래",
     "publisher": "더퀘스트",
     "year": 2018,
+    "hasKoreanEdition": true,
     "status": "출간됨",
     "priority": "일반",
     "goodreadsRating": 3.92,
@@ -1128,10 +1200,12 @@ export const KOREAN_BOOKS_DB = [
   {
     "id": "kr-37",
     "title": "통계의 미학",
+    "originalTitle": "The Art of Statistics",
     "author": "데이비드 스피겔할터",
     "translator": "김성훈",
     "publisher": "웅진지식하우스",
     "year": 2020,
+    "hasKoreanEdition": true,
     "status": "출간됨",
     "priority": "일반",
     "goodreadsRating": 4.15,
@@ -1153,10 +1227,12 @@ export const KOREAN_BOOKS_DB = [
   {
     "id": "kr-38",
     "title": "바보들의 세계",
+    "originalTitle": "Extraordinary Popular Delusions and the Madness of Crowds",
     "author": "찰스 맥케이",
     "translator": "이윤기",
     "publisher": "창해",
     "year": 2005,
+    "hasKoreanEdition": true,
     "status": "절판/희귀",
     "priority": "일반",
     "goodreadsRating": 3.88,
@@ -1179,10 +1255,12 @@ export const KOREAN_BOOKS_DB = [
   {
     "id": "kr-39",
     "title": "금융의 역사",
+    "originalTitle": "Manias, Panics, and Crashes",
     "author": "찰스 킨들버거",
     "translator": "김홍식",
     "publisher": "비즈니스북스",
     "year": 2009,
+    "hasKoreanEdition": true,
     "status": "출간됨",
     "priority": "일반",
     "goodreadsRating": 4.04,
@@ -1206,10 +1284,12 @@ export const KOREAN_BOOKS_DB = [
   {
     "id": "kr-40",
     "title": "돈의 심리학",
+    "originalTitle": "The Psychology of Money",
     "author": "모건 하우절",
     "translator": "이지연",
     "publisher": "인플루엔셜",
     "year": 2021,
+    "hasKoreanEdition": true,
     "status": "출간됨",
     "priority": "일반",
     "goodreadsRating": 4.3,
@@ -1233,10 +1313,12 @@ export const KOREAN_BOOKS_DB = [
   {
     "id": "kr-41",
     "title": "불변의 법칙",
+    "originalTitle": "Same as Ever",
     "author": "모건 하우절",
     "translator": "이수경",
     "publisher": "서삼독",
     "year": 2024,
+    "hasKoreanEdition": true,
     "status": "출간됨",
     "priority": "일반",
     "goodreadsRating": 4.12,
@@ -1260,10 +1342,12 @@ export const KOREAN_BOOKS_DB = [
   {
     "id": "kr-42",
     "title": "가장 중요한 것",
+    "originalTitle": "The Most Important Thing",
     "author": "하워드 막스",
     "translator": "이건",
     "publisher": "비즈니스북스",
     "year": 2013,
+    "hasKoreanEdition": true,
     "status": "출간됨",
     "priority": "일반",
     "goodreadsRating": 4.28,
@@ -1287,10 +1371,12 @@ export const KOREAN_BOOKS_DB = [
   {
     "id": "kr-43",
     "title": "투자에 대한 생각",
+    "originalTitle": "Mastering the Market Cycle",
     "author": "하워드 막스",
     "translator": "김경미",
     "publisher": "비즈니스북스",
     "year": 2019,
+    "hasKoreanEdition": true,
     "status": "출간됨",
     "priority": "일반",
     "goodreadsRating": 4.19,
@@ -1313,10 +1399,12 @@ export const KOREAN_BOOKS_DB = [
   {
     "id": "kr-44",
     "title": "현명한 투자자",
+    "originalTitle": "The Intelligent Investor",
     "author": "벤저민 그레이엄",
     "translator": "이건",
     "publisher": "국일증권경제연구소",
     "year": 2018,
+    "hasKoreanEdition": true,
     "status": "출간됨",
     "priority": "일반",
     "goodreadsRating": 4.24,
@@ -1339,10 +1427,12 @@ export const KOREAN_BOOKS_DB = [
   {
     "id": "kr-45",
     "title": "워런 버핏 바이블",
+    "originalTitle": "The Warren Buffett Way / Letters",
     "author": "워런 버핏 · 리처드 코너스 엮음",
     "translator": "이건",
     "publisher": "에프엔미디어",
     "year": 2018,
+    "hasKoreanEdition": true,
     "status": "출간됨",
     "priority": "일반",
     "goodreadsRating": 4.38,
@@ -1366,10 +1456,12 @@ export const KOREAN_BOOKS_DB = [
   {
     "id": "kr-46",
     "title": "자유주의와 경제학 (선택할 자유)",
+    "originalTitle": "Free to Choose",
     "author": "밀턴 프리드먼 · 로즈 프리드먼",
     "translator": "민병균",
     "publisher": "자유기업원",
     "year": 2006,
+    "hasKoreanEdition": true,
     "status": "출간됨",
     "priority": "일반",
     "goodreadsRating": 4.18,
@@ -1393,10 +1485,12 @@ export const KOREAN_BOOKS_DB = [
   {
     "id": "kr-47",
     "title": "노예의 길",
+    "originalTitle": "The Road to Serfdom",
     "author": "프리드리히 하이에크",
     "translator": "김이석",
     "publisher": "자유기업원",
     "year": 2006,
+    "hasKoreanEdition": true,
     "status": "출간됨",
     "priority": "일반",
     "goodreadsRating": 4.15,
@@ -1421,10 +1515,12 @@ export const KOREAN_BOOKS_DB = [
   {
     "id": "kr-48",
     "title": "치명적 자만",
+    "originalTitle": "The Fatal Conceit",
     "author": "프리드리히 하이에크",
     "translator": "신중섭",
     "publisher": "자유기업원",
     "year": 2010,
+    "hasKoreanEdition": true,
     "status": "절판/희귀",
     "priority": "일반",
     "goodreadsRating": 4.06,
@@ -1447,10 +1543,12 @@ export const KOREAN_BOOKS_DB = [
   {
     "id": "kr-49",
     "title": "국부론",
+    "originalTitle": "The Wealth of Nations",
     "author": "애덤 스미스",
     "translator": "김수행",
     "publisher": "비봉출판사",
     "year": 2007,
+    "hasKoreanEdition": true,
     "status": "출간됨",
     "priority": "일반",
     "goodreadsRating": 3.94,
@@ -1474,10 +1572,12 @@ export const KOREAN_BOOKS_DB = [
   {
     "id": "kr-50",
     "title": "도덕감정론",
+    "originalTitle": "The Theory of Moral Sentiments",
     "author": "애덤 스미스",
     "translator": "박세일 · 민경국",
     "publisher": "비봉출판사",
     "year": 2009,
+    "hasKoreanEdition": true,
     "status": "출간됨",
     "priority": "일반",
     "goodreadsRating": 4.09,
@@ -1500,10 +1600,12 @@ export const KOREAN_BOOKS_DB = [
   {
     "id": "kr-51",
     "title": "죽은 경제학자의 살아있는 아이디어",
+    "originalTitle": "New Ideas from Dead Economists",
     "author": "토드 부크홀츠",
     "translator": "류현",
     "publisher": "김영사",
     "year": 2009,
+    "hasKoreanEdition": true,
     "status": "출간됨",
     "priority": "일반",
     "goodreadsRating": 4.02,
@@ -1526,10 +1628,12 @@ export const KOREAN_BOOKS_DB = [
   {
     "id": "kr-52",
     "title": "벌거벗은 경제학",
+    "originalTitle": "Naked Economics",
     "author": "찰스 휠런",
     "translator": "안진환",
     "publisher": "한국경제신문i",
     "year": 2014,
+    "hasKoreanEdition": true,
     "status": "출간됨",
     "priority": "일반",
     "goodreadsRating": 4.05,
@@ -1552,10 +1656,12 @@ export const KOREAN_BOOKS_DB = [
   {
     "id": "kr-53",
     "title": "경제학 1교시",
+    "originalTitle": "Economics in One Lesson",
     "author": "헨리 해즐릿",
     "translator": "안재욱",
     "publisher": "리버티",
     "year": 2016,
+    "hasKoreanEdition": true,
     "status": "출간됨",
     "priority": "일반",
     "goodreadsRating": 4.26,
@@ -1580,10 +1686,12 @@ export const KOREAN_BOOKS_DB = [
   {
     "id": "kr-54",
     "title": "자본주의와 자유",
+    "originalTitle": "Capitalism and Freedom",
     "author": "밀턴 프리드먼",
     "translator": "안재욱",
     "publisher": "웅진지식하우스",
     "year": 2011,
+    "hasKoreanEdition": true,
     "status": "출간됨",
     "priority": "일반",
     "goodreadsRating": 4.13,
@@ -1606,10 +1714,12 @@ export const KOREAN_BOOKS_DB = [
   {
     "id": "kr-55",
     "title": "제로 투 원",
+    "originalTitle": "Zero to One",
     "author": "피터 틸 · 블레이크 매스터스",
     "translator": "이지연",
     "publisher": "한국경제신문i",
     "year": 2014,
+    "hasKoreanEdition": true,
     "status": "출간됨",
     "priority": "일반",
     "goodreadsRating": 4.18,
@@ -1635,10 +1745,12 @@ export const KOREAN_BOOKS_DB = [
   {
     "id": "kr-56",
     "title": "하드씽",
+    "originalTitle": "The Hard Thing About Hard Things",
     "author": "벤 호로위츠",
     "translator": "안진환",
     "publisher": "한국경제신문i",
     "year": 2014,
+    "hasKoreanEdition": true,
     "status": "출간됨",
     "priority": "일반",
     "goodreadsRating": 4.22,
@@ -1662,10 +1774,12 @@ export const KOREAN_BOOKS_DB = [
   {
     "id": "kr-57",
     "title": "혁신 기업의 딜레마",
+    "originalTitle": "The Innovator's Dilemma",
     "author": "클레이튼 크리스텐슨",
     "translator": "이진원",
     "publisher": "세종서적",
     "year": 2009,
+    "hasKoreanEdition": true,
     "status": "출간됨",
     "priority": "일반",
     "goodreadsRating": 4.05,
@@ -1689,10 +1803,12 @@ export const KOREAN_BOOKS_DB = [
   {
     "id": "kr-58",
     "title": "좋은 기업을 넘어 위대한 기업으로",
+    "originalTitle": "Good to Great",
     "author": "짐 콜린스",
     "translator": "이무열",
     "publisher": "김영사",
     "year": 2002,
+    "hasKoreanEdition": true,
     "status": "출간됨",
     "priority": "일반",
     "goodreadsRating": 4.1,
@@ -1715,10 +1831,12 @@ export const KOREAN_BOOKS_DB = [
   {
     "id": "kr-59",
     "title": "경영의 모험",
+    "originalTitle": "Business Adventures",
     "author": "존 브룩스",
     "translator": "이건",
     "publisher": "쌤앤파커스",
     "year": 2015,
+    "hasKoreanEdition": true,
     "status": "출간됨",
     "priority": "일반",
     "goodreadsRating": 4.01,
@@ -1743,10 +1861,12 @@ export const KOREAN_BOOKS_DB = [
   {
     "id": "kr-60",
     "title": "아웃사이더",
+    "originalTitle": "The Outsiders",
     "author": "윌리엄 손다이크",
     "translator": "김재현",
     "publisher": "에프엔미디어",
     "year": 2016,
+    "hasKoreanEdition": true,
     "status": "출간됨",
     "priority": "일반",
     "goodreadsRating": 4.29,
@@ -1770,10 +1890,12 @@ export const KOREAN_BOOKS_DB = [
   {
     "id": "kr-61",
     "title": "슈독",
+    "originalTitle": "Shoe Dog",
     "author": "필 나이트",
     "translator": "이경식",
     "publisher": "사회평론",
     "year": 2016,
+    "hasKoreanEdition": true,
     "status": "출간됨",
     "priority": "일반",
     "goodreadsRating": 4.48,
@@ -1797,10 +1919,12 @@ export const KOREAN_BOOKS_DB = [
   {
     "id": "kr-62",
     "title": "일론 머스크",
+    "originalTitle": "Elon Musk",
     "author": "월터 아이작슨",
     "translator": "안진환",
     "publisher": "21세기북스",
     "year": 2023,
+    "hasKoreanEdition": true,
     "status": "출간됨",
     "priority": "일반",
     "goodreadsRating": 4.32,
@@ -1825,10 +1949,12 @@ export const KOREAN_BOOKS_DB = [
   {
     "id": "kr-63",
     "title": "아마존, 세상의 모든 것을 팝니다",
+    "originalTitle": "The Everything Store",
     "author": "브래드 스톤",
     "translator": "이경식",
     "publisher": "21세기북스",
     "year": 2014,
+    "hasKoreanEdition": true,
     "status": "출간됨",
     "priority": "일반",
     "goodreadsRating": 4.19,
@@ -1852,10 +1978,12 @@ export const KOREAN_BOOKS_DB = [
   {
     "id": "kr-64",
     "title": "리모트",
+    "originalTitle": "Remote",
     "author": "제이슨 프라이드 · 데이비드 하이네마이어 핸슨",
     "translator": "이수경",
     "publisher": "한국경제신문i",
     "year": 2014,
+    "hasKoreanEdition": true,
     "status": "출간됨",
     "priority": "일반",
     "goodreadsRating": 3.91,
@@ -1879,10 +2007,12 @@ export const KOREAN_BOOKS_DB = [
   {
     "id": "kr-65",
     "title": "침착하게, 그러나 단호하게",
+    "originalTitle": "It Doesn't Have to Be Crazy at Work",
     "author": "제이슨 프라이드 · 데이비드 하이네마이어 핸슨",
     "translator": "김은아",
     "publisher": "부키",
     "year": 2019,
+    "hasKoreanEdition": true,
     "status": "출간됨",
     "priority": "일반",
     "goodreadsRating": 3.94,
@@ -1905,10 +2035,12 @@ export const KOREAN_BOOKS_DB = [
   {
     "id": "kr-66",
     "title": "피플웨어",
+    "originalTitle": "Peopleware",
     "author": "톰 드마르코 · 티모시 리스터",
     "translator": "박재호 · 이해영",
     "publisher": "인사이트",
     "year": 2014,
+    "hasKoreanEdition": true,
     "status": "출간됨",
     "priority": "일반",
     "goodreadsRating": 4.18,
@@ -1931,10 +2063,12 @@ export const KOREAN_BOOKS_DB = [
   {
     "id": "kr-67",
     "title": "맨먼스 미신",
+    "originalTitle": "The Mythical Man-Month",
     "author": "프레더릭 브룩스",
     "translator": "강중빈",
     "publisher": "인사이트",
     "year": 2015,
+    "hasKoreanEdition": true,
     "status": "출간됨",
     "priority": "일반",
     "goodreadsRating": 4.05,
@@ -1958,10 +2092,12 @@ export const KOREAN_BOOKS_DB = [
   {
     "id": "kr-68",
     "title": "실용주의 프로그래머",
+    "originalTitle": "The Pragmatic Programmer",
     "author": "앤드류 헌트 · 데이비드 토머스",
     "translator": "정지용",
     "publisher": "인사이트",
     "year": 2022,
+    "hasKoreanEdition": true,
     "status": "출간됨",
     "priority": "일반",
     "goodreadsRating": 4.33,
@@ -1984,10 +2120,12 @@ export const KOREAN_BOOKS_DB = [
   {
     "id": "kr-69",
     "title": "총, 균, 쇠",
+    "originalTitle": "Guns, Germs, and Steel",
     "author": "재레드 다이아몬드",
     "translator": "김진준",
     "publisher": "문학사상",
     "year": 2005,
+    "hasKoreanEdition": true,
     "status": "출간됨",
     "priority": "일반",
     "goodreadsRating": 4.05,
@@ -2010,10 +2148,12 @@ export const KOREAN_BOOKS_DB = [
   {
     "id": "kr-70",
     "title": "문명의 붕괴",
+    "originalTitle": "Collapse",
     "author": "재레드 다이아몬드",
     "translator": "강주헌",
     "publisher": "김영사",
     "year": 2010,
+    "hasKoreanEdition": true,
     "status": "출간됨",
     "priority": "일반",
     "goodreadsRating": 3.94,
@@ -2036,10 +2176,12 @@ export const KOREAN_BOOKS_DB = [
   {
     "id": "kr-71",
     "title": "왜 서양이 지배하는가",
+    "originalTitle": "Why the West Rules—For Now",
     "author": "이언 모리스",
     "translator": "최파일",
     "publisher": "글항아리",
     "year": 2014,
+    "hasKoreanEdition": true,
     "status": "출간됨",
     "priority": "일반",
     "goodreadsRating": 4.16,
@@ -2062,10 +2204,12 @@ export const KOREAN_BOOKS_DB = [
   {
     "id": "kr-72",
     "title": "전쟁의 역설",
+    "originalTitle": "War! What Is It Good For?",
     "author": "이언 모리스",
     "translator": "최파일",
     "publisher": "반니",
     "year": 2016,
+    "hasKoreanEdition": true,
     "status": "출간됨",
     "priority": "일반",
     "goodreadsRating": 4.1,
@@ -2088,10 +2232,12 @@ export const KOREAN_BOOKS_DB = [
   {
     "id": "kr-73",
     "title": "세상은 실제로 어떻게 돌아가는가",
+    "originalTitle": "How the World Really Works",
     "author": "바츨라프 스밀",
     "translator": "김영진",
     "publisher": "김영사",
     "year": 2023,
+    "hasKoreanEdition": true,
     "status": "출간됨",
     "priority": "일반",
     "goodreadsRating": 4.01,
@@ -2114,11 +2260,13 @@ export const KOREAN_BOOKS_DB = [
   },
   {
     "id": "kr-74",
-    "title": "숫자 감각 (Numbers Don't Lie)",
+    "title": "숫자 감각",
+    "originalTitle": "Numbers Don't Lie",
     "author": "바츨라프 스밀",
     "translator": "이은주",
     "publisher": "다산사이언스",
     "year": 2021,
+    "hasKoreanEdition": true,
     "status": "출간됨",
     "priority": "일반",
     "goodreadsRating": 3.97,
@@ -2142,10 +2290,12 @@ export const KOREAN_BOOKS_DB = [
   {
     "id": "kr-75",
     "title": "에너지 전환",
+    "originalTitle": "Energy Transitions",
     "author": "바츨라프 스밀",
     "translator": "윤순진 · 이정필",
     "publisher": "창비",
     "year": 2012,
+    "hasKoreanEdition": true,
     "status": "출간됨",
     "priority": "일반",
     "goodreadsRating": 3.89,
@@ -2168,10 +2318,12 @@ export const KOREAN_BOOKS_DB = [
   {
     "id": "kr-76",
     "title": "팩트풀니스",
+    "originalTitle": "Factfulness",
     "author": "한스 로슬링 외",
     "translator": "이창신",
     "publisher": "김영사",
     "year": 2019,
+    "hasKoreanEdition": true,
     "status": "출간됨",
     "priority": "일반",
     "goodreadsRating": 4.36,
@@ -2194,11 +2346,13 @@ export const KOREAN_BOOKS_DB = [
   },
   {
     "id": "kr-77",
-    "title": "진보의 역설 (풍요)",
+    "title": "진보의 역설",
+    "originalTitle": "Abundance",
     "author": "피터 디아만디스 · 스티븐 코틀러",
     "translator": "이한음",
     "publisher": "비즈니스북스",
     "year": 2013,
+    "hasKoreanEdition": true,
     "status": "출간됨",
     "priority": "일반",
     "goodreadsRating": 4.08,
@@ -2222,10 +2376,12 @@ export const KOREAN_BOOKS_DB = [
   {
     "id": "kr-78",
     "title": "이성적 낙관주의자",
+    "originalTitle": "The Rational Optimist",
     "author": "매트 리들리",
     "translator": "안진환",
     "publisher": "김영사",
     "year": 2011,
+    "hasKoreanEdition": true,
     "status": "출간됨",
     "priority": "일반",
     "goodreadsRating": 4.11,
@@ -2249,10 +2405,12 @@ export const KOREAN_BOOKS_DB = [
   {
     "id": "kr-79",
     "title": "혁신은 어떻게 일어나는가",
+    "originalTitle": "How Innovation Works",
     "author": "매트 리들리",
     "translator": "이정현",
     "publisher": "웅진지식하우스",
     "year": 2021,
+    "hasKoreanEdition": true,
     "status": "출간됨",
     "priority": "일반",
     "goodreadsRating": 4.05,
@@ -2276,10 +2434,12 @@ export const KOREAN_BOOKS_DB = [
   {
     "id": "kr-80",
     "title": "이기적 유전자",
+    "originalTitle": "The Selfish Gene",
     "author": "리처드 도킨스",
     "translator": "홍영남 · 이상임",
     "publisher": "을유문화사",
     "year": 2018,
+    "hasKoreanEdition": true,
     "status": "출간됨",
     "priority": "일반",
     "goodreadsRating": 4.16,
@@ -2301,11 +2461,13 @@ export const KOREAN_BOOKS_DB = [
   },
   {
     "id": "kr-81",
-    "title": "생각의 시대 (시스템 사고 입문)",
+    "title": "생각의 시대",
+    "originalTitle": "Thinking in Systems",
     "author": "도넬라 메도즈",
     "translator": "김지선",
     "publisher": "에코리브르",
     "year": 2013,
+    "hasKoreanEdition": true,
     "status": "출간됨",
     "priority": "일반",
     "goodreadsRating": 4.25,
@@ -2329,10 +2491,12 @@ export const KOREAN_BOOKS_DB = [
   {
     "id": "kr-82",
     "title": "카오스",
+    "originalTitle": "Chaos",
     "author": "제임스 글릭",
     "translator": "박배식 · 성하운",
     "publisher": "동아시아",
     "year": 2013,
+    "hasKoreanEdition": true,
     "status": "출간됨",
     "priority": "일반",
     "goodreadsRating": 4.04,
@@ -2356,10 +2520,12 @@ export const KOREAN_BOOKS_DB = [
   {
     "id": "kr-83",
     "title": "정보",
+    "originalTitle": "The Information",
     "author": "제임스 글릭",
     "translator": "박래선",
     "publisher": "동아시아",
     "year": 2017,
+    "hasKoreanEdition": true,
     "status": "출간됨",
     "priority": "일반",
     "goodreadsRating": 4.08,
@@ -2383,10 +2549,12 @@ export const KOREAN_BOOKS_DB = [
   {
     "id": "kr-84",
     "title": "엔트로피",
+    "originalTitle": "Entropy",
     "author": "제레미 리프킨",
     "translator": "이창희",
     "publisher": "세종연구원",
     "year": 2015,
+    "hasKoreanEdition": true,
     "status": "출간됨",
     "priority": "일반",
     "goodreadsRating": 3.86,
@@ -2409,10 +2577,12 @@ export const KOREAN_BOOKS_DB = [
   {
     "id": "kr-85",
     "title": "사물의 뒷모습",
+    "originalTitle": "Stuff Matters",
     "author": "마크 미오도닉",
     "translator": "윤신영",
     "publisher": "더퀘스트",
     "year": 2015,
+    "hasKoreanEdition": true,
     "status": "출간됨",
     "priority": "일반",
     "goodreadsRating": 4.19,
@@ -2434,11 +2604,13 @@ export const KOREAN_BOOKS_DB = [
   },
   {
     "id": "kr-86",
-    "title": "엔지니어링의 역설 (성공은 실패를 통해 온다)",
+    "title": "엔지니어링의 역설",
+    "originalTitle": "To Engineer Is Human",
     "author": "헨리 페트로스키",
     "translator": "이한음",
     "publisher": "지호",
     "year": 2008,
+    "hasKoreanEdition": true,
     "status": "절판/희귀",
     "priority": "일반",
     "goodreadsRating": 4.03,
@@ -2463,10 +2635,12 @@ export const KOREAN_BOOKS_DB = [
   {
     "id": "kr-87",
     "title": "디자인의 디자인",
+    "originalTitle": "Designing Design",
     "author": "하라 켄야",
     "translator": "민병걸",
     "publisher": "안그라픽스",
     "year": 2007,
+    "hasKoreanEdition": true,
     "status": "출간됨",
     "priority": "일반",
     "goodreadsRating": 4.12,
@@ -2488,11 +2662,13 @@ export const KOREAN_BOOKS_DB = [
   },
   {
     "id": "kr-88",
-    "title": "인간 중심 디자인 (디자인과 인간 심리)",
+    "title": "인간 중심 디자인",
+    "originalTitle": "The Design of Everyday Things",
     "author": "도널드 노먼",
     "translator": "박경서",
     "publisher": "학지사",
     "year": 2016,
+    "hasKoreanEdition": true,
     "status": "출간됨",
     "priority": "일반",
     "goodreadsRating": 4.15,
@@ -2516,10 +2692,12 @@ export const KOREAN_BOOKS_DB = [
   {
     "id": "kr-89",
     "title": "생각의 탄생",
+    "originalTitle": "Sparks of Genius",
     "author": "로버트 루트번스타인 · 미셸 루트번스타인",
     "translator": "박종성",
     "publisher": "에코의서재",
     "year": 2007,
+    "hasKoreanEdition": true,
     "status": "출간됨",
     "priority": "일반",
     "goodreadsRating": 4.14,
@@ -2542,11 +2720,13 @@ export const KOREAN_BOOKS_DB = [
   },
   {
     "id": "kr-90",
-    "title": "인수분해 사고법 (슈퍼싱킹)",
+    "title": "인수분해 사고법",
+    "originalTitle": "Super Thinking",
     "author": "가브리엘 와인버그 · 로렌 맥캔",
     "translator": "박선령",
     "publisher": "비즈니스북스",
     "year": 2020,
+    "hasKoreanEdition": true,
     "status": "출간됨",
     "priority": "일반",
     "goodreadsRating": 4.02,
@@ -2570,10 +2750,12 @@ export const KOREAN_BOOKS_DB = [
   {
     "id": "kr-91",
     "title": "탁월한 사유의 시선",
+    "originalTitle": "The Scent of Time",
     "author": "한병철",
     "translator": "김태환",
     "publisher": "문학과지성사",
     "year": 2016,
+    "hasKoreanEdition": true,
     "status": "출간됨",
     "priority": "일반",
     "goodreadsRating": 3.92,
@@ -2595,10 +2777,12 @@ export const KOREAN_BOOKS_DB = [
   {
     "id": "kr-92",
     "title": "명상록",
+    "originalTitle": "Meditations",
     "author": "마르쿠스 아우렐리우스",
     "translator": "천병희",
     "publisher": "숲",
     "year": 2015,
+    "hasKoreanEdition": true,
     "status": "출간됨",
     "priority": "일반",
     "goodreadsRating": 4.24,
@@ -2622,10 +2806,12 @@ export const KOREAN_BOOKS_DB = [
   {
     "id": "kr-93",
     "title": "인생의 짧음에 관하여",
+    "originalTitle": "On the Shortness of Life",
     "author": "세네카",
     "translator": "천병희",
     "publisher": "숲",
     "year": 2012,
+    "hasKoreanEdition": true,
     "status": "출간됨",
     "priority": "일반",
     "goodreadsRating": 4.27,
@@ -2647,11 +2833,13 @@ export const KOREAN_BOOKS_DB = [
   },
   {
     "id": "kr-94",
-    "title": "안티고네 / 소크라테스의 변명 (플라톤 전집)",
+    "title": "소크라테스의 변명",
+    "originalTitle": "Apology",
     "author": "플라톤",
     "translator": "천병희",
     "publisher": "숲",
     "year": 2017,
+    "hasKoreanEdition": true,
     "status": "출간됨",
     "priority": "일반",
     "goodreadsRating": 4.21,
@@ -2672,10 +2860,12 @@ export const KOREAN_BOOKS_DB = [
   {
     "id": "kr-95",
     "title": "에세",
+    "originalTitle": "Les Essais",
     "author": "미셸 드 몽테뉴",
     "translator": "손우성",
     "publisher": "동서문화사",
     "year": 2014,
+    "hasKoreanEdition": true,
     "status": "출간됨",
     "priority": "일반",
     "goodreadsRating": 4.18,
@@ -2698,10 +2888,12 @@ export const KOREAN_BOOKS_DB = [
   {
     "id": "kr-96",
     "title": "자유론",
+    "originalTitle": "On Liberty",
     "author": "존 스튜어트 밀",
     "translator": "서병훈",
     "publisher": "책세상",
     "year": 2005,
+    "hasKoreanEdition": true,
     "status": "출간됨",
     "priority": "일반",
     "goodreadsRating": 4.11,
@@ -2725,10 +2917,12 @@ export const KOREAN_BOOKS_DB = [
   {
     "id": "kr-97",
     "title": "역사의 연구",
+    "originalTitle": "A Study of History",
     "author": "아놀드 토인비",
     "translator": "강기철",
     "publisher": "동서문화사",
     "year": 2016,
+    "hasKoreanEdition": true,
     "status": "출간됨",
     "priority": "일반",
     "goodreadsRating": 4.03,
@@ -2751,10 +2945,12 @@ export const KOREAN_BOOKS_DB = [
   {
     "id": "kr-98",
     "title": "로마인 이야기 1",
+    "originalTitle": "ローマ人の物語 I",
     "author": "시오노 나나미",
     "translator": "김석희",
     "publisher": "한길사",
     "year": 1995,
+    "hasKoreanEdition": true,
     "status": "출간됨",
     "priority": "일반",
     "goodreadsRating": 4.15,
@@ -2779,10 +2975,12 @@ export const KOREAN_BOOKS_DB = [
   {
     "id": "kr-99",
     "title": "손자병법",
+    "originalTitle": "孫子兵法",
     "author": "손무",
     "translator": "김원중",
     "publisher": "글항아리",
     "year": 2013,
+    "hasKoreanEdition": true,
     "status": "출간됨",
     "priority": "일반",
     "goodreadsRating": 4.26,
@@ -2807,10 +3005,12 @@ export const KOREAN_BOOKS_DB = [
   {
     "id": "kr-100",
     "title": "창의성을 지휘하라",
+    "originalTitle": "Creativity, Inc.",
     "author": "에드 캣멀",
     "translator": "이경식",
     "publisher": "와이즈베리",
     "year": 2014,
+    "hasKoreanEdition": true,
     "status": "출간됨",
     "priority": "일반",
     "goodreadsRating": 4.25,
@@ -2831,6 +3031,4344 @@ export const KOREAN_BOOKS_DB = [
     ],
     "reason": "픽사의 브레인트러스트와 솔직한 피드백 문화를 통해 실패를 숨기지 않고 걸작을 빚어내는 조직 설계를 보여줍니다.",
     "excerpt": "실패는 피해야 할 악이 아니라 새로운 것을 시도할 때 반드시 치러야 하는 수업료다."
+  },
+  {
+    "id": "kr-101",
+    "title": "생각의 지도",
+    "originalTitle": "The Geography of Thought",
+    "author": "리처드 니스벳",
+    "translator": "최인철",
+    "publisher": "김영사",
+    "year": 2004,
+    "hasKoreanEdition": true,
+    "status": "출간됨",
+    "priority": "일반",
+    "goodreadsRating": 4.04,
+    "shelves": [
+      "psychology",
+      "culture",
+      "philosophy"
+    ],
+    "keywords": [
+      "역발상·지적 독립성",
+      "현장 지식"
+    ],
+    "curators": [
+      "munger",
+      "rosenzweig"
+    ],
+    "reason": "동양의 관계·맥락 중심 사고와 서양의 범주·규칙 중심 사고가 인지 방식과 논쟁을 어떻게 가르는지 실험으로 밝힙니다.",
+    "excerpt": "우리가 세상을 보는 방식은 보편적인 것이 아니라 문화적 생태계가 빚어낸 렌즈다."
+  },
+  {
+    "id": "kr-102",
+    "title": "설계된 우연 (린 스타트업)",
+    "originalTitle": "The Lean Startup",
+    "author": "에릭 리스",
+    "translator": "이창수",
+    "publisher": "인사이트",
+    "year": 2012,
+    "hasKoreanEdition": true,
+    "status": "출간됨",
+    "priority": "일반",
+    "goodreadsRating": 4.11,
+    "shelves": [
+      "business",
+      "entrepreneurship",
+      "product"
+    ],
+    "keywords": [
+      "적응적 설계·장인정신",
+      "현장 지식",
+      "불확실성·확률"
+    ],
+    "curators": [
+      "fried",
+      "bezos",
+      "collison"
+    ],
+    "reason": "완벽한 사업계획서 대신 최소기능제품(MVP)과 빠른 검증 학습 루프로 시장의 불확실성을 줄이는 실행 프레임워크입니다.",
+    "excerpt": "아무도 원하지 않는 제품을 완벽하게 만드는 것만큼 낭비인 일은 없다."
+  },
+  {
+    "id": "kr-103",
+    "title": "스프린트",
+    "originalTitle": "Sprint",
+    "author": "제이크 냅 외",
+    "translator": "박우정",
+    "publisher": "진성북스",
+    "year": 2016,
+    "hasKoreanEdition": true,
+    "status": "출간됨",
+    "priority": "일반",
+    "goodreadsRating": 4.17,
+    "shelves": [
+      "design",
+      "product",
+      "business"
+    ],
+    "keywords": [
+      "적응적 설계·장인정신",
+      "현장 지식"
+    ],
+    "curators": [
+      "fried",
+      "collison",
+      "bezos"
+    ],
+    "reason": "단 5일 만에 핵심 가설을 프로토타입으로 만들고 실제 고객 반응으로 검증하는 압축 설계 프로세스입니다.",
+    "excerpt": "끝없는 토론 대신 5일 안에 손에 잡히는 시제품을 만들어 현실의 심판을 받아라."
+  },
+  {
+    "id": "kr-104",
+    "title": "아이디어 불패의 법칙",
+    "originalTitle": "The Right It",
+    "author": "알베르토 사보이아",
+    "translator": "이지연",
+    "publisher": "인플루엔셜",
+    "year": 2020,
+    "hasKoreanEdition": true,
+    "status": "출간됨",
+    "priority": "일반",
+    "goodreadsRating": 4.2,
+    "shelves": [
+      "business",
+      "entrepreneurship",
+      "experimentation"
+    ],
+    "keywords": [
+      "현장 지식",
+      "불확실성·확률",
+      "적응적 설계·장인정신"
+    ],
+    "curators": [
+      "fried",
+      "bezos",
+      "silver"
+    ],
+    "reason": "설문조사의 ‘생각랜드’ 의견을 배제하고 최소한의 비용으로 ‘나만의 데이터(YODA)’를 수집해 시장성을 판별합니다.",
+    "excerpt": "사람들의 말에 돈을 걸지 말고, 그들의 실제 행동과 지갑이 열리는 데이터에 베팅하라."
+  },
+  {
+    "id": "kr-105",
+    "title": "린 분석",
+    "originalTitle": "Lean Analytics",
+    "author": "앨리스테어 크롤 · 벤저민 요스코비츠",
+    "translator": "한빛미디어 편집부",
+    "publisher": "한빛미디어",
+    "year": 2013,
+    "hasKoreanEdition": true,
+    "status": "출간됨",
+    "priority": "일반",
+    "goodreadsRating": 4.15,
+    "shelves": [
+      "analytics",
+      "business",
+      "startups"
+    ],
+    "keywords": [
+      "불확실성·확률",
+      "인센티브",
+      "현장 지식"
+    ],
+    "curators": [
+      "collison",
+      "bezos",
+      "silver"
+    ],
+    "reason": "허영 지표(Vanity Metrics)를 걷어내고 행동을 바꾸는 단 하나의 핵심 지표(OMTM)로 조직을 정렬하는 법을 다룹니다.",
+    "excerpt": "당신의 행동을 바꾸지 못하는 지표는 단지 기분 좋게 만드는 숫자일 뿐이다."
+  },
+  {
+    "id": "kr-106",
+    "title": "측정의 역설",
+    "originalTitle": "The Tyranny of Metrics",
+    "author": "제리 멀러",
+    "translator": "이은진",
+    "publisher": "웅진지식하우스",
+    "year": 2019,
+    "hasKoreanEdition": true,
+    "status": "출간됨",
+    "priority": "일반",
+    "goodreadsRating": 3.98,
+    "shelves": [
+      "management",
+      "economics",
+      "sociology"
+    ],
+    "keywords": [
+      "인센티브",
+      "시스템 역설"
+    ],
+    "curators": [
+      "munger",
+      "sowell",
+      "rosenzweig"
+    ],
+    "reason": "성과 보상을 수치 지표에 직결시킬 때 구성원이 본질 대신 숫자 조작(게이밍)에 매달리는 굿하트의 법칙을 해부합니다.",
+    "excerpt": "측정 지표가 목표가 되는 순간, 그것은 더 이상 좋은 측정 지표가 아니다."
+  },
+  {
+    "id": "kr-107",
+    "title": "감시 자본주의 시대",
+    "originalTitle": "The Age of Surveillance Capitalism",
+    "author": "쇼샤나 주보프",
+    "translator": "김문주",
+    "publisher": "문학사상",
+    "year": 2019,
+    "hasKoreanEdition": true,
+    "status": "출간됨",
+    "priority": "일반",
+    "goodreadsRating": 4.02,
+    "shelves": [
+      "technology",
+      "economics",
+      "sociology"
+    ],
+    "keywords": [
+      "인센티브",
+      "시스템 역설"
+    ],
+    "curators": [
+      "sowell",
+      "naval",
+      "collison"
+    ],
+    "reason": "행동 잉여 데이터가 예측 상품으로 전환되며 시장과 민주주의의 유인 구조를 재편하는 메커니즘을 추적합니다.",
+    "excerpt": "우리가 무료 서비스를 이용하는 것이 아니라, 우리의 미래 행동이 거래되고 있다."
+  },
+  {
+    "id": "kr-108",
+    "title": "플랫폼 레볼루션",
+    "originalTitle": "Platform Revolution",
+    "author": "제프리 파커 · 마셜 밴 앨스타인 · 상지트 폴 초더리",
+    "translator": "이현경",
+    "publisher": "부키",
+    "year": 2017,
+    "hasKoreanEdition": true,
+    "status": "출간됨",
+    "priority": "일반",
+    "goodreadsRating": 4.08,
+    "shelves": [
+      "business",
+      "economics",
+      "technology"
+    ],
+    "keywords": [
+      "시스템 역설",
+      "인센티브"
+    ],
+    "curators": [
+      "collison",
+      "bezos",
+      "naval"
+    ],
+    "reason": "파이프라인 기업을 대체한 양면 네트워크 효과와 큐레이션·거버넌스 설계의 경제학을 체계화했습니다.",
+    "excerpt": "플랫폼의 핵심 자산은 물리적 설비가 아니라 생산자와 소비자를 연결하는 상호작용의 규칙이다."
+  },
+  {
+    "id": "kr-109",
+    "title": "네트워크 효과의 법칙 (콜드 스타트)",
+    "originalTitle": "The Cold Start Problem",
+    "author": "앤드류 첸",
+    "translator": "김태훈",
+    "publisher": "한국경제신문i",
+    "year": 2022,
+    "hasKoreanEdition": true,
+    "status": "출간됨",
+    "priority": "일반",
+    "goodreadsRating": 4.04,
+    "shelves": [
+      "technology",
+      "business",
+      "network"
+    ],
+    "keywords": [
+      "시스템 역설",
+      "적응적 설계·장인정신"
+    ],
+    "curators": [
+      "collison",
+      "bezos",
+      "naval"
+    ],
+    "reason": "임계 질량(Tipping Point)을 넘기 전의 초기 원자 네트워크 구축부터 포화·역네트워크 효과 방어까지 단계별로 분석합니다.",
+    "excerpt": "네트워크 효과는 저절로 생기지 않는다. 가장 작은 단위의 밀도 높은 연결에서 시작된다."
+  },
+  {
+    "id": "kr-110",
+    "title": "하이 아웃풋 매니지먼트",
+    "originalTitle": "High Output Management",
+    "author": "앤드류 그로브",
+    "translator": "박세령",
+    "publisher": "청림출판",
+    "year": 2018,
+    "hasKoreanEdition": true,
+    "status": "출간됨",
+    "priority": "일반",
+    "goodreadsRating": 4.35,
+    "shelves": [
+      "management",
+      "leadership",
+      "business"
+    ],
+    "keywords": [
+      "현장 지식",
+      "인센티브",
+      "시스템 역설"
+    ],
+    "curators": [
+      "bezos",
+      "collison",
+      "musk",
+      "munger"
+    ],
+    "reason": "매니저의 산출물은 팀의 산출물이라는 정의 아래 레버리지 활동·OKR·병목 관리의 실전 원리를 정립한 경영 바이블입니다.",
+    "excerpt": "정보가 가장 풍부한 현장의 실무자에게 결정권을 위임하되, 명확한 지표로 정렬하라."
+  },
+  {
+    "id": "kr-111",
+    "title": "편집광만이 살아남는다",
+    "originalTitle": "Only the Paranoid Survive",
+    "author": "앤드류 그로브",
+    "translator": "장세현",
+    "publisher": "세종서적",
+    "year": 2002,
+    "hasKoreanEdition": true,
+    "status": "절판/희귀",
+    "priority": "일반",
+    "goodreadsRating": 4.13,
+    "shelves": [
+      "business",
+      "strategy",
+      "technology"
+    ],
+    "keywords": [
+      "시스템 역설",
+      "역발상·지적 독립성"
+    ],
+    "curators": [
+      "bezos",
+      "musk",
+      "munger"
+    ],
+    "reason": "기술·경쟁 규칙이 10배로 변하는 ‘전략적 변곡점(Strategic Inflection Point)’을 포착해 조직을 재창조한 기록입니다.",
+    "excerpt": "성공은 안주를 낳고, 안주는 변곡점 앞에서 기업을 무너뜨린다."
+  },
+  {
+    "id": "kr-112",
+    "title": "컨테이저스 전략적 입소문",
+    "originalTitle": "Contagious",
+    "author": "조나 버거",
+    "translator": "정지현",
+    "publisher": "문학동네",
+    "year": 2013,
+    "hasKoreanEdition": true,
+    "status": "출간됨",
+    "priority": "일반",
+    "goodreadsRating": 4.03,
+    "shelves": [
+      "marketing",
+      "psychology",
+      "sociology"
+    ],
+    "keywords": [
+      "인센티브",
+      "시스템 역설"
+    ],
+    "curators": [
+      "naval",
+      "collison"
+    ],
+    "reason": "사회적 화폐·계기·감성·대중성·실용적 가치·이야기라는 6가지 전염 메커니즘으로 아이디어 확산을 설명합니다.",
+    "excerpt": "사람들이 공유하는 이유는 제품이 좋아서가 아니라 공유하는 행위가 자신을 드러내기 때문이다."
+  },
+  {
+    "id": "kr-113",
+    "title": "티핑 포인트",
+    "originalTitle": "The Tipping Point",
+    "author": "말콤 글래드웰",
+    "translator": "임옥희",
+    "publisher": "21세기북스",
+    "year": 2004,
+    "hasKoreanEdition": true,
+    "status": "출간됨",
+    "priority": "일반",
+    "goodreadsRating": 3.99,
+    "shelves": [
+      "sociology",
+      "psychology",
+      "nonfiction"
+    ],
+    "keywords": [
+      "시스템 역설",
+      "불확실성·확률"
+    ],
+    "curators": [
+      "silver",
+      "munger"
+    ],
+    "reason": "소수의 연결자·메이븐·세일즈맨과 미세한 맥락 변화가 사회적 유행의 임계점을 돌파시키는 과정을 조명합니다.",
+    "excerpt": "거대한 변화는 거대한 원인에서가 아니라 임계점을 넘긴 작은 균열에서 폭발한다."
+  },
+  {
+    "id": "kr-114",
+    "title": "아웃라이어",
+    "originalTitle": "Outliers",
+    "author": "말콤 글래드웰",
+    "translator": "노정태",
+    "publisher": "김영사",
+    "year": 2009,
+    "hasKoreanEdition": true,
+    "status": "출간됨",
+    "priority": "일반",
+    "goodreadsRating": 4.19,
+    "shelves": [
+      "psychology",
+      "sociology",
+      "nonfiction"
+    ],
+    "keywords": [
+      "불확실성·확률",
+      "현장 지식"
+    ],
+    "curators": [
+      "rosenzweig",
+      "silver",
+      "munger"
+    ],
+    "reason": "개인의 천재성 신화 뒤에 숨은 출생 시점·문화적 유산·1만 시간의 축적과 우연한 기회의 결합을 추적합니다.",
+    "excerpt": "성공한 사람들은 결코 혼자 힘으로 정상에 오르지 않았다. 그들은 숨겨진 이점의 수혜자들이다."
+  },
+  {
+    "id": "kr-115",
+    "title": "다윗과 골리앗",
+    "originalTitle": "David and Goliath",
+    "author": "말콤 글래드웰",
+    "translator": "선우현",
+    "publisher": "21세기북스",
+    "year": 2013,
+    "hasKoreanEdition": true,
+    "status": "출간됨",
+    "priority": "일반",
+    "goodreadsRating": 3.98,
+    "shelves": [
+      "psychology",
+      "history",
+      "strategy"
+    ],
+    "keywords": [
+      "역발상·지적 독립성",
+      "시스템 역설"
+    ],
+    "curators": [
+      "taleb",
+      "fried",
+      "munger"
+    ],
+    "reason": "약점이 강점이 되고 거대함이 취약성으로 바뀌는 비대칭 경쟁과 역전 전략의 사례들을 해부합니다.",
+    "excerpt": "거인의 힘은 정면 대결에서는 압도적이지만, 규칙을 바꾸는 순간 가장 큰 짐이 된다."
+  },
+  {
+    "id": "kr-116",
+    "title": "넛지: 파이널 에디션",
+    "originalTitle": "Nudge: The Final Edition",
+    "author": "리처드 탈러 · 캐스 선스타인",
+    "translator": "안진환",
+    "publisher": "리더스북",
+    "year": 2022,
+    "hasKoreanEdition": true,
+    "status": "출간됨",
+    "priority": "일반",
+    "goodreadsRating": 4.18,
+    "shelves": [
+      "behavioral-economics",
+      "psychology",
+      "policy"
+    ],
+    "keywords": [
+      "인센티브",
+      "적응적 설계·장인정신"
+    ],
+    "curators": [
+      "munger",
+      "sowell",
+      "collison"
+    ],
+    "reason": "디폴트 옵션·슬러지(Sludge) 제거·피드백 설계를 통해 제도와 서비스의 마찰 비용을 줄이는 선택 설계 완결판입니다.",
+    "excerpt": "사람들이 더 나은 결정을 내리게 하려면 설교하지 말고 불필요한 마찰(슬러지)부터 걷어내라."
+  },
+  {
+    "id": "kr-117",
+    "title": "설계자의 시선 (The Timeless Way of Building)",
+    "originalTitle": "The Timeless Way of Building",
+    "author": "크리스토퍼 알렉산더",
+    "translator": "조영민",
+    "publisher": "한길아트",
+    "year": 2013,
+    "hasKoreanEdition": true,
+    "status": "절판/희귀",
+    "priority": "일반",
+    "goodreadsRating": 4.38,
+    "shelves": [
+      "architecture",
+      "design",
+      "philosophy"
+    ],
+    "keywords": [
+      "적응적 설계·장인정신",
+      "현장 지식",
+      "시스템 역설"
+    ],
+    "curators": [
+      "fried",
+      "collison",
+      "bezos"
+    ],
+    "reason": "살아있는 공간과 소프트웨어 아키텍처의 원형이 된 ‘패턴 언어’와 점진적·유기적 설계 철학의 원전입니다.",
+    "excerpt": "위대한 구조는 청사진의 강제가 아니라 살아있는 패턴들이 현장에 적응하며 자라날 때 탄생한다."
+  },
+  {
+    "id": "kr-118",
+    "title": "패턴 랭귀지",
+    "originalTitle": "A Pattern Language",
+    "author": "크리스토퍼 알렉산더 외",
+    "translator": "강현주 · 심우갑",
+    "publisher": "인사이트",
+    "year": 2013,
+    "hasKoreanEdition": true,
+    "status": "출간됨",
+    "priority": "일반",
+    "goodreadsRating": 4.35,
+    "shelves": [
+      "architecture",
+      "design",
+      "systems"
+    ],
+    "keywords": [
+      "적응적 설계·장인정신",
+      "현장 지식"
+    ],
+    "curators": [
+      "fried",
+      "collison"
+    ],
+    "reason": "도시·건물·방의 스케일을 넘나들며 반복되는 설계 문제와 검증된 해법을 253개의 연결된 패턴으로 체계화했습니다.",
+    "excerpt": "모든 패턴은 더 큰 패턴의 일부이며 동시에 더 작은 패턴들을 품는 살아있는 네트워크다."
+  },
+  {
+    "id": "kr-119",
+    "title": "클린 아키텍처",
+    "originalTitle": "Clean Architecture",
+    "author": "로버트 C. 마틴",
+    "translator": "송준이",
+    "publisher": "인사이트",
+    "year": 2019,
+    "hasKoreanEdition": true,
+    "status": "출간됨",
+    "priority": "일반",
+    "goodreadsRating": 4.21,
+    "shelves": [
+      "software",
+      "engineering",
+      "design"
+    ],
+    "keywords": [
+      "적응적 설계·장인정신",
+      "시스템 역설"
+    ],
+    "curators": [
+      "collison",
+      "fried"
+    ],
+    "reason": "세부 구현(DB·프레임워크)에 대한 의존성을 역전시켜 시간이 지나도 변경 비용이 폭증하지 않는 소프트웨어 구조를 설계합니다.",
+    "excerpt": "좋은 아키텍처는 중요한 결정을 최대한 뒤로 미룰 수 있게 해주는 구조다."
+  },
+  {
+    "id": "kr-120",
+    "title": "리팩터링 2판",
+    "originalTitle": "Refactoring",
+    "author": "마틴 파울러",
+    "translator": "개앞맵시 · 남기혁",
+    "publisher": "한빛미디어",
+    "year": 2020,
+    "hasKoreanEdition": true,
+    "status": "출간됨",
+    "priority": "일반",
+    "goodreadsRating": 4.28,
+    "shelves": [
+      "software",
+      "craft",
+      "engineering"
+    ],
+    "keywords": [
+      "적응적 설계·장인정신",
+      "현장 지식"
+    ],
+    "curators": [
+      "fried",
+      "collison"
+    ],
+    "reason": "겉으로 드러나는 동작은 유지한 채 내부 구조를 작은 단계로 꾸준히 개선해 기술 부채를 통제하는 장인 기법입니다.",
+    "excerpt": "컴퓨터가 이해하는 코드는 누구나 짜지만, 인간이 이해하는 코드를 짜는 것이 진짜 실력이다."
+  },
+  {
+    "id": "kr-121",
+    "title": "피닉스 프로젝트",
+    "originalTitle": "The Phoenix Project",
+    "author": "진 킴 · 케빈 베어 · 조지 스패포드",
+    "translator": "김정혜",
+    "publisher": "에이콘출판",
+    "year": 2015,
+    "hasKoreanEdition": true,
+    "status": "출간됨",
+    "priority": "일반",
+    "goodreadsRating": 4.28,
+    "shelves": [
+      "software",
+      "business",
+      "systems"
+    ],
+    "keywords": [
+      "시스템 역설",
+      "현장 지식",
+      "적응적 설계·장인정신"
+    ],
+    "curators": [
+      "bezos",
+      "collison",
+      "musk"
+    ],
+    "reason": "제조업의 제약이론(TOC)을 IT·소프트웨어 배포 파이프라인에 적용해 병목과 대기열을 해소하는 비즈니스 소설입니다.",
+    "excerpt": "병목 지점이 아닌 곳에서 이루어지는 모든 최적화는 시스템 전체 관점에서 착시에 불과하다."
+  },
+  {
+    "id": "kr-122",
+    "title": "더 골 (The Goal)",
+    "originalTitle": "The Goal",
+    "author": "엘리 골드랫",
+    "translator": "김일운 · 김진용",
+    "publisher": "동양북스",
+    "year": 2017,
+    "hasKoreanEdition": true,
+    "status": "출간됨",
+    "priority": "일반",
+    "goodreadsRating": 4.2,
+    "shelves": [
+      "business",
+      "management",
+      "systems"
+    ],
+    "keywords": [
+      "시스템 역설",
+      "현장 지식",
+      "인센티브"
+    ],
+    "curators": [
+      "bezos",
+      "musk",
+      "munger"
+    ],
+    "reason": "부분 최적화가 전체 시스템을 망가뜨리는 원리를 파헤치고 제약 조건(병목)에 모든 개선을 집중하는 제약이론의 고전입니다.",
+    "excerpt": "시스템의 전체 산출량은 가장 좁은 병목의 처리량에 의해 결정된다."
+  },
+  {
+    "id": "kr-123",
+    "title": "도요타 방식",
+    "originalTitle": "The Toyota Way",
+    "author": "제프리 라이커",
+    "translator": "이재규",
+    "publisher": "비즈니스북스",
+    "year": 2014,
+    "hasKoreanEdition": true,
+    "status": "출간됨",
+    "priority": "일반",
+    "goodreadsRating": 4.1,
+    "shelves": [
+      "business",
+      "manufacturing",
+      "systems"
+    ],
+    "keywords": [
+      "현장 지식",
+      "적응적 설계·장인정신",
+      "시스템 역설"
+    ],
+    "curators": [
+      "musk",
+      "bezos",
+      "fried"
+    ],
+    "reason": "현지현물(Genchi Genbutsu), 안돈 코드의 즉시 정지, 지속적 개선(카이젠)으로 품질과 속도를 동시에 잡은 현장 시스템입니다.",
+    "excerpt": "문제를 해결하려면 회의실이 아니라 문제가 일어나는 현장 바닥으로 직접 걸어가서 보라."
+  },
+  {
+    "id": "kr-124",
+    "title": "세상을 바꾼 기계 (린 생산 방식)",
+    "originalTitle": "The Machine That Changed the World",
+    "author": "제임스 워맥 · 대니얼 존스 · 대니얼 루스",
+    "translator": "김현철",
+    "publisher": "비즈니스북스",
+    "year": 2008,
+    "hasKoreanEdition": true,
+    "status": "절판/희귀",
+    "priority": "일반",
+    "goodreadsRating": 4.02,
+    "shelves": [
+      "business",
+      "manufacturing",
+      "economics"
+    ],
+    "keywords": [
+      "시스템 역설",
+      "적응적 설계·장인정신"
+    ],
+    "curators": [
+      "musk",
+      "bezos"
+    ],
+    "reason": "대량 생산의 낭비와 재고를 걷어내고 공급망 전체의 흐름을 동기화한 린(Lean) 시스템의 원리를 실증합니다.",
+    "excerpt": "재고는 자산이 아니라 시스템의 결함과 불균형을 가리는 진통제다."
+  },
+  {
+    "id": "kr-125",
+    "title": "워런 버핏의 주주서한",
+    "originalTitle": "The Essays of Warren Buffett",
+    "author": "워런 버핏 · 로렌스 커닝햄 엮음",
+    "translator": "이건",
+    "publisher": "에프엔미디어",
+    "year": 2019,
+    "hasKoreanEdition": true,
+    "status": "출간됨",
+    "priority": "일반",
+    "goodreadsRating": 4.46,
+    "shelves": [
+      "investing",
+      "business",
+      "finance"
+    ],
+    "keywords": [
+      "인센티브",
+      "역발상·지적 독립성"
+    ],
+    "curators": [
+      "munger",
+      "bezos",
+      "naval"
+    ],
+    "reason": "기업 지배구조, 회계 착시, 내재가치 평가, 경영진과 주주의 이해관계 일치에 관한 버핏의 원문 에세이 집대성입니다.",
+    "excerpt": "경영진의 인센티브가 주당 내재가치 증대가 아니라 외형 확장에 묶여 있다면 주주는 반드시 대가를 치른다."
+  },
+  {
+    "id": "kr-126",
+    "title": "위대한 기업에 투자하라",
+    "originalTitle": "Common Stocks and Uncommon Profits",
+    "author": "필립 피셔",
+    "translator": "정순섭 · 박정태",
+    "publisher": "국일증권경제연구소",
+    "year": 2005,
+    "hasKoreanEdition": true,
+    "status": "출간됨",
+    "priority": "일반",
+    "goodreadsRating": 4.25,
+    "shelves": [
+      "investing",
+      "business",
+      "research"
+    ],
+    "keywords": [
+      "현장 지식",
+      "역발상·지적 독립성"
+    ],
+    "curators": [
+      "munger",
+      "bezos"
+    ],
+    "reason": "재무제표 너머 경쟁사·고객·공급업체를 발로 뛰어 취재하는 ‘사실 수집(Scuttlebutt)’ 리서치 기법의 고전입니다.",
+    "excerpt": "숫자는 과거를 보여줄 뿐이지만, 현장 사람들의 평판은 기업의 미래 경쟁력을 말해준다."
+  },
+  {
+    "id": "kr-127",
+    "title": "전설로 떠나는 월가의 영웅",
+    "originalTitle": "One Up On Wall Street",
+    "author": "피터 린치 · 존 로스차일드",
+    "translator": "이건",
+    "publisher": "국일증권경제연구소",
+    "year": 2017,
+    "hasKoreanEdition": true,
+    "status": "출간됨",
+    "priority": "일반",
+    "goodreadsRating": 4.26,
+    "shelves": [
+      "investing",
+      "finance",
+      "classics"
+    ],
+    "keywords": [
+      "현장 지식",
+      "역발상·지적 독립성"
+    ],
+    "curators": [
+      "munger",
+      "naval"
+    ],
+    "reason": "월가 애널리스트보다 소비자와 현장 종사자가 일상에서 먼저 발견하는 정보 우위와 단순한 사업 이해의 힘을 강조합니다.",
+    "excerpt": "그릴 줄도 모르는 복잡한 사업 모델에는 절대 투자하지 마라."
+  },
+  {
+    "id": "kr-128",
+    "title": "안전마진 (현명한 가치투자)",
+    "originalTitle": "Margin of Safety",
+    "author": "세스 클라만",
+    "translator": "김재현",
+    "publisher": "에프엔미디어",
+    "year": 2019,
+    "hasKoreanEdition": true,
+    "status": "절판/희귀",
+    "priority": "일반",
+    "goodreadsRating": 4.45,
+    "shelves": [
+      "investing",
+      "finance",
+      "risk"
+    ],
+    "keywords": [
+      "불확실성·확률",
+      "역발상·지적 독립성"
+    ],
+    "curators": [
+      "munger",
+      "taleb",
+      "naval"
+    ],
+    "reason": "예측 불가능한 시장과 제도적 강제 매도 속에서 하방 위험을 원천 차단하는 가치투자의 전설적 저작입니다.",
+    "excerpt": "가치투자는 예측의 정확성이 아니라 틀렸을 때도 살아남을 수 있는 안전마진의 크기에서 나온다."
+  },
+  {
+    "id": "kr-129",
+    "title": "가치투자의 비밀",
+    "originalTitle": "Value Investing: From Graham to Buffett and Beyond",
+    "author": "브루스 그린월드 외",
+    "translator": "이건",
+    "publisher": "에프엔미디어",
+    "year": 2022,
+    "hasKoreanEdition": true,
+    "status": "출간됨",
+    "priority": "일반",
+    "goodreadsRating": 4.18,
+    "shelves": [
+      "investing",
+      "finance",
+      "strategy"
+    ],
+    "keywords": [
+      "역발상·지적 독립성",
+      "인센티브"
+    ],
+    "curators": [
+      "munger",
+      "naval"
+    ],
+    "reason": "자산가치·수익력가치·프랜차이즈(진입장벽)를 분리해 경쟁 우위의 실체를 계량적으로 검증하는 틀을 제시합니다.",
+    "excerpt": "진입장벽이 없는 성장은 가치를 파괴할 뿐이다."
+  },
+  {
+    "id": "kr-130",
+    "title": "돈의 역사",
+    "originalTitle": "The Ascent of Money",
+    "author": "니얼 퍼거슨",
+    "translator": "김선영",
+    "publisher": "민음사",
+    "year": 2010,
+    "hasKoreanEdition": true,
+    "status": "출간됨",
+    "priority": "일반",
+    "goodreadsRating": 4.02,
+    "shelves": [
+      "history",
+      "finance",
+      "economics"
+    ],
+    "keywords": [
+      "에너지·문명 거시사",
+      "시스템 역설"
+    ],
+    "curators": [
+      "morris",
+      "munger",
+      "taleb"
+    ],
+    "reason": "화폐·채권·주식·보험·부동산의 진화가 제국의 흥망과 금융 위기를 어떻게 추동했는지 조망한 금융 문명사입니다.",
+    "excerpt": "금융 혁신은 인류 번영을 가속했지만, 동시에 위기의 전염 속도도 기하급수적으로 높였다."
+  },
+  {
+    "id": "kr-131",
+    "title": "부채, 그 첫 5000년",
+    "originalTitle": "Debt: The First 5000 Years",
+    "author": "데이비드 그레이버",
+    "translator": "정명진",
+    "publisher": "부글북스",
+    "year": 2011,
+    "hasKoreanEdition": true,
+    "status": "출간됨",
+    "priority": "일반",
+    "goodreadsRating": 4.17,
+    "shelves": [
+      "anthropology",
+      "history",
+      "economics"
+    ],
+    "keywords": [
+      "에너지·문명 거시사",
+      "인센티브"
+    ],
+    "curators": [
+      "morris",
+      "sowell"
+    ],
+    "reason": "물물교환 신화를 뒤집고 신용과 부채의 사회적 관계가 화폐·법·국가 제도를 낳은 5천 년의 역사를 추적합니다.",
+    "excerpt": "시장은 국가 없이 자연 발생한 것이 아니라 국가의 조세와 군사·신용 제도와 함께 얽혀 진화했다."
+  },
+  {
+    "id": "kr-132",
+    "title": "교역의 세계사",
+    "originalTitle": "A Splendid Exchange",
+    "author": "윌리엄 번스타인",
+    "translator": "최파일",
+    "publisher": "페이퍼로드",
+    "year": 2012,
+    "hasKoreanEdition": true,
+    "status": "출간됨",
+    "priority": "일반",
+    "goodreadsRating": 4.13,
+    "shelves": [
+      "history",
+      "economics",
+      "trade"
+    ],
+    "keywords": [
+      "에너지·문명 거시사",
+      "인센티브"
+    ],
+    "curators": [
+      "morris",
+      "sowell",
+      "collison"
+    ],
+    "reason": "향신료·비단·커피부터 현대 컨테이너선까지 장거리 무역로가 문명 교류와 경제 성장을 이끈 궤적을 그립니다.",
+    "excerpt": "무역은 단순한 물자 교환이 아니라 아이디어와 제도가 국경을 넘어 전파되는 통로다."
+  },
+  {
+    "id": "kr-133",
+    "title": "부의 탄생",
+    "originalTitle": "The Birth of Plenty",
+    "author": "윌리엄 번스타인",
+    "translator": "김홍식",
+    "publisher": "시공사",
+    "year": 2006,
+    "hasKoreanEdition": true,
+    "status": "절판/희귀",
+    "priority": "일반",
+    "goodreadsRating": 4.08,
+    "shelves": [
+      "history",
+      "economics",
+      "science"
+    ],
+    "keywords": [
+      "에너지·문명 거시사",
+      "인센티브"
+    ],
+    "curators": [
+      "morris",
+      "sowell",
+      "munger"
+    ],
+    "reason": "재산권·과학적 합리주의·자본시장·운송과 통신이라는 4가지 제도가 결합하며 인류가 빈곤의 덫을 탈출한 원리를 밝힙니다.",
+    "excerpt": "기술 발명만으로는 번영이 지속되지 않는다. 그것을 보호하고 자본을 연결하는 제도가 필수적이다."
+  },
+  {
+    "id": "kr-134",
+    "title": "왜 어떤 나라는 부유하고 어떤 나라는 가난한가",
+    "originalTitle": "The Wealth and Poverty of Nations",
+    "author": "데이비드 랜즈",
+    "translator": "이영희",
+    "publisher": "신영사",
+    "year": 2001,
+    "hasKoreanEdition": true,
+    "status": "절판/희귀",
+    "priority": "일반",
+    "goodreadsRating": 4.01,
+    "shelves": [
+      "history",
+      "economics",
+      "sociology"
+    ],
+    "keywords": [
+      "에너지·문명 거시사",
+      "인센티브"
+    ],
+    "curators": [
+      "morris",
+      "sowell"
+    ],
+    "reason": "지리적 조건과 함께 개방적 탐구 문화, 제도적 유인이 근대 산업혁명의 승패를 가른 역사적 원인을 비교합니다.",
+    "excerpt": "지식을 두려워하고 닫아건 제국은 제아무리 거대해도 결국 정체된다."
+  },
+  {
+    "id": "kr-135",
+    "title": "권력과 진보",
+    "originalTitle": "Power and Progress",
+    "author": "대런 애쓰모글루 · 사이먼 존슨",
+    "translator": "이영래",
+    "publisher": "생각의힘",
+    "year": 2023,
+    "hasKoreanEdition": true,
+    "status": "출간됨",
+    "priority": "일반",
+    "goodreadsRating": 4.06,
+    "shelves": [
+      "economics",
+      "technology",
+      "history"
+    ],
+    "keywords": [
+      "인센티브",
+      "시스템 역설",
+      "에너지·문명 거시사"
+    ],
+    "curators": [
+      "sowell",
+      "morris",
+      "collison"
+    ],
+    "reason": "기술 혁신이 자동으로 모두의 번영을 낳는 것이 아니라 제도와 권력 균형에 따라 불평등과 번영이 갈림을 논증합니다.",
+    "excerpt": "기술의 방향은 물리 법칙이 아니라 누가 그 기술의 수익과 통제권을 쥐느냐에 달려 있다."
+  },
+  {
+    "id": "kr-136",
+    "title": "좁은 회랑",
+    "originalTitle": "The Narrow Corridor",
+    "author": "대런 애쓰모글루 · 제임스 로빈슨",
+    "translator": "박세연",
+    "publisher": "시공사",
+    "year": 2020,
+    "hasKoreanEdition": true,
+    "status": "출간됨",
+    "priority": "일반",
+    "goodreadsRating": 4.16,
+    "shelves": [
+      "politics",
+      "history",
+      "economics"
+    ],
+    "keywords": [
+      "시스템 역설",
+      "인센티브"
+    ],
+    "curators": [
+      "sowell",
+      "morris",
+      "munger"
+    ],
+    "reason": "강력한 국가 권력과 조직화된 시민 사회가 팽팽한 긴장을 유지하는 ‘좁은 회랑’ 속에서만 자유가 자라남을 보입니다.",
+    "excerpt": "자유는 국가의 부재가 아니라 국가와 사회가 서로를 견제하는 아슬아슬한 균형의 산물이다."
+  },
+  {
+    "id": "kr-137",
+    "title": "정치 질서의 기원",
+    "originalTitle": "The Origins of Political Order",
+    "author": "프랜시스 후쿠야마",
+    "translator": "함규진",
+    "publisher": "웅진지식하우스",
+    "year": 2012,
+    "hasKoreanEdition": true,
+    "status": "출간됨",
+    "priority": "일반",
+    "goodreadsRating": 4.17,
+    "shelves": [
+      "politics",
+      "history",
+      "sociology"
+    ],
+    "keywords": [
+      "시스템 역설",
+      "에너지·문명 거시사"
+    ],
+    "curators": [
+      "morris",
+      "sowell"
+    ],
+    "reason": "혈연 부족 사회를 넘어 근대적 국가·법의 지배·책임지는 정부가 형성되고 때로는 친족 회귀로 쇠퇴하는 역사를 추적합니다.",
+    "excerpt": "제도는 한 번 만들어지면 영원한 것이 아니라 지속적인 적응 없이는 기득권에 포획된다."
+  },
+  {
+    "id": "kr-138",
+    "title": "정의란 무엇인가",
+    "originalTitle": "Justice",
+    "author": "마이클 샌델",
+    "translator": "김명철",
+    "publisher": "와이즈베리",
+    "year": 2014,
+    "hasKoreanEdition": true,
+    "status": "출간됨",
+    "priority": "일반",
+    "goodreadsRating": 4.02,
+    "shelves": [
+      "philosophy",
+      "ethics",
+      "politics"
+    ],
+    "keywords": [
+      "역발상·지적 독립성",
+      "인센티브"
+    ],
+    "curators": [
+      "sowell",
+      "munger"
+    ],
+    "reason": "공리주의·자유지상주의·칸트·아리스토텔레스의 관점을 현실 딜레마에 대입해 사회 규칙의 도덕적 전제를 점검합니다.",
+    "excerpt": "시장 가격만으로는 측정할 수 없는 시민적 미덕과 공동선의 경계를 물어야 한다."
+  },
+  {
+    "id": "kr-139",
+    "title": "돈으로 살 수 없는 것들",
+    "originalTitle": "What Money Can't Buy",
+    "author": "마이클 샌델",
+    "translator": "안기순",
+    "publisher": "와이즈베리",
+    "year": 2012,
+    "hasKoreanEdition": true,
+    "status": "출간됨",
+    "priority": "일반",
+    "goodreadsRating": 3.92,
+    "shelves": [
+      "philosophy",
+      "economics",
+      "ethics"
+    ],
+    "keywords": [
+      "인센티브",
+      "시스템 역설"
+    ],
+    "curators": [
+      "sowell",
+      "munger"
+    ],
+    "reason": "금전적 인센티브가 교육·건강·시민 영역으로 침투할 때 본래의 내재적 규범을 밀어내는 ‘구축 효과’를 분석합니다.",
+    "excerpt": "시장 논리를 모든 영역에 도입하면 거래되는 대상의 가치 자체가 변질된다."
+  },
+  {
+    "id": "kr-140",
+    "title": "이기적 경제학",
+    "originalTitle": "The Armchair Economist",
+    "author": "스티븐 랜즈버그",
+    "translator": "김민주 · 송희령",
+    "publisher": "웅진지식하우스",
+    "year": 2009,
+    "hasKoreanEdition": true,
+    "status": "출간됨",
+    "priority": "일반",
+    "goodreadsRating": 4.04,
+    "shelves": [
+      "economics",
+      "nonfiction",
+      "incentives"
+    ],
+    "keywords": [
+      "인센티브",
+      "역발상·지적 독립성"
+    ],
+    "curators": [
+      "sowell",
+      "munger"
+    ],
+    "reason": "사람들은 인센티브에 반응한다는 단 하나의 명제로 안전벨트 규제부터 세금·환경 정책의 역설을 명쾌히 풉니다.",
+    "excerpt": "경제학의 핵심은 네 단어로 요약된다. ‘사람들은 인센티브에 반응한다.’ 나머지는 전부 주석이다."
+  },
+  {
+    "id": "kr-141",
+    "title": "사다리 걷어차기",
+    "originalTitle": "Kicking Away the Ladder",
+    "author": "장하준",
+    "translator": "형선호",
+    "publisher": "부키",
+    "year": 2004,
+    "hasKoreanEdition": true,
+    "status": "출간됨",
+    "priority": "일반",
+    "goodreadsRating": 4.05,
+    "shelves": [
+      "economics",
+      "history",
+      "politics"
+    ],
+    "keywords": [
+      "역발상·지적 독립성",
+      "인센티브"
+    ],
+    "curators": [
+      "sowell",
+      "morris"
+    ],
+    "reason": "선진국들이 과거 자국 산업을 키울 때 썼던 보호·육성 제도와 후발국에 요구하는 자유무역 규범의 역사적 간극을 짚습니다.",
+    "excerpt": "현재의 지배적 경제 통념을 역사적 맥락과 대조해보면 전혀 다른 그림이 드러난다."
+  },
+  {
+    "id": "kr-142",
+    "title": "나쁜 사마리아인들",
+    "originalTitle": "Bad Samaritans",
+    "author": "장하준",
+    "translator": "이순희",
+    "publisher": "부키",
+    "year": 2007,
+    "hasKoreanEdition": true,
+    "status": "출간됨",
+    "priority": "일반",
+    "goodreadsRating": 4.03,
+    "shelves": [
+      "economics",
+      "politics",
+      "history"
+    ],
+    "keywords": [
+      "역발상·지적 독립성",
+      "인센티브"
+    ],
+    "curators": [
+      "sowell",
+      "munger"
+    ],
+    "reason": "단기 비교우위 논리만 따르면 역량 축적의 사다리를 오를 수 없다는 발전경제학적 반론을 제시합니다.",
+    "excerpt": "시장의 효율성과 장기적 생산 역량의 육성은 때로 날카로운 트레이드오프를 낳는다."
+  },
+  {
+    "id": "kr-143",
+    "title": "자본주의의 미래",
+    "originalTitle": "The Future of Capitalism",
+    "author": "폴 콜리어",
+    "translator": "이현",
+    "publisher": "웅진지식하우스",
+    "year": 2019,
+    "hasKoreanEdition": true,
+    "status": "출간됨",
+    "priority": "일반",
+    "goodreadsRating": 3.96,
+    "shelves": [
+      "economics",
+      "sociology",
+      "politics"
+    ],
+    "keywords": [
+      "인센티브",
+      "시스템 역설"
+    ],
+    "curators": [
+      "sowell",
+      "collison"
+    ],
+    "reason": "지리적 양극화와 교육 격차로 균열이 생긴 현대 자본주의를 윤리적 상호성과 실용적 제도로 복원하는 해법을 모색합니다.",
+    "excerpt": "이념적 극단 대신 현장의 작동 결과를 기준으로 제도를 수선하는 실용주의가 필요하다."
+  },
+  {
+    "id": "kr-144",
+    "title": "빈곤의 종말",
+    "originalTitle": "The End of Poverty",
+    "author": "제프리 삭스",
+    "translator": "김현구",
+    "publisher": "21세기북스",
+    "year": 2006,
+    "hasKoreanEdition": true,
+    "status": "출간됨",
+    "priority": "일반",
+    "goodreadsRating": 3.9,
+    "shelves": [
+      "economics",
+      "development",
+      "politics"
+    ],
+    "keywords": [
+      "에너지·문명 거시사",
+      "시스템 역설"
+    ],
+    "curators": [
+      "morris",
+      "sowell"
+    ],
+    "reason": "질병·지리적 고립·인프라 결핍이라는 빈곤의 덫을 깨기 위한 대규모 개발 개입의 논리와 한계를 보여주는 논쟁작입니다.",
+    "excerpt": "거시적 처방이 현장의 분산된 지식과 부딪힐 때 어떤 쟁점이 생기는지 성찰하게 한다."
+  },
+  {
+    "id": "kr-145",
+    "title": "지리의 힘",
+    "originalTitle": "Prisoners of Geography",
+    "author": "팀 마샬",
+    "translator": "김미선",
+    "publisher": "사이",
+    "year": 2016,
+    "hasKoreanEdition": true,
+    "status": "출간됨",
+    "priority": "일반",
+    "goodreadsRating": 4.19,
+    "shelves": [
+      "geopolitics",
+      "history",
+      "geography"
+    ],
+    "keywords": [
+      "에너지·문명 거시사",
+      "현장 지식"
+    ],
+    "curators": [
+      "morris",
+      "musk"
+    ],
+    "reason": "산맥·강·해협·기후라는 변하지 않는 물리적 지형이 강대국의 전략과 역사적 제약을 어떻게 결정짓는지 해부합니다.",
+    "excerpt": "지도자의 의지는 바뀌어도 산맥과 바다는 그 자리에 남아 국가의 선택지를 제한한다."
+  },
+  {
+    "id": "kr-146",
+    "title": "지리의 힘 2",
+    "originalTitle": "The Power of Geography",
+    "author": "팀 마샬",
+    "translator": "김미선",
+    "publisher": "사이",
+    "year": 2021,
+    "hasKoreanEdition": true,
+    "status": "출간됨",
+    "priority": "일반",
+    "goodreadsRating": 4.11,
+    "shelves": [
+      "geopolitics",
+      "history",
+      "politics"
+    ],
+    "keywords": [
+      "에너지·문명 거시사",
+      "시스템 역설"
+    ],
+    "curators": [
+      "morris",
+      "musk"
+    ],
+    "reason": "우주·사헬·북극·해협 등 새로운 지정학적 병목 지점에서 벌어지는 에너지와 자원 경쟁을 조망합니다.",
+    "excerpt": "기술이 발전할수록 오히려 희토류와 궤도, 해협 같은 물리적 병목의 가치가 높아진다."
+  },
+  {
+    "id": "kr-147",
+    "title": "더 퀘스트 (에너지의 지배)",
+    "originalTitle": "The Quest",
+    "author": "대니얼 예긴",
+    "translator": "이주만 · 유영수",
+    "publisher": "한국경제신문i",
+    "year": 2013,
+    "hasKoreanEdition": true,
+    "status": "출간됨",
+    "priority": "일반",
+    "goodreadsRating": 4.14,
+    "shelves": [
+      "energy",
+      "history",
+      "economics"
+    ],
+    "keywords": [
+      "에너지·문명 거시사",
+      "시스템 역설"
+    ],
+    "curators": [
+      "musk",
+      "morris",
+      "bezos"
+    ],
+    "reason": "석유 지정학부터 전력망·셰일 혁명·재생에너지까지 현대 경제를 움직이는 에너지 공급망의 이면을 추적합니다.",
+    "excerpt": "현대 문명의 혈관인 에너지 시스템은 지정학과 기술, 자본이 교차하는 거대 복합체다."
+  },
+  {
+    "id": "kr-148",
+    "title": "뉴 맵",
+    "originalTitle": "The New Map",
+    "author": "대니얼 예긴",
+    "translator": "김태훈",
+    "publisher": "한국경제신문i",
+    "year": 2021,
+    "hasKoreanEdition": true,
+    "status": "출간됨",
+    "priority": "일반",
+    "goodreadsRating": 4.16,
+    "shelves": [
+      "energy",
+      "geopolitics",
+      "economics"
+    ],
+    "keywords": [
+      "에너지·문명 거시사",
+      "시스템 역설"
+    ],
+    "curators": [
+      "musk",
+      "morris"
+    ],
+    "reason": "미국 셰일 혁명과 에너지 전환, 미·중 기술 패권이 세계 에너지와 공급망 지도를 어떻게 재편하는지 분석합니다.",
+    "excerpt": "에너지 전환은 단순한 연료 교체가 아니라 세계 권력 구조와 산업 공급망의 재설계다."
+  },
+  {
+    "id": "kr-149",
+    "title": "볼트 러시 (배터리 전쟁)",
+    "originalTitle": "Volt Rush",
+    "author": "헨리 샌더슨",
+    "translator": "박선령",
+    "publisher": "인플루엔셜",
+    "year": 2023,
+    "hasKoreanEdition": true,
+    "status": "출간됨",
+    "priority": "일반",
+    "goodreadsRating": 4.02,
+    "shelves": [
+      "energy",
+      "technology",
+      "economics"
+    ],
+    "keywords": [
+      "에너지·문명 거시사",
+      "현장 지식"
+    ],
+    "curators": [
+      "musk",
+      "morris"
+    ],
+    "reason": "리튬·코발트·니켈 채굴과 정련 공급망의 물리적 병목이 전기차와 에너지 저장 혁명의 속도를 좌우하는 현실을 파헤칩니다.",
+    "excerpt": "소프트웨어는 복사할 수 있지만, 배터리를 만드는 광물과 정련 공장은 물리적 현실을 거쳐야 한다."
+  },
+  {
+    "id": "kr-150",
+    "title": "칩 워",
+    "originalTitle": "Chip War",
+    "author": "크리스 밀러",
+    "translator": "노정태",
+    "publisher": "부키",
+    "year": 2023,
+    "hasKoreanEdition": true,
+    "status": "출간됨",
+    "priority": "일반",
+    "goodreadsRating": 4.38,
+    "shelves": [
+      "technology",
+      "history",
+      "economics"
+    ],
+    "keywords": [
+      "시스템 역설",
+      "에너지·문명 거시사",
+      "현장 지식"
+    ],
+    "curators": [
+      "musk",
+      "collison",
+      "bezos"
+    ],
+    "reason": "실리콘 트랜지스터에서 극자외선 노광장비까지 현대 문명의 연산력을 지탱하는 초정밀 공급망의 지정학사입니다.",
+    "excerpt": "현대 세계의 가장 중요한 병목은 몇 나노미터의 실리콘 위에 새겨져 있다."
+  },
+  {
+    "id": "kr-151",
+    "title": "위대한 탈출",
+    "originalTitle": "The Great Escape",
+    "author": "앵거스 디턴",
+    "translator": "김현구",
+    "publisher": "한국경제신문i",
+    "year": 2014,
+    "hasKoreanEdition": true,
+    "status": "출간됨",
+    "priority": "일반",
+    "goodreadsRating": 4.05,
+    "shelves": [
+      "economics",
+      "history",
+      "health"
+    ],
+    "keywords": [
+      "에너지·문명 거시사",
+      "인센티브"
+    ],
+    "curators": [
+      "morris",
+      "sowell",
+      "silver"
+    ],
+    "reason": "지난 250년간 인류가 수명과 소득에서 이룬 도약과 그 과정에서 필연적으로 수반된 불평등의 메커니즘을 분석합니다.",
+    "excerpt": "진보는 모든 곳에서 동시에 일어나지 않으며, 먼저 탈출한 선두가 만든 지식과 제도가 뒤따르는 길을 연다."
+  },
+  {
+    "id": "kr-152",
+    "title": "불평등의 역사",
+    "originalTitle": "The Great Leveler",
+    "author": "발터 샤이델",
+    "translator": "이경남",
+    "publisher": "에코리브르",
+    "year": 2018,
+    "hasKoreanEdition": true,
+    "status": "출간됨",
+    "priority": "일반",
+    "goodreadsRating": 4.14,
+    "shelves": [
+      "history",
+      "economics",
+      "sociology"
+    ],
+    "keywords": [
+      "에너지·문명 거시사",
+      "시스템 역설"
+    ],
+    "curators": [
+      "morris",
+      "taleb"
+    ],
+    "reason": "석기시대부터 현대까지 경제적 불평등이 평화적 개혁이 아닌 전쟁·혁명·국가 붕괴·역병이라는 충격에 의해서만 줄어들었던 역사를 실증합니다.",
+    "excerpt": "안정과 평화가 길어질수록 제도는 소수에게 부가 축적되는 방향으로 기울어진다."
+  },
+  {
+    "id": "kr-153",
+    "title": "21세기 자본",
+    "originalTitle": "Capital in the Twenty-First Century",
+    "author": "토마 피케티",
+    "translator": "장경덕",
+    "publisher": "글항아리",
+    "year": 2014,
+    "hasKoreanEdition": true,
+    "status": "출간됨",
+    "priority": "일반",
+    "goodreadsRating": 3.92,
+    "shelves": [
+      "economics",
+      "history",
+      "politics"
+    ],
+    "keywords": [
+      "에너지·문명 거시사",
+      "인센티브"
+    ],
+    "curators": [
+      "morris",
+      "sowell"
+    ],
+    "reason": "장기 시계열 데이터를 통해 자본수익률(r)이 경제성장률(g)을 상회할 때 나타나는 부의 세습 구조를 추적합니다.",
+    "excerpt": "거시 역사의 장기 데이터를 들여다보면 단기 경기 순환에 가려진 구조적 추세가 드러난다."
+  },
+  {
+    "id": "kr-154",
+    "title": "과학혁명의 구조",
+    "originalTitle": "The Structure of Scientific Revolutions",
+    "author": "토머스 쿤",
+    "translator": "김명자 · 홍성욱",
+    "publisher": "까치",
+    "year": 2013,
+    "hasKoreanEdition": true,
+    "status": "출간됨",
+    "priority": "일반",
+    "goodreadsRating": 4.03,
+    "shelves": [
+      "philosophy",
+      "science",
+      "history"
+    ],
+    "keywords": [
+      "역발상·지적 독립성",
+      "시스템 역설"
+    ],
+    "curators": [
+      "munger",
+      "taleb",
+      "musk"
+    ],
+    "reason": "정상과학의 퍼즐 풀이가 변칙 사례의 누적으로 붕괴하고 새로운 패러다임으로 전환되는 지식 진화의 구조를 밝혔습니다.",
+    "excerpt": "기존 패러다임의 전제를 의심하는 변칙 현상이야말로 새로운 통찰의 출발점이다."
+  },
+  {
+    "id": "kr-155",
+    "title": "추측과 논박",
+    "originalTitle": "Conjectures and Refutations",
+    "author": "칼 포퍼",
+    "translator": "이한구",
+    "publisher": "민음사",
+    "year": 2001,
+    "hasKoreanEdition": true,
+    "status": "출간됨",
+    "priority": "일반",
+    "goodreadsRating": 4.21,
+    "shelves": [
+      "philosophy",
+      "science",
+      "critical-thinking"
+    ],
+    "keywords": [
+      "불확실성·확률",
+      "역발상·지적 독립성"
+    ],
+    "curators": [
+      "taleb",
+      "munger",
+      "silver"
+    ],
+    "reason": "확증이 아니라 반증 가능성(Falsifiability)과 끊임없는 오류 제거를 통해 지식이 성장한다는 비판적 합리주의의 원전입니다.",
+    "excerpt": "틀릴 수 있음을 감수하지 않는 이론은 과학이 아니라 도그마다."
+  },
+  {
+    "id": "kr-156",
+    "title": "열린사회와 그 적들 1",
+    "originalTitle": "The Open Society and Its Enemies",
+    "author": "칼 포퍼",
+    "translator": "이한구",
+    "publisher": "민음사",
+    "year": 2006,
+    "hasKoreanEdition": true,
+    "status": "출간됨",
+    "priority": "일반",
+    "goodreadsRating": 4.19,
+    "shelves": [
+      "philosophy",
+      "politics",
+      "history"
+    ],
+    "keywords": [
+      "역발상·지적 독립성",
+      "시스템 역설"
+    ],
+    "curators": [
+      "sowell",
+      "taleb",
+      "munger"
+    ],
+    "reason": "역사법칙주의와 유토피아적 전체 설계의 위험을 경고하고, 점진적 사회공학과 비판적 토론의 열린사회를 옹호합니다.",
+    "excerpt": "완벽한 천국을 한 번에 건설하려는 시도는 언제나 지상을 지옥으로 만든다."
+  },
+  {
+    "id": "kr-157",
+    "title": "확실성의 종말",
+    "originalTitle": "The End of Certainty",
+    "author": "일리야 프리고진",
+    "translator": "이덕환",
+    "publisher": "사이언스북스",
+    "year": 1997,
+    "hasKoreanEdition": true,
+    "status": "절판/희귀",
+    "priority": "일반",
+    "goodreadsRating": 4.04,
+    "shelves": [
+      "science",
+      "physics",
+      "philosophy"
+    ],
+    "keywords": [
+      "불확실성·확률",
+      "시스템 역설"
+    ],
+    "curators": [
+      "taleb",
+      "musk"
+    ],
+    "reason": "비평형 열역학과 비가역적 시간의 화살을 통해 자연 법칙 자체가 결정론이 아닌 확률적 창발을 품고 있음을 보입니다.",
+    "excerpt": "불확실성은 인간의 무지 때문만이 아니라 자연 세계 자체의 창조적 본성이다."
+  },
+  {
+    "id": "kr-158",
+    "title": "부분과 전체",
+    "originalTitle": "Physics and Beyond",
+    "author": "베르너 하이젠베르크",
+    "translator": "유영미",
+    "publisher": "서커스",
+    "year": 2016,
+    "hasKoreanEdition": true,
+    "status": "출간됨",
+    "priority": "일반",
+    "goodreadsRating": 4.2,
+    "shelves": [
+      "science",
+      "physics",
+      "philosophy"
+    ],
+    "keywords": [
+      "불확실성·확률",
+      "역발상·지적 독립성"
+    ],
+    "curators": [
+      "musk",
+      "taleb",
+      "munger"
+    ],
+    "reason": "양자역학의 탄생 과정에서 보어·아인슈타인·파울리와 나눈 대화를 통해 관찰자와 현실의 경계를 성찰한 지성사입니다.",
+    "excerpt": "자연은 우리가 무엇을 묻느냐에 따라 그 대답의 방식을 바꾼다."
+  },
+  {
+    "id": "kr-159",
+    "title": "파인만 씨, 농담도 잘하시네!",
+    "originalTitle": "Surely You're Joking, Mr. Feynman!",
+    "author": "리처드 파인만",
+    "translator": "김희봉",
+    "publisher": "사이언스북스",
+    "year": 2000,
+    "hasKoreanEdition": true,
+    "status": "출간됨",
+    "priority": "일반",
+    "goodreadsRating": 4.28,
+    "shelves": [
+      "science",
+      "biography",
+      "humor"
+    ],
+    "keywords": [
+      "현장 지식",
+      "역발상·지적 독립성"
+    ],
+    "curators": [
+      "musk",
+      "munger",
+      "naval"
+    ],
+    "reason": "권위와 형식주의를 비웃고 직접 손으로 뜯어보며 본질을 검증하는 천재 물리학자의 호기심과 지적 정직성의 기록입니다.",
+    "excerpt": "스스로를 속이지 않는 것이 제1원칙이다. 그리고 가장 속이기 쉬운 사람은 바로 당신 자신이다."
+  },
+  {
+    "id": "kr-160",
+    "title": "창조의 엔진 (나노의 시대)",
+    "originalTitle": "Engines of Creation",
+    "author": "에릭 드렉슬러",
+    "translator": "노승영",
+    "publisher": "에이콘출판",
+    "year": 2011,
+    "hasKoreanEdition": true,
+    "status": "절판/희귀",
+    "priority": "일반",
+    "goodreadsRating": 4.06,
+    "shelves": [
+      "science",
+      "technology",
+      "future"
+    ],
+    "keywords": [
+      "적응적 설계·장인정신",
+      "에너지·문명 거시사"
+    ],
+    "curators": [
+      "musk",
+      "bezos"
+    ],
+    "reason": "원자 단위의 정밀 제조가 물질 생산의 한계와 에너지를 근본적으로 바꿀 물리적 가능성을 탐구한 선구적 저작입니다.",
+    "excerpt": "물리 법칙이 허용하는 한계 내에서 엔지니어링의 상상은 현실의 청사진이 된다."
+  },
+  {
+    "id": "kr-161",
+    "title": "특이점이 온다",
+    "originalTitle": "The Singularity Is Near",
+    "author": "레이 커즈와일",
+    "translator": "장시형 · 김명남",
+    "publisher": "김영사",
+    "year": 2007,
+    "hasKoreanEdition": true,
+    "status": "출간됨",
+    "priority": "일반",
+    "goodreadsRating": 3.94,
+    "shelves": [
+      "technology",
+      "future",
+      "science"
+    ],
+    "keywords": [
+      "에너지·문명 거시사",
+      "시스템 역설"
+    ],
+    "curators": [
+      "musk",
+      "bezos",
+      "naval"
+    ],
+    "reason": "정보 기술의 수확가속 법칙이 생물학·에너지·지능의 지수적 도약을 이끄는 장기 궤적을 예측합니다.",
+    "excerpt": "인간 직관은 선형적 변화에 익숙하지만, 정보 기술은 기하급수적 곡선을 따라 폭발한다."
+  },
+  {
+    "id": "kr-162",
+    "title": "슈퍼인텔리전스",
+    "originalTitle": "Superintelligence",
+    "author": "닉 보스트롬",
+    "translator": "조성진",
+    "publisher": "까치",
+    "year": 2017,
+    "hasKoreanEdition": true,
+    "status": "출간됨",
+    "priority": "일반",
+    "goodreadsRating": 3.91,
+    "shelves": [
+      "technology",
+      "ai",
+      "philosophy"
+    ],
+    "keywords": [
+      "시스템 역설",
+      "인센티브",
+      "불확실성·확률"
+    ],
+    "curators": [
+      "musk",
+      "silver",
+      "taleb"
+    ],
+    "reason": "목표 정렬(Alignment)과 인센티브 명세가 어긋난 초지능 시스템이 낳을 수 있는 극단적 통제 문제를 분석합니다.",
+    "excerpt": "지적 능력과 최종 목표는 직교한다. 목표 설계가 틀리면 똑똑할수록 위험해진다."
+  },
+  {
+    "id": "kr-163",
+    "title": "얼라인먼트 문제",
+    "originalTitle": "The Alignment Problem",
+    "author": "브라이언 크리스천",
+    "translator": "이한음",
+    "publisher": "와이즈베리",
+    "year": 2021,
+    "hasKoreanEdition": true,
+    "status": "출간됨",
+    "priority": "일반",
+    "goodreadsRating": 4.24,
+    "shelves": [
+      "ai",
+      "computer-science",
+      "ethics"
+    ],
+    "keywords": [
+      "인센티브",
+      "시스템 역설",
+      "불확실성·확률"
+    ],
+    "curators": [
+      "silver",
+      "collison",
+      "musk"
+    ],
+    "reason": "보상 함수 설계의 허점과 데이터 편향으로 기계학습 시스템이 의도치 않은 행동을 학습하는 실제 사례를 파헤칩니다.",
+    "excerpt": "시스템은 우리가 바라는 것이 아니라 우리가 보상 함수에 적은 그대로를 최적화한다."
+  },
+  {
+    "id": "kr-164",
+    "title": "생각하는 기계 (딥러닝 혁명)",
+    "originalTitle": "Genius Makers",
+    "author": "케이드 메츠",
+    "translator": "박우정",
+    "publisher": "생각의힘",
+    "year": 2021,
+    "hasKoreanEdition": true,
+    "status": "출간됨",
+    "priority": "일반",
+    "goodreadsRating": 4.13,
+    "shelves": [
+      "technology",
+      "ai",
+      "history"
+    ],
+    "keywords": [
+      "역발상·지적 독립성",
+      "현장 지식"
+    ],
+    "curators": [
+      "musk",
+      "collison",
+      "bezos"
+    ],
+    "reason": "주류 학계의 냉대 속에서도 신경망과 연산 스케일링을 밀어붙인 소수 연구자들의 집념을 기록했습니다.",
+    "excerpt": "대부분의 혁신은 당대 전문가들이 막다른 골목이라고 선언한 곳에서 살아남는다."
+  },
+  {
+    "id": "kr-165",
+    "title": "코드",
+    "originalTitle": "Code",
+    "author": "찰스 펫졸드",
+    "translator": "김현규",
+    "publisher": "인사이트",
+    "year": 2015,
+    "hasKoreanEdition": true,
+    "status": "출간됨",
+    "priority": "일반",
+    "goodreadsRating": 4.41,
+    "shelves": [
+      "computer-science",
+      "technology",
+      "engineering"
+    ],
+    "keywords": [
+      "적응적 설계·장인정신",
+      "현장 지식"
+    ],
+    "curators": [
+      "collison",
+      "musk",
+      "fried"
+    ],
+    "reason": "모스 부호와 릴레이 스위치에서 현대 CPU와 운영체제까지 추상화 계층이 쌓여 컴퓨터가 작동하는 원리를 바닥부터 풀어냅니다.",
+    "excerpt": "복잡한 현대 기술도 바닥까지 내려가면 단순한 논리 게이트의 정교한 조합이다."
+  },
+  {
+    "id": "kr-166",
+    "title": "해커와 화가",
+    "originalTitle": "Hackers & Painters",
+    "author": "폴 그레이엄",
+    "translator": "임백준",
+    "publisher": "한빛미디어",
+    "year": 2014,
+    "hasKoreanEdition": true,
+    "status": "출간됨",
+    "priority": "일반",
+    "goodreadsRating": 4.06,
+    "shelves": [
+      "technology",
+      "startups",
+      "essays"
+    ],
+    "keywords": [
+      "적응적 설계·장인정신",
+      "역발상·지적 독립성",
+      "인센티브"
+    ],
+    "curators": [
+      "fried",
+      "collison",
+      "naval"
+    ],
+    "reason": "위대한 소프트웨어는 명세서 복제가 아니라 화가처럼 스케치하고 다듬으며 부와 가치를 창조하는 장인 작업임을 역설합니다.",
+    "excerpt": "남들이 말하기 꺼리는 이단적 생각 속에 가장 큰 통찰과 기회가 숨어 있다."
+  },
+  {
+    "id": "kr-167",
+    "title": "린치핀",
+    "originalTitle": "Lynchpin",
+    "author": "세스 고딘",
+    "translator": "윤영호",
+    "publisher": "라이스메이커",
+    "year": 2010,
+    "hasKoreanEdition": true,
+    "status": "출간됨",
+    "priority": "일반",
+    "goodreadsRating": 3.92,
+    "shelves": [
+      "business",
+      "creativity",
+      "work"
+    ],
+    "keywords": [
+      "역발상·지적 독립성",
+      "적응적 설계·장인정신"
+    ],
+    "curators": [
+      "naval",
+      "fried"
+    ],
+    "reason": "매뉴얼을 따르는 대체 가능한 톱니바퀴를 거부하고 고유한 판단과 예술적 실행으로 대체 불가능한 가치를 만드는 태도를 다룹니다.",
+    "excerpt": "지도를 기다리는 사람은 언제나 지도를 그린 사람에게 종속된다."
+  },
+  {
+    "id": "kr-168",
+    "title": "딥 워크",
+    "originalTitle": "Deep Work",
+    "author": "칼 뉴포트",
+    "translator": "김민준",
+    "publisher": "민음사",
+    "year": 2017,
+    "hasKoreanEdition": true,
+    "status": "출간됨",
+    "priority": "일반",
+    "goodreadsRating": 4.19,
+    "shelves": [
+      "productivity",
+      "psychology",
+      "work"
+    ],
+    "keywords": [
+      "적응적 설계·장인정신",
+      "역발상·지적 독립성"
+    ],
+    "curators": [
+      "naval",
+      "fried"
+    ],
+    "reason": "상시 연결과 얕은 작업의 소음을 차단하고 고도의 인지적 몰입으로 희소한 가치를 생산하는 작업 설계법입니다.",
+    "excerpt": "주의력의 깊이가 곧 현대 지식 노동자의 가장 희소한 자본이다."
+  },
+  {
+    "id": "kr-169",
+    "title": "디지털 미니멀리즘",
+    "originalTitle": "Digital Minimalism",
+    "author": "칼 뉴포트",
+    "translator": "김문주",
+    "publisher": "세종서적",
+    "year": 2019,
+    "hasKoreanEdition": true,
+    "status": "출간됨",
+    "priority": "일반",
+    "goodreadsRating": 4.07,
+    "shelves": [
+      "technology",
+      "philosophy",
+      "productivity"
+    ],
+    "keywords": [
+      "역발상·지적 독립성",
+      "적응적 설계·장인정신"
+    ],
+    "curators": [
+      "naval",
+      "fried"
+    ],
+    "reason": "주의력 경제를 노리는 플랫폼의 유인 구조에서 벗어나 자신의 핵심 가치에 봉사하는 도구만 남기는 철학입니다.",
+    "excerpt": "기술의 비용은 돈이 아니라 당신이 그 대가로 지불하는 삶의 시간과 주의력이다."
+  },
+  {
+    "id": "kr-170",
+    "title": "에센셜리즘",
+    "originalTitle": "Essentialism",
+    "author": "그렉 맥커운",
+    "translator": "우진하",
+    "publisher": "알에이치코리아",
+    "year": 2014,
+    "hasKoreanEdition": true,
+    "status": "출간됨",
+    "priority": "일반",
+    "goodreadsRating": 4.06,
+    "shelves": [
+      "productivity",
+      "business",
+      "philosophy"
+    ],
+    "keywords": [
+      "적응적 설계·장인정신",
+      "역발상·지적 독립성"
+    ],
+    "curators": [
+      "fried",
+      "bezos",
+      "naval"
+    ],
+    "reason": "더 많은 일을 해내는 것이 아니라 본질적인 소수만 남기고 나머지를 단호히 거절하는 트레이드오프의 기술입니다.",
+    "excerpt": "직접 우선순위를 정하지 않으면 다른 사람이 당신의 인생 우선순위를 대신 정하게 된다."
+  },
+  {
+    "id": "kr-171",
+    "title": "원씽",
+    "originalTitle": "The One Thing",
+    "author": "게리 켈러 · 제이 파파산",
+    "translator": "구세희",
+    "publisher": "비즈니스북스",
+    "year": 2013,
+    "hasKoreanEdition": true,
+    "status": "출간됨",
+    "priority": "일반",
+    "goodreadsRating": 4.14,
+    "shelves": [
+      "productivity",
+      "business",
+      "self-help"
+    ],
+    "keywords": [
+      "적응적 설계·장인정신",
+      "현장 지식"
+    ],
+    "curators": [
+      "bezos",
+      "fried",
+      "naval"
+    ],
+    "reason": "모든 일이 똑같이 중요하다는 착각을 버리고 도미노의 첫 조각을 쓰러뜨리는 단 하나의 핵심 레버에 집중합니다.",
+    "excerpt": "탁월한 성과는 동시다발적 분주함이 아니라 한 지점에 집중된 시간의 복리에서 나온다."
+  },
+  {
+    "id": "kr-172",
+    "title": "아주 작은 습관의 힘",
+    "originalTitle": "Atomic Habits",
+    "author": "제임스 클리어",
+    "translator": "이한이",
+    "publisher": "비즈니스북스",
+    "year": 2019,
+    "hasKoreanEdition": true,
+    "status": "출간됨",
+    "priority": "일반",
+    "goodreadsRating": 4.35,
+    "shelves": [
+      "psychology",
+      "productivity",
+      "habits"
+    ],
+    "keywords": [
+      "적응적 설계·장인정신",
+      "시스템 역설"
+    ],
+    "curators": [
+      "bezos",
+      "naval",
+      "fried"
+    ],
+    "reason": "목표가 아니라 매일 반복되는 환경 설계와 1% 개선의 복리 시스템이 장기 궤적을 바꾼다는 행동 설계서입니다.",
+    "excerpt": "당신은 목표의 수준으로 올라가는 것이 아니라 당신이 만든 시스템의 수준으로 떨어진다."
+  },
+  {
+    "id": "kr-173",
+    "title": "그릿",
+    "originalTitle": "Grit",
+    "author": "앤절라 더크워스",
+    "translator": "김미정",
+    "publisher": "비즈니스북스",
+    "year": 2016,
+    "hasKoreanEdition": true,
+    "status": "출간됨",
+    "priority": "일반",
+    "goodreadsRating": 4.09,
+    "shelves": [
+      "psychology",
+      "education",
+      "nonfiction"
+    ],
+    "keywords": [
+      "현장 지식",
+      "적응적 설계·장인정신"
+    ],
+    "curators": [
+      "bezos",
+      "rosenzweig"
+    ],
+    "reason": "재능의 신화를 넘어 장기적 열정과 의식적인 연습(Deliberate Practice)의 축적이 성취를 결정짓는 원리를 분석합니다.",
+    "excerpt": "재능에 노력을 곱하면 기술이 되고, 기술에 다시 노력을 곱해야 비로소 성취가 된다."
+  },
+  {
+    "id": "kr-174",
+    "title": "1만 시간의 재발견",
+    "originalTitle": "Peak",
+    "author": "안데르스 에릭슨 · 로버트 풀",
+    "translator": "강주헌",
+    "publisher": "비즈니스북스",
+    "year": 2016,
+    "hasKoreanEdition": true,
+    "status": "출간됨",
+    "priority": "일반",
+    "goodreadsRating": 4.24,
+    "shelves": [
+      "psychology",
+      "science",
+      "learning"
+    ],
+    "keywords": [
+      "현장 지식",
+      "적응적 설계·장인정신"
+    ],
+    "curators": [
+      "fried",
+      "rosenzweig",
+      "munger"
+    ],
+    "reason": "단순 반복이 아니라 명확한 목표·즉각적 피드백·한계 돌파로 심적 표상을 고도화하는 ‘의식적 연습’의 과학입니다.",
+    "excerpt": "전문가는 타고나는 것이 아니라 올바른 피드백 루프를 통해 뇌의 회로를 재설계한 사람들이다."
+  },
+  {
+    "id": "kr-175",
+    "title": "울트라러닝",
+    "originalTitle": "Ultralearning",
+    "author": "스콧 영",
+    "translator": "이한이",
+    "publisher": "비즈니스북스",
+    "year": 2020,
+    "hasKoreanEdition": true,
+    "status": "출간됨",
+    "priority": "일반",
+    "goodreadsRating": 4.08,
+    "shelves": [
+      "learning",
+      "productivity",
+      "psychology"
+    ],
+    "keywords": [
+      "현장 지식",
+      "역발상·지적 독립성",
+      "적응적 설계·장인정신"
+    ],
+    "curators": [
+      "naval",
+      "musk",
+      "fried"
+    ],
+    "reason": "메타학습과 직접 실행, 약점 집중 공략으로 대학 커리큘럼과 언어를 단기간에 독학으로 돌파하는 자기주도 학습 전략입니다.",
+    "excerpt": "배움의 가장 빠른 길은 수동적 요약이 아니라 실제 현장의 문제를 직접 부딪혀 푸는 것이다."
+  },
+  {
+    "id": "kr-176",
+    "title": "스틱!",
+    "originalTitle": "Made to Stick",
+    "author": "칩 히스 · 댄 히스",
+    "translator": "안진환",
+    "publisher": "웅진지식하우스",
+    "year": 2009,
+    "hasKoreanEdition": true,
+    "status": "출간됨",
+    "priority": "일반",
+    "goodreadsRating": 4.0,
+    "shelves": [
+      "business",
+      "psychology",
+      "communication"
+    ],
+    "keywords": [
+      "적응적 설계·장인정신",
+      "현장 지식"
+    ],
+    "curators": [
+      "bezos",
+      "fried",
+      "munger"
+    ],
+    "reason": "지식의 저주를 깨고 단순성·의외성·구체성·신뢰성·감성·스토리로 메시지가 행동으로 이어지게 설계하는 법을 다룹니다.",
+    "excerpt": "전문가가 빠지는 가장 흔한 함정은 자신이 아는 것을 상대도 알 것이라고 착각하는 지식의 저주다."
+  },
+  {
+    "id": "kr-177",
+    "title": "스위치",
+    "originalTitle": "Switch",
+    "author": "칩 히스 · 댄 히스",
+    "translator": "안진환",
+    "publisher": "웅진지식하우스",
+    "year": 2010,
+    "hasKoreanEdition": true,
+    "status": "출간됨",
+    "priority": "일반",
+    "goodreadsRating": 4.13,
+    "shelves": [
+      "psychology",
+      "business",
+      "leadership"
+    ],
+    "keywords": [
+      "인센티브",
+      "적응적 설계·장인정신"
+    ],
+    "curators": [
+      "munger",
+      "bezos",
+      "collison"
+    ],
+    "reason": "이성(기수)과 감정(코끼리), 그리고 환경(길)을 동시에 정렬해 조직과 개인의 행동 변화를 이끌어내는 설계 프레임입니다.",
+    "excerpt": "사람들의 저항처럼 보이는 것은 대개 나약함이 아니라 명확한 행동 경로가 보이지 않는 혼란이다."
+  },
+  {
+    "id": "kr-178",
+    "title": "순간의 힘",
+    "originalTitle": "The Power of Moments",
+    "author": "칩 히스 · 댄 히스",
+    "translator": "우진하",
+    "publisher": "웅진지식하우스",
+    "year": 2018,
+    "hasKoreanEdition": true,
+    "status": "출간됨",
+    "priority": "일반",
+    "goodreadsRating": 4.19,
+    "shelves": [
+      "psychology",
+      "design",
+      "business"
+    ],
+    "keywords": [
+      "적응적 설계·장인정신",
+      "인센티브"
+    ],
+    "curators": [
+      "bezos",
+      "fried"
+    ],
+    "reason": "모든 접점을 평균적으로 개선하는 대신 고양·통찰·긍지·연결의 결정적 순간을 의도적으로 설계하는 경험 아키텍처입니다.",
+    "excerpt": "기억에 남는 경험은 전체 평균이 아니라 정점과 결말의 설계에 의해 결정된다."
+  },
+  {
+    "id": "kr-179",
+    "title": "오리지널스",
+    "originalTitle": "Originals",
+    "author": "애덤 그랜트",
+    "translator": "홍지수",
+    "publisher": "한국경제신문i",
+    "year": 2016,
+    "hasKoreanEdition": true,
+    "status": "출간됨",
+    "priority": "일반",
+    "goodreadsRating": 3.98,
+    "shelves": [
+      "psychology",
+      "business",
+      "creativity"
+    ],
+    "keywords": [
+      "역발상·지적 독립성",
+      "불확실성·확률"
+    ],
+    "curators": [
+      "naval",
+      "munger",
+      "fried"
+    ],
+    "reason": "무모한 도박꾼이 아니라 한쪽 발을 안전지대에 둔 채 다작과 전략적 지연으로 통념을 깨뜨린 독창적 사상가들의 조건을 탐구합니다.",
+    "excerpt": "독창성은 위험을 무턱대고 껴안는 것이 아니라 위험 포트폴리오를 영리하게 분산하는 데서 나온다."
+  },
+  {
+    "id": "kr-180",
+    "title": "싱크 어게인",
+    "originalTitle": "Think Again",
+    "author": "애덤 그랜트",
+    "translator": "이주혜",
+    "publisher": "인플루엔셜",
+    "year": 2021,
+    "hasKoreanEdition": true,
+    "status": "출간됨",
+    "priority": "일반",
+    "goodreadsRating": 4.18,
+    "shelves": [
+      "psychology",
+      "business",
+      "critical-thinking"
+    ],
+    "keywords": [
+      "역발상·지적 독립성",
+      "불확실성·확률"
+    ],
+    "curators": [
+      "silver",
+      "munger",
+      "rosenzweig"
+    ],
+    "reason": "설교자·검사·정치인의 확신을 버리고 가설을 검증하며 기꺼이 생각을 바꾸는 과학자 모드의 인지 유연성을 다룹니다.",
+    "excerpt": "지성의 척도는 얼마나 많이 아느냐가 아니라 틀렸음을 깨달았을 때 얼마나 빨리 생각을 고치느냐다."
+  },
+  {
+    "id": "kr-181",
+    "title": "히든 포텐셜",
+    "originalTitle": "Hidden Potential",
+    "author": "애덤 그랜트",
+    "translator": "이주혜",
+    "publisher": "한국경제신문i",
+    "year": 2024,
+    "hasKoreanEdition": true,
+    "status": "출간됨",
+    "priority": "일반",
+    "goodreadsRating": 4.16,
+    "shelves": [
+      "psychology",
+      "education",
+      "leadership"
+    ],
+    "keywords": [
+      "적응적 설계·장인정신",
+      "현장 지식"
+    ],
+    "curators": [
+      "fried",
+      "collison"
+    ],
+    "reason": "출발선의 점수가 아니라 불편함을 견디는 성격 기술과 성장 발판(스캐폴딩) 설계가 잠재력을 끌어내는 원리를 밝힙니다.",
+    "excerpt": "성과는 어디까지 올라갔느냐가 아니라 얼마나 낮은 곳에서 얼마나 많은 장애물을 넘어 올라왔느냐로 재야 한다."
+  },
+  {
+    "id": "kr-182",
+    "title": "프레이밍",
+    "originalTitle": "Framers",
+    "author": "케네스 쿠키어 · 빅토어 마이어 쇤베르거 · 프랑수아 드 베리코",
+    "translator": "박선령",
+    "publisher": "비즈니스북스",
+    "year": 2021,
+    "hasKoreanEdition": true,
+    "status": "출간됨",
+    "priority": "일반",
+    "goodreadsRating": 3.97,
+    "shelves": [
+      "psychology",
+      "decision-making",
+      "ai"
+    ],
+    "keywords": [
+      "역발상·지적 독립성",
+      "시스템 역설"
+    ],
+    "curators": [
+      "munger",
+      "bezos",
+      "silver"
+    ],
+    "reason": "데이터와 알고리즘이 할 수 없는 인간 고유의 능력은 문제를 규정하는 멘탈 프레임 자체를 재구성하는 데 있음을 논증합니다.",
+    "excerpt": "해답을 최적화하기 전에 먼저 우리가 올바른 프레임으로 질문을 던지고 있는지 점검하라."
+  },
+  {
+    "id": "kr-183",
+    "title": "빅데이터가 만드는 세상",
+    "originalTitle": "Big Data",
+    "author": "빅토어 마이어 쇤베르거 · 케네스 쿠키어",
+    "translator": "이지연",
+    "publisher": "21세기북스",
+    "year": 2013,
+    "hasKoreanEdition": true,
+    "status": "출간됨",
+    "priority": "일반",
+    "goodreadsRating": 3.93,
+    "shelves": [
+      "technology",
+      "data-science",
+      "business"
+    ],
+    "keywords": [
+      "불확실성·확률",
+      "시스템 역설"
+    ],
+    "curators": [
+      "silver",
+      "collison",
+      "bezos"
+    ],
+    "reason": "표본 추출에서 전수 데이터 상관관계로 이동하며 예측과 의사결정의 패러다임이 바뀌는 현상을 조망합니다.",
+    "excerpt": "데이터 규모가 임계점을 넘으면 정확한 인과 규명보다 빠른 확률적 패턴 포착이 현실을 움직인다."
+  },
+  {
+    "id": "kr-184",
+    "title": "헬로 월드",
+    "originalTitle": "Hello World",
+    "author": "해나 프라이",
+    "translator": "노승영",
+    "publisher": "시공사",
+    "year": 2019,
+    "hasKoreanEdition": true,
+    "status": "출간됨",
+    "priority": "일반",
+    "goodreadsRating": 4.16,
+    "shelves": [
+      "mathematics",
+      "technology",
+      "society"
+    ],
+    "keywords": [
+      "불확실성·확률",
+      "시스템 역설"
+    ],
+    "curators": [
+      "silver",
+      "collison",
+      "munger"
+    ],
+    "reason": "사법·의료·자율주행에 들어온 수학적 알고리즘의 편향과 한계를 짚고 인간과 기계의 역할 분담을 성찰합니다.",
+    "excerpt": "알고리즘을 맹신해서도, 무조건 배척해서도 안 된다. 모델이 틀리는 경계선을 정확히 알아야 한다."
+  },
+  {
+    "id": "kr-185",
+    "title": "틀리지 않는 법",
+    "originalTitle": "How Not to Be Wrong",
+    "author": "조던 엘렌버그",
+    "translator": "김명남",
+    "publisher": "열린책들",
+    "year": 2016,
+    "hasKoreanEdition": true,
+    "status": "출간됨",
+    "priority": "일반",
+    "goodreadsRating": 4.19,
+    "shelves": [
+      "mathematics",
+      "science",
+      "critical-thinking"
+    ],
+    "keywords": [
+      "불확실성·확률",
+      "역발상·지적 독립성"
+    ],
+    "curators": [
+      "silver",
+      "munger",
+      "taleb"
+    ],
+    "reason": "선형성의 함정, 생존자 편향, p-값 오용 등 일상과 정책을 지배하는 수학적 추론 오류를 유쾌하게 교정합니다.",
+    "excerpt": "수학은 계산 도구가 아니라 상식이 속아 넘어가는 지점을 꿰뚫어 보는 정밀한 사고 장치다."
+  },
+  {
+    "id": "kr-186",
+    "title": "벌거벗은 통계학",
+    "originalTitle": "Naked Statistics",
+    "author": "찰스 휠런",
+    "translator": "김명남",
+    "publisher": "책읽는수요일",
+    "year": 2014,
+    "hasKoreanEdition": true,
+    "status": "출간됨",
+    "priority": "일반",
+    "goodreadsRating": 4.12,
+    "shelves": [
+      "statistics",
+      "mathematics",
+      "nonfiction"
+    ],
+    "keywords": [
+      "불확실성·확률",
+      "역발상·지적 독립성"
+    ],
+    "curators": [
+      "silver",
+      "munger"
+    ],
+    "reason": "중심극한정리·상관관계와 인과관계·표본 오차 등 데이터 뒤의 진실을 가려내는 통계적 직관을 길러줍니다.",
+    "excerpt": "데이터를 고문하면 무엇이든 자백하게 만들 수 있다. 분석가의 정직성이 숫자의 가치를 결정한다."
+  },
+  {
+    "id": "kr-187",
+    "title": "우연의 법칙",
+    "originalTitle": "The Improbability Principle",
+    "author": "데이비드 핸드",
+    "translator": "더숲 편집부",
+    "publisher": "더숲",
+    "year": 2015,
+    "hasKoreanEdition": true,
+    "status": "출간됨",
+    "priority": "일반",
+    "goodreadsRating": 3.95,
+    "shelves": [
+      "mathematics",
+      "probability",
+      "science"
+    ],
+    "keywords": [
+      "불확실성·확률"
+    ],
+    "curators": [
+      "silver",
+      "taleb"
+    ],
+    "reason": "기적처럼 보이는 희귀 사건이 거대한 표본과 선택의 법칙 아래에서는 오히려 필연적으로 발생하는 확률 원리를 설명합니다.",
+    "excerpt": "충분히 많은 시도가 쌓이면 아무리 희박한 사건도 어딘가에서는 반드시 일어난다."
+  },
+  {
+    "id": "kr-188",
+    "title": "인간의 본성",
+    "originalTitle": "On Human Nature",
+    "author": "에드워드 윌슨",
+    "translator": "이한음",
+    "publisher": "사이언스북스",
+    "year": 2014,
+    "hasKoreanEdition": true,
+    "status": "출간됨",
+    "priority": "일반",
+    "goodreadsRating": 4.13,
+    "shelves": [
+      "science",
+      "biology",
+      "philosophy"
+    ],
+    "keywords": [
+      "시스템 역설",
+      "에너지·문명 거시사"
+    ],
+    "curators": [
+      "munger",
+      "morris"
+    ],
+    "reason": "이타성·공격성·종교와 윤리가 진화적 적응과 유전자-문화 공진화를 통해 형성된 생물학적 토대를 탐구합니다.",
+    "excerpt": "인간 본성은 백지가 아니라 수백만 년의 진화 역사가 새긴 경향성의 지도다."
+  },
+  {
+    "id": "kr-189",
+    "title": "통섭",
+    "originalTitle": "Consilience",
+    "author": "에드워드 윌슨",
+    "translator": "최재천 · 장대익",
+    "publisher": "사이언스북스",
+    "year": 2005,
+    "hasKoreanEdition": true,
+    "status": "출간됨",
+    "priority": "일반",
+    "goodreadsRating": 4.12,
+    "shelves": [
+      "science",
+      "philosophy",
+      "multidisciplinary"
+    ],
+    "keywords": [
+      "시스템 역설",
+      "역발상·지적 독립성"
+    ],
+    "curators": [
+      "munger",
+      "morris",
+      "musk"
+    ],
+    "reason": "자연과학과 인문·사회과학의 경계를 허물고 인과적 설명의 사슬로 지식을 통합하려는 다학제적 비전입니다.",
+    "excerpt": "세상은 학과의 경계대로 나뉘어 있지 않다. 모든 지식은 하나의 통합된 설명 체계로 연결된다."
+  },
+  {
+    "id": "kr-190",
+    "title": "어제까지의 세계",
+    "originalTitle": "The World Until Yesterday",
+    "author": "재레드 다이아몬드",
+    "translator": "강주헌",
+    "publisher": "김영사",
+    "year": 2013,
+    "hasKoreanEdition": true,
+    "status": "출간됨",
+    "priority": "일반",
+    "goodreadsRating": 4.02,
+    "shelves": [
+      "anthropology",
+      "history",
+      "sociology"
+    ],
+    "keywords": [
+      "현장 지식",
+      "에너지·문명 거시사"
+    ],
+    "curators": [
+      "morris",
+      "taleb",
+      "sowell"
+    ],
+    "reason": "전통 소규모 사회의 분쟁 해결, 위험 회피, 노년과 건강 관리 방식에서 현대 문명이 잃어버린 현장 지혜를 길어 올립니다.",
+    "excerpt": "전통 사회의 관습에는 수천 년의 시행착오를 견뎌낸 생존의 암묵지가 압축되어 있다."
+  },
+  {
+    "id": "kr-191",
+    "title": "대변동",
+    "originalTitle": "Upheaval",
+    "author": "재레드 다이아몬드",
+    "translator": "강주헌",
+    "publisher": "김영사",
+    "year": 2019,
+    "hasKoreanEdition": true,
+    "status": "출간됨",
+    "priority": "일반",
+    "goodreadsRating": 3.91,
+    "shelves": [
+      "history",
+      "politics",
+      "sociology"
+    ],
+    "keywords": [
+      "시스템 역설",
+      "에너지·문명 거시사"
+    ],
+    "curators": [
+      "morris",
+      "munger"
+    ],
+    "reason": "핀란드·일본·칠레·독일 등 국가적 위기를 맞은 7개국이 정직한 자기 평가와 선택적 제도 개혁으로 생존한 조건을 비교합니다.",
+    "excerpt": "위기 극복의 첫걸음은 외부 탓을 멈추고 무엇을 버리고 무엇을 지킬지 냉정히 선을 긋는 것이다."
+  },
+  {
+    "id": "kr-192",
+    "title": "축의 시대",
+    "originalTitle": "The Great Transformation",
+    "author": "카렌 암스트롱",
+    "translator": "정영목",
+    "publisher": "교양인",
+    "year": 2010,
+    "hasKoreanEdition": true,
+    "status": "출간됨",
+    "priority": "일반",
+    "goodreadsRating": 4.14,
+    "shelves": [
+      "history",
+      "religion",
+      "philosophy"
+    ],
+    "keywords": [
+      "에너지·문명 거시사",
+      "역발상·지적 독립성"
+    ],
+    "curators": [
+      "morris",
+      "naval"
+    ],
+    "reason": "기원전 1천년기 철기와 도시 국가의 격변 속에서 공자·붓다·소크라테스·예언자들이 인류 윤리의 대전환을 이끈 역사를 조망합니다.",
+    "excerpt": "거대한 사회 질서의 붕괴는 언제나 인간 내면의 새로운 사유 패러다임을 요구한다."
+  },
+  {
+    "id": "kr-193",
+    "title": "호모 데우스",
+    "originalTitle": "Homo Deus",
+    "author": "유발 하라리",
+    "translator": "김명주",
+    "publisher": "김영사",
+    "year": 2017,
+    "hasKoreanEdition": true,
+    "status": "출간됨",
+    "priority": "일반",
+    "goodreadsRating": 4.21,
+    "shelves": [
+      "history",
+      "future",
+      "technology"
+    ],
+    "keywords": [
+      "에너지·문명 거시사",
+      "시스템 역설"
+    ],
+    "curators": [
+      "morris",
+      "musk",
+      "naval"
+    ],
+    "reason": "기아·역병·전쟁을 넘어선 인류가 생명공학과 데이터 알고리즘을 통해 권력과 의식의 새로운 분기점으로 향하는 궤적을 그립니다.",
+    "excerpt": "과거에는 토지와 기계를 소유한 자가 지배했다면, 미래에는 데이터의 흐름을 설계하는 자가 지배한다."
+  },
+  {
+    "id": "kr-194",
+    "title": "21세기를 위한 21가지 제언",
+    "originalTitle": "21 Lessons for the 21st Century",
+    "author": "유발 하라리",
+    "translator": "전병근",
+    "publisher": "김영사",
+    "year": 2018,
+    "hasKoreanEdition": true,
+    "status": "출간됨",
+    "priority": "일반",
+    "goodreadsRating": 4.16,
+    "shelves": [
+      "nonfiction",
+      "philosophy",
+      "politics"
+    ],
+    "keywords": [
+      "역발상·지적 독립성",
+      "시스템 역설"
+    ],
+    "curators": [
+      "naval",
+      "morris",
+      "musk"
+    ],
+    "reason": "기술적 붕괴와 탈진실, 자유주의의 위기 속에서 개인이 정보 소음을 걸러내고 명료한 판단력을 유지하는 법을 묻습니다.",
+    "excerpt": "정보가 넘쳐나는 세상에서 진정한 권력은 무엇을 무시할지 아는 명료함에서 나온다."
+  },
+  {
+    "id": "kr-195",
+    "title": "넥서스",
+    "originalTitle": "Nexus",
+    "author": "유발 하라리",
+    "translator": "김명주",
+    "publisher": "김영사",
+    "year": 2024,
+    "hasKoreanEdition": true,
+    "status": "출간됨",
+    "priority": "일반",
+    "goodreadsRating": 4.15,
+    "shelves": [
+      "history",
+      "technology",
+      "ai"
+    ],
+    "keywords": [
+      "시스템 역설",
+      "에너지·문명 거시사"
+    ],
+    "curators": [
+      "morris",
+      "musk",
+      "collison"
+    ],
+    "reason": "점토판과 인쇄술에서 생성형 AI까지 정보 네트워크의 자가 교정 메커니즘이 인류 문명의 협력과 파국을 가른 역사를 추적합니다.",
+    "excerpt": "정보 네트워크는 진실만을 위해 설계되지 않았다. 질서와 연결의 유인이 때로 망상을 증폭시킨다."
+  },
+  {
+    "id": "kr-196",
+    "title": "생명의 도약",
+    "originalTitle": "Life Ascending",
+    "author": "닉 레인",
+    "translator": "김정은",
+    "publisher": "들녘",
+    "year": 2015,
+    "hasKoreanEdition": true,
+    "status": "출간됨",
+    "priority": "일반",
+    "goodreadsRating": 4.24,
+    "shelves": [
+      "science",
+      "biology",
+      "evolution"
+    ],
+    "keywords": [
+      "에너지·문명 거시사",
+      "시스템 역설"
+    ],
+    "curators": [
+      "morris",
+      "musk"
+    ],
+    "reason": "생명의 기원·광합성·복잡한 세포·의식과 죽음까지 지구 생명을 도약시킨 10가지 진화적 발명과 에너지 흐름을 파헤칩니다.",
+    "excerpt": "생명의 모든 도약은 결국 양성자 기울기와 에너지를 제어하는 정교한 물리화학적 장치의 진화다."
+  },
+  {
+    "id": "kr-197",
+    "title": "미토콘드리아",
+    "originalTitle": "Power, Sex, Suicide",
+    "author": "닉 레인",
+    "translator": "김정은",
+    "publisher": "뿌리와이파리",
+    "year": 2009,
+    "hasKoreanEdition": true,
+    "status": "출간됨",
+    "priority": "일반",
+    "goodreadsRating": 4.26,
+    "shelves": [
+      "science",
+      "biology",
+      "energy"
+    ],
+    "keywords": [
+      "에너지·문명 거시사",
+      "시스템 역설"
+    ],
+    "curators": [
+      "musk",
+      "morris"
+    ],
+    "reason": "단순한 에너지 발전소를 넘어 다세포 생물의 복잡성과 노화·세포 자살을 지휘하는 미토콘드리아의 숨은 지배력을 밝힙니다.",
+    "excerpt": "에너지 생산의 규모가 커질수록 시스템의 복잡성과 수명을 조절하는 정교한 제어 장치가 필수적이다."
+  },
+  {
+    "id": "kr-198",
+    "title": "시간은 흐르지 않는다",
+    "originalTitle": "The Order of Time",
+    "author": "카를로 로벨리",
+    "translator": "이중원",
+    "publisher": "쌤앤파커스",
+    "year": 2019,
+    "hasKoreanEdition": true,
+    "status": "출간됨",
+    "priority": "일반",
+    "goodreadsRating": 4.17,
+    "shelves": [
+      "science",
+      "physics",
+      "philosophy"
+    ],
+    "keywords": [
+      "역발상·지적 독립성",
+      "시스템 역설"
+    ],
+    "curators": [
+      "musk",
+      "naval"
+    ],
+    "reason": "절대적 시간이라는 직관을 해체하고 열역학적 엔트로피와 관계적 상호작용으로 세계의 흐름을 다시 사유하게 합니다.",
+    "excerpt": "세상은 사물들의 집합이 아니라 끊임없이 일어나는 사건들과 관계의 그물망이다."
+  },
+  {
+    "id": "kr-199",
+    "title": "보이지 않는 여자들",
+    "originalTitle": "Invisible Women",
+    "author": "캐럴라인 크리아도 페레스",
+    "translator": "황가한",
+    "publisher": "웅진지식하우스",
+    "year": 2020,
+    "hasKoreanEdition": true,
+    "status": "출간됨",
+    "priority": "일반",
+    "goodreadsRating": 4.35,
+    "shelves": [
+      "sociology",
+      "data-science",
+      "design"
+    ],
+    "keywords": [
+      "현장 지식",
+      "적응적 설계·장인정신",
+      "불확실성·확률"
+    ],
+    "curators": [
+      "silver",
+      "fried",
+      "rosenzweig"
+    ],
+    "reason": "제설 작업 순서부터 의약품 임상·자동차 충돌 테스트까지 기본값 데이터 편향이 설계와 현실을 왜곡하는 사례를 실증합니다.",
+    "excerpt": "표준 인간이라는 허구적 기본값으로 설계된 시스템은 현실의 절반을 보이지 않게 만든다."
+  },
+  {
+    "id": "kr-200",
+    "title": "마케팅 불변의 법칙",
+    "originalTitle": "The 22 Immutable Laws of Marketing",
+    "author": "알 리스 · 잭 트라우트",
+    "translator": "이수정",
+    "publisher": "비즈니스맵",
+    "year": 2008,
+    "hasKoreanEdition": true,
+    "status": "출간됨",
+    "priority": "일반",
+    "goodreadsRating": 4.1,
+    "shelves": [
+      "business",
+      "marketing",
+      "strategy"
+    ],
+    "keywords": [
+      "역발상·지적 독립성",
+      "인센티브"
+    ],
+    "curators": [
+      "munger",
+      "bezos",
+      "naval"
+    ],
+    "reason": "더 나은 제품보다 최초의 인식 선점, 카테고리 창조, 집중과 희생이 시장의 승패를 가르는 22가지 구조적 법칙입니다.",
+    "excerpt": "마케팅은 제품의 싸움이 아니라 소비자의 인식 속에 자리를 잡는 전쟁이다."
+  },
+  {
+    "id": "en-1",
+    "title": "Filters Against Folly",
+    "originalTitle": "Filters Against Folly: How to Survive Despite Economists, Ecologists, and the Merely Eloquent",
+    "author": "개릿 하딘 (Garrett Hardin)",
+    "translator": "",
+    "publisher": "Viking (원서)",
+    "year": 1985,
+    "hasKoreanEdition": false,
+    "status": "미출간",
+    "priority": "1순위",
+    "goodreadsRating": 4.22,
+    "shelves": [
+      "critical-thinking",
+      "ecology",
+      "systems-thinking"
+    ],
+    "keywords": [
+      "시스템 역설",
+      "인센티브",
+      "역발상·지적 독립성"
+    ],
+    "curators": [
+      "munger",
+      "taleb",
+      "sowell"
+    ],
+    "reason": "문해력·수리력·생태적 사고(에코러시)라는 세 가지 필터로 전문가의 말장난과 정책의 2차 부작용을 걸러내는 고전입니다.",
+    "excerpt": "“그리고 그다음에는 무슨 일이 벌어지는가?”라는 질문 없이는 어떤 정책도 평가할 수 없다."
+  },
+  {
+    "id": "en-2",
+    "title": "The Logic of Failure",
+    "originalTitle": "The Logic of Failure: Recognizing and Avoiding Error in Complex Situations",
+    "author": "디트리히 되르너 (Dietrich Dörner)",
+    "translator": "",
+    "publisher": "Metropolitan Books (원서)",
+    "year": 1996,
+    "hasKoreanEdition": false,
+    "status": "미출간",
+    "priority": "1순위",
+    "goodreadsRating": 4.23,
+    "shelves": [
+      "systems-thinking",
+      "psychology",
+      "decision-making"
+    ],
+    "keywords": [
+      "시스템 역설",
+      "불확실성·확률",
+      "현장 지식"
+    ],
+    "curators": [
+      "munger",
+      "taleb",
+      "bezos",
+      "musk"
+    ],
+    "reason": "선의의 의사결정자들이 시뮬레이션 실험에서 왜 연쇄 파국을 일으키는지 시간 지연·부작용·과잉 조종 패턴으로 해부합니다.",
+    "excerpt": "복잡한 시스템에서는 한 가지 문제만 고치려 할 때 열 가지 새로운 문제가 태어난다."
+  },
+  {
+    "id": "en-3",
+    "title": "Seeing Like a State",
+    "originalTitle": "Seeing Like a State: How Certain Schemes to Improve the Human Condition Have Failed",
+    "author": "제임스 C. 스콧 (James C. Scott)",
+    "translator": "",
+    "publisher": "Yale University Press (원서)",
+    "year": 1998,
+    "hasKoreanEdition": false,
+    "status": "미출간",
+    "priority": "1순위",
+    "goodreadsRating": 4.26,
+    "shelves": [
+      "history",
+      "politics",
+      "anthropology"
+    ],
+    "keywords": [
+      "현장 지식",
+      "시스템 역설",
+      "인센티브"
+    ],
+    "curators": [
+      "sowell",
+      "taleb",
+      "munger",
+      "fried"
+    ],
+    "reason": "중앙 권력이 현장의 암묵지(메티스)를 무시하고 획일적 가독성으로 사회·도시·농업을 재설계할 때 벌어지는 실패를 추적합니다.",
+    "excerpt": "위에서 내려다보는 단순한 지도 위에서는 완벽해 보이는 계획이 현장에서는 재앙이 된다."
+  },
+  {
+    "id": "en-4",
+    "title": "Working in Public",
+    "originalTitle": "Working in Public: The Making and Maintenance of Open Source Software",
+    "author": "나디아 에그발 (Nadia Eghbal)",
+    "translator": "",
+    "publisher": "Stripe Press (원서)",
+    "year": 2020,
+    "hasKoreanEdition": false,
+    "status": "미출간",
+    "priority": "2순위",
+    "goodreadsRating": 4.02,
+    "shelves": [
+      "software",
+      "economics",
+      "technology"
+    ],
+    "keywords": [
+      "적응적 설계·장인정신",
+      "인센티브",
+      "현장 지식"
+    ],
+    "curators": [
+      "collison",
+      "fried",
+      "naval"
+    ],
+    "reason": "현대 오픈소스 생태계가 공동체에서 크리에이터 중심으로 이동하며 겪는 유지보수·무임승차·인센티브 문제를 분석합니다.",
+    "excerpt": "코드를 작성하는 비용은 0에 가까워졌지만, 그것을 유지보수하는 인간의 주의력은 여전히 희소하다."
+  },
+  {
+    "id": "en-5",
+    "title": "The Dream Machine",
+    "originalTitle": "The Dream Machine: J.C.R. Licklider and the Revolution That Made Computing Personal",
+    "author": "M. 미첼 월드롭 (M. Mitchell Waldrop)",
+    "translator": "",
+    "publisher": "Stripe Press (원서)",
+    "year": 2018,
+    "hasKoreanEdition": false,
+    "status": "미출간",
+    "priority": "2순위",
+    "goodreadsRating": 4.35,
+    "shelves": [
+      "history",
+      "computing",
+      "biography"
+    ],
+    "keywords": [
+      "적응적 설계·장인정신",
+      "시스템 역설",
+      "현장 지식"
+    ],
+    "curators": [
+      "collison",
+      "bezos",
+      "musk",
+      "fried"
+    ],
+    "reason": "개인용 컴퓨팅과 인터넷의 원형을 설계한 리클라이더와 연구 공동체의 비전·시스템 설계사를 복원한 역작입니다.",
+    "excerpt": "컴퓨터는 단순한 계산기가 아니라 인간의 지성을 증폭하는 공생적 파트너다."
+  },
+  {
+    "id": "en-6",
+    "title": "Stubborn Attachments",
+    "originalTitle": "Stubborn Attachments: A Vision for a Society of Free, Prosperous, and Responsible Individuals",
+    "author": "타일러 코웬 (Tyler Cowen)",
+    "translator": "",
+    "publisher": "Stripe Press (원서)",
+    "year": 2018,
+    "hasKoreanEdition": false,
+    "status": "미출간",
+    "priority": "2순위",
+    "goodreadsRating": 3.95,
+    "shelves": [
+      "economics",
+      "philosophy",
+      "ethics"
+    ],
+    "keywords": [
+      "에너지·문명 거시사",
+      "인센티브",
+      "역발상·지적 독립성"
+    ],
+    "curators": [
+      "collison",
+      "naval",
+      "sowell",
+      "musk"
+    ],
+    "reason": "지속 가능한 경제성장과 장기 복리, 그리고 미래 세대에 대한 윤리적 책무를 결합한 현대 경제철학서입니다.",
+    "excerpt": "장기 복리 성장률의 작은 차이가 세대를 거치면 문명의 수준을 완전히 갈라놓는다."
+  },
+  {
+    "id": "en-7",
+    "title": "Pieces of the Action",
+    "originalTitle": "Pieces of the Action",
+    "author": "버니바 부시 (Vannevar Bush)",
+    "translator": "",
+    "publisher": "Stripe Press (원서)",
+    "year": 2022,
+    "hasKoreanEdition": false,
+    "status": "미출간",
+    "priority": "2순위",
+    "goodreadsRating": 4.29,
+    "shelves": [
+      "science",
+      "engineering",
+      "leadership"
+    ],
+    "keywords": [
+      "현장 지식",
+      "시스템 역설",
+      "적응적 설계·장인정신"
+    ],
+    "curators": [
+      "collison",
+      "musk",
+      "bezos"
+    ],
+    "reason": "전시 과학기술 연구 조직을 이끈 공학자가 관료제를 돌파하고 현장 연구자들의 자율성을 끌어낸 실전 회고록입니다.",
+    "excerpt": "훌륭한 연구 조직의 비결은 통제가 아니라 유능한 사람을 믿고 장애물을 치워주는 데 있다."
+  },
+  {
+    "id": "en-8",
+    "title": "The Revolt of the Public",
+    "originalTitle": "The Revolt of the Public and the Crisis of Authority in the New Millennium",
+    "author": "마틴 구리 (Martin Gurri)",
+    "translator": "",
+    "publisher": "Stripe Press (원서)",
+    "year": 2018,
+    "hasKoreanEdition": false,
+    "status": "미출간",
+    "priority": "2순위",
+    "goodreadsRating": 4.04,
+    "shelves": [
+      "politics",
+      "media",
+      "sociology"
+    ],
+    "keywords": [
+      "시스템 역설",
+      "역발상·지적 독립성"
+    ],
+    "curators": [
+      "naval",
+      "taleb",
+      "sowell",
+      "collison"
+    ],
+    "reason": "정보 폭발이 기존 엘리트 권위와 제도의 정당성을 해체하고 대중의 부정적 네트워크를 탄생시킨 메커니즘을 파헤칩니다.",
+    "excerpt": "정보의 독점이 무너지자 권위는 실패를 숨길 수 없게 되었고, 대중은 대안 없이 거부하는 힘을 얻었다."
+  },
+  {
+    "id": "en-9",
+    "title": "How Big Things Get Done",
+    "originalTitle": "How Big Things Get Done",
+    "author": "벤트 플리브베르그 · 댄 가드너 (Bent Flyvbjerg)",
+    "translator": "",
+    "publisher": "Crown (원서)",
+    "year": 2023,
+    "hasKoreanEdition": false,
+    "status": "미출간",
+    "priority": "1순위",
+    "goodreadsRating": 4.24,
+    "shelves": [
+      "project-management",
+      "economics",
+      "engineering"
+    ],
+    "keywords": [
+      "불확실성·확률",
+      "시스템 역설",
+      "적응적 설계·장인정신"
+    ],
+    "curators": [
+      "musk",
+      "bezos",
+      "silver",
+      "collison"
+    ],
+    "reason": "거대 인프라·IT 프로젝트 16,000건을 분석해 왜 대부분 예산과 일정을 초과하는지, 모듈화와 ‘느리게 생각하고 빠르게 실행하기’ 해법을 제시합니다.",
+    "excerpt": "거대한 프로젝트를 성공시키려면 거대하게 한 번에 짓지 말고, 작은 레고 블록을 빠르게 복제하라."
+  },
+  {
+    "id": "en-10",
+    "title": "Ignition!",
+    "originalTitle": "Ignition!: An Informal History of Liquid Rocket Propellants",
+    "author": "존 D. 클라크 (John D. Clark)",
+    "translator": "",
+    "publisher": "Rutgers University Press (원서)",
+    "year": 1972,
+    "hasKoreanEdition": false,
+    "status": "미출간",
+    "priority": "2순위",
+    "goodreadsRating": 4.45,
+    "shelves": [
+      "science",
+      "engineering",
+      "history"
+    ],
+    "keywords": [
+      "현장 지식",
+      "적응적 설계·장인정신",
+      "시스템 역설"
+    ],
+    "curators": [
+      "musk",
+      "bezos"
+    ],
+    "reason": "액체 로켓 추진제 개발 현장에서 벌어졌던 폭발과 시행착오, 물리·화학적 제약을 돌파한 엔지니어링 실화입니다.",
+    "excerpt": "로켓 공학의 역사는 이론적 우아함이 아니라 실험실의 굉음과 현장 수정을 견뎌낸 기록이다."
+  },
+  {
+    "id": "en-11",
+    "title": "A Vision of the Anointed",
+    "originalTitle": "A Vision of the Anointed: Self-Congratulation as a Basis for Social Policy",
+    "author": "토머스 소웰 (Thomas Sowell)",
+    "translator": "",
+    "publisher": "Basic Books (원서)",
+    "year": 1995,
+    "hasKoreanEdition": false,
+    "status": "미출간",
+    "priority": "2순위",
+    "goodreadsRating": 4.35,
+    "shelves": [
+      "economics",
+      "politics",
+      "sociology"
+    ],
+    "keywords": [
+      "현장 지식",
+      "인센티브",
+      "역발상·지적 독립성"
+    ],
+    "curators": [
+      "sowell",
+      "munger",
+      "taleb"
+    ],
+    "reason": "실증적 결과 검증 없이 도덕적 우월감만으로 밀어붙이는 지식인·정책 엘리트의 자기기만 구조를 해부합니다.",
+    "excerpt": "정책의 성패는 의도의 순수함이 아니라 실제 현장에서 나타난 결과로 심판받아야 한다."
+  },
+  {
+    "id": "en-12",
+    "title": "Knowledge and Decisions",
+    "originalTitle": "Knowledge and Decisions",
+    "author": "토머스 소웰 (Thomas Sowell)",
+    "translator": "",
+    "publisher": "Basic Books (원서)",
+    "year": 1980,
+    "hasKoreanEdition": false,
+    "status": "미출간",
+    "priority": "1순위",
+    "goodreadsRating": 4.42,
+    "shelves": [
+      "economics",
+      "philosophy",
+      "systems-thinking"
+    ],
+    "keywords": [
+      "현장 지식",
+      "인센티브",
+      "시스템 역설"
+    ],
+    "curators": [
+      "sowell",
+      "munger",
+      "taleb",
+      "naval"
+    ],
+    "reason": "사회 각 주체가 가진 현장 지식이 의사결정 권한과 비용·책임 구조와 분리될 때 제도가 실패하는 원리를 정밀하게 논증합니다.",
+    "excerpt": "지식이 있는 곳에 결정권이 없고, 결정권이 있는 곳에 결과에 대한 책임이 없을 때 비효율이 극대화된다."
+  },
+  {
+    "id": "en-13",
+    "title": "Where Is My Flying Car?",
+    "originalTitle": "Where Is My Flying Car?",
+    "author": "J. 스토스 홀 (J. Storrs Hall)",
+    "translator": "",
+    "publisher": "Stripe Press (원서)",
+    "year": 2021,
+    "hasKoreanEdition": false,
+    "status": "미출간",
+    "priority": "1순위",
+    "goodreadsRating": 4.21,
+    "shelves": [
+      "technology",
+      "energy",
+      "history"
+    ],
+    "keywords": [
+      "에너지·문명 거시사",
+      "시스템 역설",
+      "인센티브"
+    ],
+    "curators": [
+      "musk",
+      "collison",
+      "naval"
+    ],
+    "reason": "1970년대 이후 에너지 밀도 정체와 과잉 규제가 물리 세계의 기술 혁신을 어떻게 늦추었는지 카르다쇼프 척도로 추적합니다.",
+    "excerpt": "우리가 날아다니는 자동차를 잃어버린 이유는 물리학의 한계가 아니라 에너지와 제도의 정체 때문이다."
+  },
+  {
+    "id": "en-14",
+    "title": "The Making of Prince of Persia",
+    "originalTitle": "The Making of Prince of Persia: Journals 1985-1993",
+    "author": "조던 메크너 (Jordan Mechner)",
+    "translator": "",
+    "publisher": "Stripe Press (원서)",
+    "year": 2020,
+    "hasKoreanEdition": false,
+    "status": "미출간",
+    "priority": "2순위",
+    "goodreadsRating": 4.41,
+    "shelves": [
+      "design",
+      "software",
+      "biography"
+    ],
+    "keywords": [
+      "적응적 설계·장인정신",
+      "현장 지식"
+    ],
+    "curators": [
+      "collison",
+      "fried",
+      "naval"
+    ],
+    "reason": "애플 II의 좁은 메모리 제약 속에서 로토스코핑 애니메이션과 게임 메커니즘을 빚어낸 1인 장인의 8년 개발 일지입니다.",
+    "excerpt": "극단적인 하드웨어 제약이야말로 장인의 창의적 해결책을 벼려내는 숫돌이다."
+  },
+  {
+    "id": "en-15",
+    "title": "Scientific Freedom",
+    "originalTitle": "Scientific Freedom: The Elixir of Civilization",
+    "author": "도널드 브레이벤 (Donald W. Braben)",
+    "translator": "",
+    "publisher": "Stripe Press (원서)",
+    "year": 2020,
+    "hasKoreanEdition": false,
+    "status": "미출간",
+    "priority": "2순위",
+    "goodreadsRating": 4.12,
+    "shelves": [
+      "science",
+      "research",
+      "institutions"
+    ],
+    "keywords": [
+      "인센티브",
+      "역발상·지적 독립성",
+      "시스템 역설"
+    ],
+    "curators": [
+      "collison",
+      "musk",
+      "taleb"
+    ],
+    "reason": "동료 심사(Peer Review)와 단기 성과 평가가 파격적 기초과학 발견을 가로막는 구조를 비판하고 대담한 연구 자율을 옹호합니다.",
+    "excerpt": "진정으로 파괴적인 발견은 위원회의 만장일치를 통과할 수 없는 이단적 질문에서 시작된다."
+  },
+  {
+    "id": "en-16",
+    "title": "Get Together",
+    "originalTitle": "Get Together: How to Build a Community With Your People",
+    "author": "베일리 리처드슨 · 케빈 후인 · 카이 엘머 소토",
+    "translator": "",
+    "publisher": "Stripe Press (원서)",
+    "year": 2019,
+    "hasKoreanEdition": false,
+    "status": "미출간",
+    "priority": "일반",
+    "goodreadsRating": 4.05,
+    "shelves": [
+      "community",
+      "business",
+      "design"
+    ],
+    "keywords": [
+      "적응적 설계·장인정신",
+      "현장 지식"
+    ],
+    "curators": [
+      "collison",
+      "fried"
+    ],
+    "reason": "일방적 홍보가 아니라 구성원들과 ‘함께’ 만드는 작고 밀도 높은 커뮤니티의 점화 원리를 실전 사례로 풀어냅니다.",
+    "excerpt": "커뮤니티는 위에서 관리하는 청중이 아니라 작은 불씨를 함께 지피는 참여자들의 네트워크다."
+  },
+  {
+    "id": "en-17",
+    "title": "An Elegant Puzzle",
+    "originalTitle": "An Elegant Puzzle: Systems of Engineering Management",
+    "author": "윌 라슨 (Will Larson)",
+    "translator": "",
+    "publisher": "Stripe Press (원서)",
+    "year": 2019,
+    "hasKoreanEdition": false,
+    "status": "미출간",
+    "priority": "2순위",
+    "goodreadsRating": 4.26,
+    "shelves": [
+      "engineering",
+      "management",
+      "systems"
+    ],
+    "keywords": [
+      "시스템 역설",
+      "적응적 설계·장인정신",
+      "현장 지식"
+    ],
+    "curators": [
+      "collison",
+      "fried",
+      "bezos"
+    ],
+    "reason": "엔지니어링 조직의 성장통, 기술 부채, 마이그레이션, 팀 규모 설계를 시스템 다이내믹스 관점으로 정밀하게 다룬 실전서입니다.",
+    "excerpt": "조직의 병목은 개별 개발자의 속도가 아니라 팀 간의 인터페이스와 시스템 흐름의 설계에 있다."
+  },
+  {
+    "id": "en-18",
+    "title": "Staff Engineer",
+    "originalTitle": "Staff Engineer: Leadership Beyond the Management Track",
+    "author": "윌 라슨 (Will Larson)",
+    "translator": "",
+    "publisher": "Self-published (원서)",
+    "year": 2021,
+    "hasKoreanEdition": false,
+    "status": "미출간",
+    "priority": "일반",
+    "goodreadsRating": 4.24,
+    "shelves": [
+      "engineering",
+      "leadership",
+      "craft"
+    ],
+    "keywords": [
+      "현장 지식",
+      "적응적 설계·장인정신"
+    ],
+    "curators": [
+      "collison",
+      "fried"
+    ],
+    "reason": "관리직으로 전환하지 않고도 기술적 통찰과 아키텍처 설계로 조직 전체의 레버리지를 만드는 시니어 엔지니어의 역할론입니다.",
+    "excerpt": "현장의 코드와 시스템 현실에 발을 딛고 선 기술 리더십이 조직의 방향을 지탱한다."
+  },
+  {
+    "id": "en-19",
+    "title": "Scaling People",
+    "originalTitle": "Scaling People: Tactics for Management and Company Building",
+    "author": "클레어 휴즈 존슨 (Claire Hughes Johnson)",
+    "translator": "",
+    "publisher": "Stripe Press (원서)",
+    "year": 2023,
+    "hasKoreanEdition": false,
+    "status": "미출간",
+    "priority": "2순위",
+    "goodreadsRating": 4.3,
+    "shelves": [
+      "management",
+      "business",
+      "operations"
+    ],
+    "keywords": [
+      "현장 지식",
+      "인센티브",
+      "적응적 설계·장인정신"
+    ],
+    "curators": [
+      "collison",
+      "bezos"
+    ],
+    "reason": "구글과 스트라이프의 급성장을 이끈 운영 책임자가 피드백 루프, 채용 기준, 의사결정 명료화를 체계화한 운영 매뉴얼입니다.",
+    "excerpt": "조직이 빠르게 커질수록 암묵적 합의는 무너진다. 운영 원칙과 의사결정 권한을 명시적으로 설계하라."
+  },
+  {
+    "id": "en-20",
+    "title": "The Sovereign Individual",
+    "originalTitle": "The Sovereign Individual: Mastering the Transition to the Information Age",
+    "author": "제임스 데일 데이비드슨 · 윌리엄 리스-모그",
+    "translator": "",
+    "publisher": "Touchstone (원서)",
+    "year": 1997,
+    "hasKoreanEdition": false,
+    "status": "미출간",
+    "priority": "1순위",
+    "goodreadsRating": 4.08,
+    "shelves": [
+      "economics",
+      "technology",
+      "history"
+    ],
+    "keywords": [
+      "에너지·문명 거시사",
+      "인센티브",
+      "역발상·지적 독립성"
+    ],
+    "curators": [
+      "naval",
+      "taleb",
+      "musk"
+    ],
+    "reason": "폭력과 지리의 물리적 독점에 기반한 국민국가 시대를 넘어 정보 기술이 개인의 주권과 자본 이동성을 해방하는 거시 전환을 예견했습니다.",
+    "excerpt": "폭력의 수익률이 떨어지고 인지 레버리지의 수익률이 올라갈 때 사회 계약의 판도가 바뀐다."
+  },
+  {
+    "id": "en-21",
+    "title": "Finite and Infinite Games",
+    "originalTitle": "Finite and Infinite Games",
+    "author": "제임스 P. 카스 (James P. Carse)",
+    "translator": "",
+    "publisher": "Free Press (원서)",
+    "year": 1986,
+    "hasKoreanEdition": false,
+    "status": "미출간",
+    "priority": "1순위",
+    "goodreadsRating": 4.19,
+    "shelves": [
+      "philosophy",
+      "strategy",
+      "psychology"
+    ],
+    "keywords": [
+      "역발상·지적 독립성",
+      "시스템 역설"
+    ],
+    "curators": [
+      "naval",
+      "bezos",
+      "munger"
+    ],
+    "reason": "이기기 위해 경계 안에서 싸우는 유한 게임과, 놀이 자체를 계속 이어가기 위해 경계를 넓히는 무한 게임의 철학적 대비입니다.",
+    "excerpt": "유한한 플레이어는 규칙 안에서 승리하려 하고, 무한한 플레이어는 게임이 계속되도록 규칙 자체를 변형한다."
+  },
+  {
+    "id": "en-22",
+    "title": "Awareness",
+    "originalTitle": "Awareness: The Perils and Opportunities of Reality",
+    "author": "앤서니 드 멜로 (Anthony de Mello)",
+    "translator": "",
+    "publisher": "Image (원서)",
+    "year": 1990,
+    "hasKoreanEdition": false,
+    "status": "미출간",
+    "priority": "2순위",
+    "goodreadsRating": 4.34,
+    "shelves": [
+      "philosophy",
+      "psychology",
+      "spirituality"
+    ],
+    "keywords": [
+      "역발상·지적 독립성"
+    ],
+    "curators": [
+      "naval",
+      "taleb"
+    ],
+    "reason": "사회적 조건화와 타인의 인정 욕구라는 집단적 최면에서 깨어나 현실을 있는 그대로 직시하라는 날카로운 명상록입니다.",
+    "excerpt": "세상이 바뀌기를 기다리지 마라. 당신이 세상을 바라보는 조건화된 필터부터 벗겨내라."
+  },
+  {
+    "id": "en-23",
+    "title": "The Beginning of Infinity",
+    "originalTitle": "The Beginning of Infinity: Explanations That Transform the World",
+    "author": "데이비드 도이치 (David Deutsch)",
+    "translator": "",
+    "publisher": "Viking (원서)",
+    "year": 2011,
+    "hasKoreanEdition": false,
+    "status": "미출간",
+    "priority": "1순위",
+    "goodreadsRating": 4.24,
+    "shelves": [
+      "science",
+      "philosophy",
+      "physics"
+    ],
+    "keywords": [
+      "역발상·지적 독립성",
+      "에너지·문명 거시사",
+      "시스템 역설"
+    ],
+    "curators": [
+      "naval",
+      "musk",
+      "taleb"
+    ],
+    "reason": "‘좋은 설명(쉽게 바꿀 수 없는 설명)’과 오류 교정 능력이 물리적 제약을 넘어 무한한 진보를 가능케 한다는 지식 철학의 걸작입니다.",
+    "excerpt": "모든 문제는 결국 지식의 문제이며, 좋은 설명을 찾아내는 능력에는 물리적 상한선이 없다."
+  },
+  {
+    "id": "en-24",
+    "title": "The Fabric of Reality",
+    "originalTitle": "The Fabric of Reality",
+    "author": "데이비드 도이치 (David Deutsch)",
+    "translator": "",
+    "publisher": "Allen Lane (원서)",
+    "year": 1997,
+    "hasKoreanEdition": false,
+    "status": "미출간",
+    "priority": "2순위",
+    "goodreadsRating": 4.2,
+    "shelves": [
+      "science",
+      "physics",
+      "philosophy"
+    ],
+    "keywords": [
+      "시스템 역설",
+      "불확실성·확률"
+    ],
+    "curators": [
+      "naval",
+      "musk"
+    ],
+    "reason": "양자물리학·인식론·계산이론·진화론이라는 네 가닥의 실을 엮어 현실의 근본 구조를 설명하는 통합 세계관입니다.",
+    "excerpt": "깊이 있는 이해는 단편적 사실의 암기가 아니라 서로 다른 근본 이론들이 맞물리는 구조를 파악하는 데서 온다."
+  },
+  {
+    "id": "en-25",
+    "title": "Principles of Economics",
+    "originalTitle": "Principles of Economics",
+    "author": "사이페딘 아모스 (Saifedean Ammous)",
+    "translator": "",
+    "publisher": "Saifedean.com (원서)",
+    "year": 2023,
+    "hasKoreanEdition": false,
+    "status": "미출간",
+    "priority": "2순위",
+    "goodreadsRating": 4.28,
+    "shelves": [
+      "economics",
+      "history",
+      "philosophy"
+    ],
+    "keywords": [
+      "인센티브",
+      "에너지·문명 거시사"
+    ],
+    "curators": [
+      "naval",
+      "sowell"
+    ],
+    "reason": "인간의 시간, 희소성, 시간 선호(Time Preference), 자본 축적과 화폐 제도의 역사를 오스트리아학파 관점으로 재구성한 교과서입니다.",
+    "excerpt": "낮은 시간 선호와 건전한 화폐 저장 수단이 문명의 장기 자본 축적과 장인정신을 가능케 한다."
+  },
+  {
+    "id": "en-26",
+    "title": "Basic Economics",
+    "originalTitle": "Basic Economics: A Common Sense Guide to the Economy",
+    "author": "토머스 소웰 (Thomas Sowell)",
+    "translator": "",
+    "publisher": "Basic Books (원서)",
+    "year": 2000,
+    "hasKoreanEdition": false,
+    "status": "미출간",
+    "priority": "1순위",
+    "goodreadsRating": 4.38,
+    "shelves": [
+      "economics",
+      "politics",
+      "nonfiction"
+    ],
+    "keywords": [
+      "인센티브",
+      "현장 지식"
+    ],
+    "curators": [
+      "sowell",
+      "munger",
+      "naval"
+    ],
+    "reason": "수식과 그래프 없이 희소한 자원의 배분, 가격 통제의 부작용, 이윤과 손실의 정보 기능을 명쾌하게 설명한 경제학 입문 고전입니다.",
+    "excerpt": "가격은 탐욕의 표현이 아니라 희소성과 선호에 관한 정보를 수백만 명에게 실시간으로 전달하는 신호다."
+  },
+  {
+    "id": "en-27",
+    "title": "Intellectuals and Society",
+    "originalTitle": "Intellectuals and Society",
+    "author": "토머스 소웰 (Thomas Sowell)",
+    "translator": "",
+    "publisher": "Basic Books (원서)",
+    "year": 2009,
+    "hasKoreanEdition": false,
+    "status": "미출간",
+    "priority": "2순위",
+    "goodreadsRating": 4.27,
+    "shelves": [
+      "sociology",
+      "politics",
+      "philosophy"
+    ],
+    "keywords": [
+      "인센티브",
+      "현장 지식",
+      "역발상·지적 독립성"
+    ],
+    "curators": [
+      "sowell",
+      "taleb",
+      "munger"
+    ],
+    "reason": "자신의 발언 결과에 아무런 책임을 지지 않는 지식인 계층의 인센티브 구조가 어떻게 사회 정책을 왜곡하는지 해부합니다.",
+    "excerpt": "지식인 시장에서는 현실의 검증보다 동료 집단 내의 평판과 도덕적 수사학이 보상을 결정한다."
+  },
+  {
+    "id": "en-28",
+    "title": "The Quest for Cosmic Justice",
+    "originalTitle": "The Quest for Cosmic Justice",
+    "author": "토머스 소웰 (Thomas Sowell)",
+    "translator": "",
+    "publisher": "Free Press (원서)",
+    "year": 1999,
+    "hasKoreanEdition": false,
+    "status": "미출간",
+    "priority": "2순위",
+    "goodreadsRating": 4.31,
+    "shelves": [
+      "philosophy",
+      "economics",
+      "politics"
+    ],
+    "keywords": [
+      "인센티브",
+      "시스템 역설"
+    ],
+    "curators": [
+      "sowell",
+      "munger"
+    ],
+    "reason": "모든 조건과 우연의 차이까지 교정하려는 ‘우주적 정의’의 추구가 오히려 법의 지배와 개인의 자유를 훼손하는 역설을 논증합니다.",
+    "excerpt": "세상의 모든 불균등을 교정하려는 시도는 결국 무제한적 권력을 휘두르는 교정자를 탄생시킨다."
+  },
+  {
+    "id": "en-29",
+    "title": "Influence, New and Expanded",
+    "originalTitle": "Influence: The Psychology of Persuasion (New & Expanded)",
+    "author": "로버트 치알디니 (Robert B. Cialdini)",
+    "translator": "",
+    "publisher": "Harper Business (원서)",
+    "year": 2021,
+    "hasKoreanEdition": false,
+    "status": "미출간",
+    "priority": "2순위",
+    "goodreadsRating": 4.36,
+    "shelves": [
+      "psychology",
+      "business",
+      "influence"
+    ],
+    "keywords": [
+      "인센티브",
+      "역발상·지적 독립성"
+    ],
+    "curators": [
+      "munger",
+      "naval"
+    ],
+    "reason": "기존 6가지 설득 원칙에 ‘일체감(Unity)’ 원칙을 더해 현대 마케팅과 집단 소속감이 판단을 움직이는 심리를 확장한 개정판입니다.",
+    "excerpt": "집단 정체성이 작동하는 순간, 합리적 논증보다 ‘우리 편’이라는 신호가 판단을 지배한다."
+  },
+  {
+    "id": "en-30",
+    "title": "Seeking Wisdom: From Darwin to Munger",
+    "originalTitle": "Seeking Wisdom: From Darwin to Munger",
+    "author": "피터 베블린 (Peter Bevelin)",
+    "translator": "",
+    "publisher": "PCA Publications (원서)",
+    "year": 2007,
+    "hasKoreanEdition": false,
+    "status": "미출간",
+    "priority": "1순위",
+    "goodreadsRating": 4.32,
+    "shelves": [
+      "mental-models",
+      "psychology",
+      "investing"
+    ],
+    "keywords": [
+      "시스템 역설",
+      "불확실성·확률",
+      "인센티브"
+    ],
+    "curators": [
+      "munger",
+      "bezos",
+      "naval"
+    ],
+    "reason": "진화생물학·심리학·물리학·수학의 핵심 원리를 찰리 멍거의 격자틀 사고와 오판 심리학으로 엮어낸 멘탈모델 집대성입니다.",
+    "excerpt": "무엇을 해야 할지 모를 때는 먼저 무엇이 우리를 어리석게 만드는지 목록을 작성해 피하라."
+  },
+  {
+    "id": "en-31",
+    "title": "All I Want to Know Is Where I'm Going to Die So I'll Never Go There",
+    "originalTitle": "All I Want to Know Is Where I'm Going to Die So I'll Never Go There",
+    "author": "피터 베블린 (Peter Bevelin)",
+    "translator": "",
+    "publisher": "PCA Publications (원서)",
+    "year": 2016,
+    "hasKoreanEdition": false,
+    "status": "미출간",
+    "priority": "2순위",
+    "goodreadsRating": 4.25,
+    "shelves": [
+      "investing",
+      "philosophy",
+      "decision-making"
+    ],
+    "keywords": [
+      "역발상·지적 독립성",
+      "불확실성·확률"
+    ],
+    "curators": [
+      "munger",
+      "taleb",
+      "naval"
+    ],
+    "reason": "버핏과 멍거의 사유를 우화적 대화로 재구성해 ‘뒤집어 생각하기(Inversion)’와 단순함의 원칙을 훈련시키는 사유집입니다.",
+    "excerpt": "성공의 비결을 찾는 것보다 파멸로 이끄는 지점을 먼저 지도에서 지워버리는 편이 훨씬 확실하다."
+  },
+  {
+    "id": "en-32",
+    "title": "The Joys of Compounding",
+    "originalTitle": "The Joys of Compounding: The Passionate Pursuit of Lifelong Learning",
+    "author": "가우탐 바이드 (Gautam Baid)",
+    "translator": "",
+    "publisher": "Columbia Business School Publishing (원서)",
+    "year": 2020,
+    "hasKoreanEdition": false,
+    "status": "미출간",
+    "priority": "2순위",
+    "goodreadsRating": 4.31,
+    "shelves": [
+      "investing",
+      "learning",
+      "mental-models"
+    ],
+    "keywords": [
+      "역발상·지적 독립성",
+      "인센티브"
+    ],
+    "curators": [
+      "munger",
+      "naval",
+      "bezos"
+    ],
+    "reason": "독서·멘탈모델·자본 배분·자기 수양에서 복리의 법칙이 어떻게 기하급수적 격차를 만들어내는지 집대성한 안내서입니다.",
+    "excerpt": "지식의 복리는 매일 조금씩 읽고 연결하는 지루한 축적의 임계점을 넘은 뒤에야 폭발한다."
+  },
+  {
+    "id": "en-33",
+    "title": "100 Baggers",
+    "originalTitle": "100 Baggers: Stocks That Return 100-to-1 and How to Find Them",
+    "author": "크리스토퍼 메이어 (Christopher W. Mayer)",
+    "translator": "",
+    "publisher": "Laissez Faire Books (원서)",
+    "year": 2015,
+    "hasKoreanEdition": false,
+    "status": "미출간",
+    "priority": "2순위",
+    "goodreadsRating": 4.24,
+    "shelves": [
+      "investing",
+      "business",
+      "finance"
+    ],
+    "keywords": [
+      "역발상·지적 독립성",
+      "인센티브"
+    ],
+    "curators": [
+      "munger",
+      "naval",
+      "bezos"
+    ],
+    "reason": "100배 수익을 낸 기업들의 공통분모인 높은 자본수익률의 재투자 여력, 창업자 오너십, 그리고 장기 보유의 심리적 난관을 분석합니다.",
+    "excerpt": "100배 기업을 찾는 것보다 더 어려운 일은 중간의 변동성을 견디며 팔지 않고 보유하는 것이다."
+  },
+  {
+    "id": "en-34",
+    "title": "Quality Investing",
+    "originalTitle": "Quality Investing: Owning the Best Companies for the Long Term",
+    "author": "로렌스 커닝햄 · 토르켈 아이드 · 패트릭 하그리브스",
+    "translator": "",
+    "publisher": "Harriman House (원서)",
+    "year": 2016,
+    "hasKoreanEdition": false,
+    "status": "미출간",
+    "priority": "2순위",
+    "goodreadsRating": 4.3,
+    "shelves": [
+      "investing",
+      "business",
+      "strategy"
+    ],
+    "keywords": [
+      "적응적 설계·장인정신",
+      "인센티브"
+    ],
+    "curators": [
+      "munger",
+      "bezos",
+      "collison"
+    ],
+    "reason": "단기 실적 변동 너머 예측 가능한 현금창출력, 기업 문화, 고객과의 win-win 해자를 갖춘 우량 기업의 해부학입니다.",
+    "excerpt": "진정한 해자는 가격을 올려 고객을 쥐어짜는 힘이 아니라 고객에게 더 큰 가치를 돌려주며 커지는 구조다."
+  },
+  {
+    "id": "en-35",
+    "title": "Capital Returns",
+    "originalTitle": "Capital Returns: Investing Through the Capital Cycle",
+    "author": "에드워드 챈슬러 엮음 (Edward Chancellor)",
+    "translator": "",
+    "publisher": "Palgrave Macmillan (원서)",
+    "year": 2015,
+    "hasKoreanEdition": false,
+    "status": "미출간",
+    "priority": "2순위",
+    "goodreadsRating": 4.31,
+    "shelves": [
+      "investing",
+      "economics",
+      "cycles"
+    ],
+    "keywords": [
+      "시스템 역설",
+      "인센티브",
+      "역발상·지적 독립성"
+    ],
+    "curators": [
+      "munger",
+      "taleb"
+    ],
+    "reason": "수요 예측의 함정을 버리고 산업 내 자본 유입과 설비 투자 공급 주기를 추적해 사이클의 반전을 포착하는 자본주기 투자론입니다.",
+    "excerpt": "높은 수익률은 경쟁 자본을 끌어들이고, 과잉 투자는 필연적으로 수익률 붕괴를 낳는다."
+  },
+  {
+    "id": "en-36",
+    "title": "The Price of Time",
+    "originalTitle": "The Price of Time: The Real Story of Interest",
+    "author": "에드워드 챈슬러 (Edward Chancellor)",
+    "translator": "",
+    "publisher": "Atlantic Monthly Press (원서)",
+    "year": 2022,
+    "hasKoreanEdition": false,
+    "status": "미출간",
+    "priority": "1순위",
+    "goodreadsRating": 4.26,
+    "shelves": [
+      "economics",
+      "finance",
+      "history"
+    ],
+    "keywords": [
+      "인센티브",
+      "시스템 역설",
+      "에너지·문명 거시사"
+    ],
+    "curators": [
+      "munger",
+      "taleb",
+      "sowell"
+    ],
+    "reason": "인위적인 초저금리가 자본 배분을 왜곡하고 좀비 기업과 자산 버블, 불평등을 낳는 5천 년 이자율의 역사를 파헤칩니다.",
+    "excerpt": "이자율은 시간의 가격이다. 시간의 가격을 억누르면 자본은 생산이 아니라 투기로 흘러간다."
+  },
+  {
+    "id": "en-37",
+    "title": "Dynamic Hedging",
+    "originalTitle": "Dynamic Hedging: Managing Vanilla and Exotic Options",
+    "author": "나심 니콜라스 탈레브 (Nassim Nicholas Taleb)",
+    "translator": "",
+    "publisher": "Wiley (원서)",
+    "year": 1997,
+    "hasKoreanEdition": false,
+    "status": "미출간",
+    "priority": "일반",
+    "goodreadsRating": 4.36,
+    "shelves": [
+      "finance",
+      "mathematics",
+      "risk"
+    ],
+    "keywords": [
+      "불확실성·확률",
+      "현장 지식"
+    ],
+    "curators": [
+      "taleb",
+      "silver"
+    ],
+    "reason": "이론적 블랙-숄즈 모델이 붕괴하는 시장 급변 속에서 트레이더가 비선형 꼬리 위험을 현장에서 방어하는 실전 리스크 공학서입니다.",
+    "excerpt": "모델은 평온한 날의 안내서일 뿐, 폭풍우 속에서는 감마와 유동성의 물리적 한계가 모든 것을 지배한다."
+  },
+  {
+    "id": "en-38",
+    "title": "Statistical Consequences of Fat Tails",
+    "originalTitle": "Statistical Consequences of Fat Tails",
+    "author": "나심 니콜라스 탈레브 (Nassim Nicholas Taleb)",
+    "translator": "",
+    "publisher": "STEM Academic Press (원서)",
+    "year": 2020,
+    "hasKoreanEdition": false,
+    "status": "미출간",
+    "priority": "2순위",
+    "goodreadsRating": 4.41,
+    "shelves": [
+      "statistics",
+      "mathematics",
+      "probability"
+    ],
+    "keywords": [
+      "불확실성·확률",
+      "시스템 역설"
+    ],
+    "curators": [
+      "taleb",
+      "silver"
+    ],
+    "reason": "두터운 꼬리(Fat Tails) 분포에서는 대수의 법칙이 느리게 작동해 표준 통계 기법이 치명적 오판을 낳음을 수학적으로 증명합니다.",
+    "excerpt": "극단값이 지배하는 영역에서 과거 평균으로 미래 위험을 재는 것은 브레이크 없이 안개 속을 달리는 것과 같다."
+  },
+  {
+    "id": "en-39",
+    "title": "The Secret of Our Success",
+    "originalTitle": "The Secret of Our Success: How Culture Is Driving Human Evolution",
+    "author": "조셉 헨릭 (Joseph Henrich)",
+    "translator": "",
+    "publisher": "Princeton University Press (원서)",
+    "year": 2015,
+    "hasKoreanEdition": false,
+    "status": "미출간",
+    "priority": "1순위",
+    "goodreadsRating": 4.29,
+    "shelves": [
+      "anthropology",
+      "evolution",
+      "psychology"
+    ],
+    "keywords": [
+      "현장 지식",
+      "에너지·문명 거시사",
+      "시스템 역설"
+    ],
+    "curators": [
+      "morris",
+      "taleb",
+      "munger"
+    ],
+    "reason": "인류의 지배력은 개인의 두뇌 크기가 아니라 세대를 거쳐 축적된 문화적 학습과 설명할 수 없는 관습의 모방에서 나왔음을 입증합니다.",
+    "excerpt": "우리는 왜 작동하는지 이유를 다 이해하지 못한 채로도 문화적 암묵지를 전수받아 생존해 왔다."
+  },
+  {
+    "id": "en-40",
+    "title": "The WEIRDest People in the World",
+    "originalTitle": "The WEIRDest People in the World",
+    "author": "조셉 헨릭 (Joseph Henrich)",
+    "translator": "",
+    "publisher": "Farrar, Straus and Giroux (원서)",
+    "year": 2020,
+    "hasKoreanEdition": false,
+    "status": "미출간",
+    "priority": "1순위",
+    "goodreadsRating": 4.32,
+    "shelves": [
+      "history",
+      "psychology",
+      "anthropology"
+    ],
+    "keywords": [
+      "에너지·문명 거시사",
+      "인센티브",
+      "시스템 역설"
+    ],
+    "curators": [
+      "morris",
+      "munger",
+      "sowell"
+    ],
+    "reason": "중세 교회의 가족·혼인 규범 해체가 혈연 네트워크를 무너뜨리고 개인주의·신뢰·비인격적 시장 제도를 탄생시킨 과정을 추적합니다.",
+    "excerpt": "제도와 가족 구조의 미세한 변화가 수 세기에 걸쳐 인간의 심리적 소프트웨어 자체를 재작성했다."
+  },
+  {
+    "id": "en-41",
+    "title": "Energy and Human Evolution",
+    "originalTitle": "Energy and Human Evolution",
+    "author": "데이비드 프라이스 (David Price)",
+    "translator": "",
+    "publisher": "Self-published (원서)",
+    "year": 1995,
+    "hasKoreanEdition": false,
+    "status": "미출간",
+    "priority": "2순위",
+    "goodreadsRating": 4.18,
+    "shelves": [
+      "energy",
+      "anthropology",
+      "history"
+    ],
+    "keywords": [
+      "에너지·문명 거시사",
+      "시스템 역설"
+    ],
+    "curators": [
+      "morris",
+      "musk"
+    ],
+    "reason": "수렵채집에서 화석연료 문명까지 인류의 사회 구조와 인구·권력이 에너지 포획 기술의 진화와 어떻게 맞물려 왔는지 분석합니다.",
+    "excerpt": "모든 사회 제도는 결국 가용 에너지를 획득하고 분배하는 물리적 흐름 위에 세워진다."
+  },
+  {
+    "id": "en-42",
+    "title": "Making the Modern World",
+    "originalTitle": "Making the Modern World: Materials and Dematerialization",
+    "author": "바츨라프 스밀 (Vaclav Smil)",
+    "translator": "",
+    "publisher": "Wiley (원서)",
+    "year": 2013,
+    "hasKoreanEdition": false,
+    "status": "미출간",
+    "priority": "2순위",
+    "goodreadsRating": 4.12,
+    "shelves": [
+      "science",
+      "energy",
+      "economics"
+    ],
+    "keywords": [
+      "에너지·문명 거시사",
+      "현장 지식"
+    ],
+    "curators": [
+      "musk",
+      "morris"
+    ],
+    "reason": "디지털화에도 불구하고 현대 문명이 소비하는 강철·시멘트·플라스틱·비료의 물리적 질량은 줄어들지 않았음을 데이터로 입증합니다.",
+    "excerpt": "정보는 가벼워졌지만, 문명을 떠받치는 물질적 토대는 여전히 거대한 에너지와 광물을 요구한다."
+  },
+  {
+    "id": "en-43",
+    "title": "Prime Movers of Globalization",
+    "originalTitle": "Prime Movers of Globalization: The History and Impact of Diesel Engines and Gas Turbines",
+    "author": "바츨라프 스밀 (Vaclav Smil)",
+    "translator": "",
+    "publisher": "MIT Press (원서)",
+    "year": 2010,
+    "hasKoreanEdition": false,
+    "status": "미출간",
+    "priority": "2순위",
+    "goodreadsRating": 4.15,
+    "shelves": [
+      "engineering",
+      "history",
+      "energy"
+    ],
+    "keywords": [
+      "에너지·문명 거시사",
+      "적응적 설계·장인정신"
+    ],
+    "curators": [
+      "musk",
+      "morris",
+      "bezos"
+    ],
+    "reason": "화려한 IT 혁신 뒤에 가려져 있지만 세계화와 항공·해운 물류를 실제로 가능케 한 디젤 엔진과 가스터빈의 엔지니어링 역사입니다.",
+    "excerpt": "세계 경제를 하나로 묶은 진짜 주역은 구호가 아니라 열효율을 극한까지 끌어올린 내연기관과 터빈이다."
+  },
+  {
+    "id": "en-44",
+    "title": "Skunk Works",
+    "originalTitle": "Skunk Works: A Personal Memoir of My Years at Lockheed",
+    "author": "벤 리치 · 레오 야노스 (Ben R. Rich)",
+    "translator": "",
+    "publisher": "Back Bay Books (원서)",
+    "year": 1994,
+    "hasKoreanEdition": false,
+    "status": "미출간",
+    "priority": "1순위",
+    "goodreadsRating": 4.44,
+    "shelves": [
+      "engineering",
+      "biography",
+      "aviation"
+    ],
+    "keywords": [
+      "현장 지식",
+      "적응적 설계·장인정신",
+      "시스템 역설"
+    ],
+    "curators": [
+      "musk",
+      "fried",
+      "bezos"
+    ],
+    "reason": "관료제를 차단한 소수 정예 엔지니어링 팀이 U-2, SR-71 블랙버드, 스텔스 전투기를 기록적인 속도로 설계·제작한 실전 기록입니다.",
+    "excerpt": "엔지니어에게 현장 결정권을 주고 보고서와 위원회를 없애면 불가능해 보이던 일정이 현실이 된다."
+  },
+  {
+    "id": "en-45",
+    "title": "Structures: Or Why Things Don't Fall Down",
+    "originalTitle": "Structures: Or Why Things Don't Fall Down",
+    "author": "J. E. 고든 (J. E. Gordon)",
+    "translator": "",
+    "publisher": "Da Capo Press (원서)",
+    "year": 1978,
+    "hasKoreanEdition": false,
+    "status": "미출간",
+    "priority": "1순위",
+    "goodreadsRating": 4.3,
+    "shelves": [
+      "engineering",
+      "science",
+      "physics"
+    ],
+    "keywords": [
+      "현장 지식",
+      "적응적 설계·장인정신"
+    ],
+    "curators": [
+      "musk",
+      "fried"
+    ],
+    "reason": "일론 머스크가 로켓 구조 설계를 독학할 때 탐독한 고전으로, 응력·변형·재료의 물리적 원리를 수식 없이 명쾌히 풀어냅니다.",
+    "excerpt": "자연과 공학의 모든 구조물은 하중과 응력을 어디로 흘려보낼 것인가라는 물리적 질문에 대한 해답이다."
+  },
+  {
+    "id": "en-46",
+    "title": "The Existential Pleasures of Engineering",
+    "originalTitle": "The Existential Pleasures of Engineering",
+    "author": "새뮤얼 플로먼 (Samuel C. Florman)",
+    "translator": "",
+    "publisher": "St. Martin's Griffin (원서)",
+    "year": 1976,
+    "hasKoreanEdition": false,
+    "status": "미출간",
+    "priority": "2순위",
+    "goodreadsRating": 4.09,
+    "shelves": [
+      "engineering",
+      "philosophy",
+      "technology"
+    ],
+    "keywords": [
+      "적응적 설계·장인정신",
+      "현장 지식"
+    ],
+    "curators": [
+      "musk",
+      "fried"
+    ],
+    "reason": "반기술주의적 비판을 넘어 자연 법칙과 씨름하며 구체적인 사물과 시스템을 창조하는 엔지니어링의 실존적 기쁨을 성찰합니다.",
+    "excerpt": "엔지니어링은 차가운 계산이 아니라 물리 세계의 제약을 넘어 인간에게 봉사하는 창조적 예술이다."
+  },
+  {
+    "id": "en-47",
+    "title": "High-Speed Dreams",
+    "originalTitle": "High-Speed Dreams: NASA and the Technopolitics of Supersonic Transportation",
+    "author": "에릭 콘웨이 (Erik M. Conway)",
+    "translator": "",
+    "publisher": "Johns Hopkins University Press (원서)",
+    "year": 2005,
+    "hasKoreanEdition": false,
+    "status": "미출간",
+    "priority": "일반",
+    "goodreadsRating": 4.02,
+    "shelves": [
+      "history",
+      "engineering",
+      "politics"
+    ],
+    "keywords": [
+      "시스템 역설",
+      "에너지·문명 거시사"
+    ],
+    "curators": [
+      "musk",
+      "sowell"
+    ],
+    "reason": "초음속 여객기 개발 프로젝트가 물리적 연료 효율, 환경 규제, 정치적 목표 충돌 속에서 좌초한 엔지니어링 정책사입니다.",
+    "excerpt": "물리적 경제성과 현실 수요를 외면한 국가 주도 거대 기술 프로젝트는 결국 비용의 벽에 부딪힌다."
+  },
+  {
+    "id": "en-48",
+    "title": "Working Backwards",
+    "originalTitle": "Working Backwards: Insights, Stories, and Secrets from Inside Amazon",
+    "author": "콜린 브라이어 · 빌 카 (Colin Bryar, Bill Carr)",
+    "translator": "",
+    "publisher": "St. Martin's Press (원서)",
+    "year": 2021,
+    "hasKoreanEdition": false,
+    "status": "미출간",
+    "priority": "1순위",
+    "goodreadsRating": 4.33,
+    "shelves": [
+      "business",
+      "management",
+      "leadership"
+    ],
+    "keywords": [
+      "적응적 설계·장인정신",
+      "시스템 역설",
+      "현장 지식"
+    ],
+    "curators": [
+      "bezos",
+      "collison",
+      "fried"
+    ],
+    "reason": "파워포인트 대신 6페이지 서술형 메모, PR/FAQ, 싱글 스레디드 리더십으로 아마존의 실행 시스템을 구축한 내부 운영서입니다.",
+    "excerpt": "제품을 먼저 만들고 보도자료를 쓰는 것이 아니라, 고객이 열광할 보도자료부터 쓰고 거꾸로 설계하라."
+  },
+  {
+    "id": "en-49",
+    "title": "Invent and Wander",
+    "originalTitle": "Invent and Wander: The Collected Writings of Jeff Bezos",
+    "author": "제프 베조스 · 월터 아이작슨 서문",
+    "translator": "",
+    "publisher": "Harvard Business Review Press (원서)",
+    "year": 2020,
+    "hasKoreanEdition": false,
+    "status": "미출간",
+    "priority": "1순위",
+    "goodreadsRating": 4.27,
+    "shelves": [
+      "business",
+      "leadership",
+      "technology"
+    ],
+    "keywords": [
+      "시스템 역설",
+      "적응적 설계·장인정신",
+      "불확실성·확률"
+    ],
+    "curators": [
+      "bezos",
+      "munger",
+      "collison"
+    ],
+    "reason": "1997년부터 이어진 주주서한과 강연을 통해 Day 1 정신, 되돌릴 수 있는 결정(Type 2), 장기 현금흐름 극대화 철학을 집약했습니다.",
+    "excerpt": "의사결정을 되돌릴 수 있는 문(Type 2)과 되돌릴 수 없는 문(Type 1)으로 구분하라. 대부분은 Type 2다."
+  },
+  {
+    "id": "en-50",
+    "title": "The Score Takes Care of Itself",
+    "originalTitle": "The Score Takes Care of Itself: My Philosophy of Leadership",
+    "author": "빌 월시 (Bill Walsh)",
+    "translator": "",
+    "publisher": "Portfolio (원서)",
+    "year": 2009,
+    "hasKoreanEdition": false,
+    "status": "미출간",
+    "priority": "1순위",
+    "goodreadsRating": 4.35,
+    "shelves": [
+      "leadership",
+      "sports",
+      "management"
+    ],
+    "keywords": [
+      "적응적 설계·장인정신",
+      "현장 지식"
+    ],
+    "curators": [
+      "bezos",
+      "fried",
+      "collison"
+    ],
+    "reason": "승리라는 결과 지표에 집착하는 대신 모든 세부 실행의 ‘성과 기준(Standard of Performance)’을 설계해 조직을 재건한 코칭 철학입니다.",
+    "excerpt": "점수판의 숫자를 쫓지 마라. 현장의 디테일과 실행 기준을 완벽히 세우면 점수는 저절로 따라온다."
   }
 ];
 
