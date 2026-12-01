@@ -330,6 +330,19 @@ export default function BookGraphCurator() {
       .filter(([, mode]) => mode === 'boost')
       .map(([kw]) => kw);
 
+    const activeKeywords = extractedKeywords.map((ek) => ek.keyword);
+    const queryTerms = customQuery.trim()
+      ? customQuery.toLowerCase().split(/\s+/).filter(Boolean)
+      : [];
+
+    const maxPossiblePoints = Math.max(
+      1,
+      selectedCurators.length * 3.0 +
+        activeKeywords.length * 1.5 +
+        boosted.length * 2.2 +
+        queryTerms.length * 1.5
+    );
+
     return KOREAN_BOOKS_DB.filter((book) => {
       if (statusFilter !== 'ALL' && book.status !== statusFilter) return false;
       if (excluded.some((ex) => book.keywords.includes(ex))) return false;
@@ -337,33 +350,41 @@ export default function BookGraphCurator() {
     })
       .map((book) => {
         const curatorMatches = book.curators.filter((c) => selectedCurators.includes(c)).length;
-        const keywordMatches = book.keywords.filter((k) =>
-          extractedKeywords.some((ek) => ek.keyword === k)
-        ).length;
+        const keywordMatches = book.keywords.filter((k) => activeKeywords.includes(k)).length;
         const boostBonus = book.keywords.filter((k) => boosted.includes(k)).length * 2.2;
 
         let queryBonus = 0;
-        if (customQuery.trim()) {
-          const terms = customQuery.toLowerCase().split(/\s+/).filter(Boolean);
+        if (queryTerms.length > 0) {
           const haystack = `${book.title} ${book.author} ${book.reason} ${book.keywords.join(' ')} ${book.shelves.join(' ')}`.toLowerCase();
-          terms.forEach((t) => {
+          queryTerms.forEach((t) => {
             if (haystack.includes(t)) queryBonus += 1.5;
           });
         }
 
         const relevancePoints = curatorMatches * 3.0 + keywordMatches * 1.5 + boostBonus + queryBonus;
-        const score = relevancePoints > 0 ? relevancePoints + (book.goodreadsRating - 3.8) * 1.2 : 0;
+        const matchPercent =
+          relevancePoints > 0
+            ? Math.min(100, Math.round((relevancePoints / maxPossiblePoints) * 100))
+            : 0;
+        const tieBreaker =
+          relevancePoints > 0 ? relevancePoints + (book.goodreadsRating - 3.8) * 0.2 : 0;
+
+        const overlapSummaryParts = [];
+        if (curatorMatches > 0) overlapSummaryParts.push(`인물 ${curatorMatches}`);
+        if (keywordMatches > 0) overlapSummaryParts.push(`키워드 ${keywordMatches}`);
 
         return {
           ...book,
           curatorMatches,
           keywordMatches,
           relevancePoints,
-          score,
+          matchPercent,
+          tieBreaker,
+          overlapSummary: overlapSummaryParts.join(' · ') || '검색어 일치',
         };
       })
       .filter((book) => book.relevancePoints > 0)
-      .sort((a, b) => b.score - a.score);
+      .sort((a, b) => b.tieBreaker - a.tieBreaker);
   }, [hasAnySelection, selectedCurators, extractedKeywords, keywordModes, statusFilter, customQuery]);
 
   const applyPreset = (preset) => {
@@ -391,7 +412,7 @@ export default function BookGraphCurator() {
                 <Compass className="h-3.5 w-3.5" />
                 사유 기반 도서 큐레이션 프로토타입
               </div>
-              <h1 className="mt-2 text-2xl font-bold tracking-tight text-stone-900 sm:text-3xl">
+              <h1 className="font-editorial mt-2 text-2xl font-bold tracking-tight text-stone-900 sm:text-3xl">
                 인물·도서 시드에서 추출하는 한국 도서 추천 엔진
               </h1>
               <p className="mt-1 text-sm text-stone-600">
@@ -599,7 +620,7 @@ export default function BookGraphCurator() {
                   <div className="flex flex-wrap items-start justify-between gap-2">
                     <div>
                       <div className="flex flex-wrap items-center gap-2">
-                        <h3 className="text-base font-bold text-stone-900">{book.title}</h3>
+                        <h3 className="font-editorial text-base font-bold text-stone-900">{book.title}</h3>
                         <span
                           className={`rounded-full border px-2.5 py-0.5 text-[11px] font-medium ${
                             STATUS_BADGE[book.status] || 'bg-stone-100 text-stone-700'
@@ -613,9 +634,10 @@ export default function BookGraphCurator() {
                       </p>
                     </div>
                     <div className="text-right">
-                      <span className="inline-block rounded-lg bg-stone-100 px-2.5 py-1 text-xs font-bold text-stone-800">
-                        매칭 {book.score.toFixed(1)}
+                      <span className="font-editorial inline-block rounded-lg bg-stone-100 px-2.5 py-1 text-xs font-bold text-stone-800">
+                        일치도 {book.matchPercent}%
                       </span>
+                      <div className="mt-1 text-[11px] text-stone-500">{book.overlapSummary}</div>
                     </div>
                   </div>
 
@@ -655,7 +677,7 @@ export default function BookGraphCurator() {
                 >
                   {activeBook.status}
                 </span>
-                <h3 className="mt-2 text-xl font-bold text-stone-900">{activeBook.title}</h3>
+                <h3 className="font-editorial mt-2 text-xl font-bold text-stone-900">{activeBook.title}</h3>
                 <p className="text-xs text-stone-500">
                   {activeBook.author} · {activeBook.publisher} ({activeBook.year}) · Goodreads ★{' '}
                   {activeBook.goodreadsRating}
@@ -669,7 +691,7 @@ export default function BookGraphCurator() {
               </button>
             </div>
 
-            <blockquote className="mt-4 rounded-xl border-l-4 border-stone-800 bg-stone-50 p-3.5 text-sm italic text-stone-700">
+            <blockquote className="font-editorial mt-4 rounded-xl border-l-4 border-stone-800 bg-stone-50 p-3.5 text-sm italic leading-relaxed text-stone-700">
               “{activeBook.excerpt}”
             </blockquote>
 
