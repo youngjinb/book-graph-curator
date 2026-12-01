@@ -4,7 +4,9 @@
 
 @layer base {
   html, body, button, input {
-    font-family: 'Gowun Batang', 'Noto Serif KR', Georgia, serif !important;
+    font-family: 'Pretendard Variable', Pretendard, -apple-system, BlinkMacSystemFont,
+      system-ui, Roboto, 'Helvetica Neue', 'Segoe UI', 'Apple SD Gothic Neo',
+      'Noto Sans KR', sans-serif;
     -webkit-font-smoothing: antialiased;
     -moz-osx-font-smoothing: grayscale;
     font-feature-settings: 'tnum' on, 'lnum' on;
@@ -12,5 +14,5 @@
 }
 
 .font-editorial {
-  font-family: 'Newsreader', 'Noto Serif KR', Georgia, serif !important;
+  font-family: 'Newsreader', 'Noto Serif KR', Georgia, serif;
 }
