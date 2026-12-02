@@ -12,6 +12,10 @@ import {
   Filter,
   Compass,
   RotateCcw,
+  Eye,
+  EyeOff,
+  SlidersHorizontal,
+  Info,
 } from 'lucide-react';
 import { CURATOR_POOL, MASTER_BOOKS_DB, PRESETS } from './data/booksData';
 
@@ -38,6 +42,8 @@ export default function BookGraphCurator() {
   const [keywordModes, setKeywordModes] = useState({}); // 'boost' | 'exclude'
   const [statusFilter, setStatusFilter] = useState('ALL');
   const [activeBook, setActiveBook] = useState(null);
+  const [showFocusTags, setShowFocusTags] = useState(true);
+  const [minMatchPercent, setMinMatchPercent] = useState(30);
 
   const visibleBooksPool = useMemo(() => {
     return MASTER_BOOKS_DB.filter((b) => b.hasKoreanEdition !== false);
@@ -123,9 +129,9 @@ export default function BookGraphCurator() {
 
     const maxPossiblePoints = Math.max(
       1,
-      selectedCurators.length * 3.0 +
-        activeKeywords.length * 1.5 +
-        boosted.length * 2.2 +
+      selectedCurators.length * 4.0 +
+        Math.min(activeKeywords.length, 4) * 1.8 +
+        boosted.length * 2.5 +
         queryTerms.length * 1.5
     );
 
@@ -141,7 +147,7 @@ export default function BookGraphCurator() {
         const bookCurators = book.curators || [];
         const curatorMatches = bookCurators.filter((c) => selectedCurators.includes(c)).length;
         const keywordMatches = bookKws.filter((k) => activeKeywords.includes(k)).length;
-        const boostBonus = bookKws.filter((k) => boosted.includes(k)).length * 2.2;
+        const boostBonus = bookKws.filter((k) => boosted.includes(k)).length * 2.5;
 
         let queryBonus = 0;
         if (queryTerms.length > 0) {
@@ -151,8 +157,8 @@ export default function BookGraphCurator() {
           });
         }
 
-        const relevancePoints = curatorMatches * 3.0 + keywordMatches * 1.5 + boostBonus + queryBonus;
-        const matchPercent =
+        const relevancePoints = curatorMatches * 4.0 + keywordMatches * 1.8 + boostBonus + queryBonus;
+        const rawPercent =
           relevancePoints > 0
             ? Math.min(100, Math.round((relevancePoints / maxPossiblePoints) * 100))
             : 0;
@@ -168,14 +174,23 @@ export default function BookGraphCurator() {
           curatorMatches,
           keywordMatches,
           relevancePoints,
-          matchPercent,
+          matchPercent: rawPercent,
           tieBreaker,
           overlapSummary: overlapSummaryParts.join(' · ') || '검색어 일치',
         };
       })
-      .filter((book) => book.relevancePoints > 0)
+      .filter((book) => book.relevancePoints > 0 && book.matchPercent >= minMatchPercent)
       .sort((a, b) => b.tieBreaker - a.tieBreaker);
-  }, [hasAnySelection, selectedCurators, extractedKeywords, keywordModes, statusFilter, customQuery, visibleBooksPool]);
+  }, [
+    hasAnySelection,
+    selectedCurators,
+    extractedKeywords,
+    keywordModes,
+    statusFilter,
+    customQuery,
+    visibleBooksPool,
+    minMatchPercent,
+  ]);
 
   const applyPreset = (preset) => {
     setSelectedCurators(preset.curators || []);
@@ -190,6 +205,7 @@ export default function BookGraphCurator() {
     setCustomQuery('');
     setKeywordModes({});
     setStatusFilter('ALL');
+    setMinMatchPercent(30);
   };
 
   const activeCuratorObjs = useMemo(() => {
@@ -262,10 +278,22 @@ export default function BookGraphCurator() {
             </div>
 
             <div className="mt-4">
-              <div className="mb-2 flex items-center justify-between">
+              <div className="mb-2 flex items-center justify-between gap-2">
                 <span className="text-xs font-semibold text-stone-700">
                   인물 풀 ({selectedCurators.length}명 선택 / 전체 {CURATOR_POOL.length}명)
                 </span>
+                <button
+                  type="button"
+                  onClick={() => setShowFocusTags((prev) => !prev)}
+                  className={`inline-flex items-center gap-1 rounded-lg border px-2 py-1 text-[11px] font-medium transition ${
+                    showFocusTags
+                      ? 'border-amber-300 bg-amber-50 text-amber-900'
+                      : 'border-stone-200 bg-stone-50 text-stone-500 hover:bg-stone-100'
+                  }`}
+                >
+                  {showFocusTags ? <Eye className="h-3 w-3" /> : <EyeOff className="h-3 w-3" />}
+                  {showFocusTags ? '고유 태그 포함' : '고유 태그 미포함'}
+                </button>
               </div>
               <div className="flex flex-wrap gap-2">
                 {CURATOR_POOL.map((curator) => {
@@ -287,28 +315,29 @@ export default function BookGraphCurator() {
                 })}
               </div>
 
-              {activeCuratorObjs.some((c) => Array.isArray(c.focusTags) && c.focusTags.length > 0) && (
-                <div className="mt-3 rounded-xl bg-amber-50/70 border border-amber-200/80 p-3 text-xs">
-                  <div className="font-semibold text-amber-900 mb-1.5">선택 인물 고유 관점 태그 (선택)</div>
-                  <div className="space-y-1">
-                    {activeCuratorObjs
-                      .filter((c) => Array.isArray(c.focusTags) && c.focusTags.length > 0)
-                      .map((c) => (
-                        <div key={c.id} className="flex flex-wrap items-center gap-1">
-                          <span className="font-medium text-stone-700 mr-1">{c.name}:</span>
-                          {c.focusTags.map((ft) => (
-                            <span
-                              key={ft}
-                              className="rounded-md bg-amber-100 px-2 py-0.5 text-[11px] font-medium text-amber-900"
-                            >
-                              #{ft}
-                            </span>
-                          ))}
-                        </div>
-                      ))}
+              {showFocusTags &&
+                activeCuratorObjs.some((c) => Array.isArray(c.focusTags) && c.focusTags.length > 0) && (
+                  <div className="mt-3 rounded-xl bg-amber-50/70 border border-amber-200/80 p-3 text-xs">
+                    <div className="font-semibold text-amber-900 mb-1.5">선택 인물 고유 관점 태그 (선택)</div>
+                    <div className="space-y-1">
+                      {activeCuratorObjs
+                        .filter((c) => Array.isArray(c.focusTags) && c.focusTags.length > 0)
+                        .map((c) => (
+                          <div key={c.id} className="flex flex-wrap items-center gap-1">
+                            <span className="font-medium text-stone-700 mr-1">{c.name}:</span>
+                            {c.focusTags.map((ft) => (
+                              <span
+                                key={ft}
+                                className="rounded-md bg-amber-100 px-2 py-0.5 text-[11px] font-medium text-amber-900"
+                              >
+                                #{ft}
+                              </span>
+                            ))}
+                          </div>
+                        ))}
+                    </div>
                   </div>
-                </div>
-              )}
+                )}
             </div>
 
             <div className="mt-5">
@@ -349,7 +378,7 @@ export default function BookGraphCurator() {
               STEP 02 · 추출된 공통 사고 축 (클릭하여 강조·제외)
             </div>
             <p className="mt-1 text-xs text-stone-500">
-              1회 클릭: <strong className="text-indigo-700">강조(×1.75)</strong> · 2회 클릭: <strong className="text-rose-700">제외</strong> · 3회 클릭: 기본
+              1회 클릭: <strong className="text-indigo-700">강조</strong> · 2회 클릭: <strong className="text-rose-700">제외</strong> · 3회 클릭: 기본
             </p>
 
             <div className="mt-3 flex flex-wrap gap-2">
@@ -386,11 +415,28 @@ export default function BookGraphCurator() {
         {/* Right: Step 03 Matched Books */}
         <section className="space-y-4 lg:col-span-7">
           <div className="flex flex-wrap items-center justify-between gap-3 rounded-2xl border border-stone-200 bg-white px-5 py-4 shadow-sm">
-            <div className="flex items-center gap-2">
-              <Layers className="h-4 w-4 text-stone-700" />
-              <h2 className="text-sm font-bold text-stone-900">
-                STEP 03 · 매칭된 한국 도서 ({rankedBooks.length}권)
-              </h2>
+            <div className="flex flex-wrap items-center gap-3">
+              <div className="flex items-center gap-2">
+                <Layers className="h-4 w-4 text-stone-700" />
+                <h2 className="text-sm font-bold text-stone-900">
+                  STEP 03 · 매칭된 한국 도서 ({rankedBooks.length}권)
+                </h2>
+              </div>
+
+              <label className="inline-flex items-center gap-1.5 rounded-lg bg-stone-100 px-2.5 py-1 text-xs text-stone-700">
+                <SlidersHorizontal className="h-3.5 w-3.5 text-stone-500" />
+                <span>일치도 마지노선</span>
+                <input
+                  type="range"
+                  min={0}
+                  max={60}
+                  step={5}
+                  value={minMatchPercent}
+                  onChange={(e) => setMinMatchPercent(Number(e.target.value))}
+                  className="w-20 accent-stone-900"
+                />
+                <span className="font-bold text-stone-900">{minMatchPercent}%+</span>
+              </label>
             </div>
 
             <div className="flex flex-wrap items-center gap-1.5">
@@ -411,6 +457,16 @@ export default function BookGraphCurator() {
             </div>
           </div>
 
+          <div className="rounded-xl border border-stone-200/90 bg-stone-100/70 px-4 py-2.5 text-xs leading-relaxed text-stone-600">
+            <div className="flex items-start gap-2">
+              <Info className="mt-0.5 h-3.5 w-3.5 shrink-0 text-stone-500" />
+              <div>
+                <span className="font-semibold text-stone-800">매칭 기준 안내: </span>
+                현재 <strong>일치도 {minMatchPercent}% 이상</strong>인 도서만 표시합니다. 선택한 인물 연결 가중치와 공통 사고 축 일치도를 합산해 정렬하며, 키워드 <strong>강조</strong> 시 가산점이 더해지고 <strong>제외</strong> 시 해당 키워드 도서가 빠집니다.
+              </div>
+            </div>
+          </div>
+
           {!hasAnySelection ? (
             <div className="rounded-2xl border border-dashed border-stone-300 bg-white/70 px-6 py-12 text-center">
               <p className="text-sm font-medium text-stone-600">
@@ -423,7 +479,10 @@ export default function BookGraphCurator() {
           ) : rankedBooks.length === 0 ? (
             <div className="rounded-2xl border border-stone-200 bg-white px-6 py-10 text-center">
               <p className="text-sm font-medium text-stone-600">
-                현재 선택한 조건과 필터에 일치하는 도서가 없습니다.
+                현재 일치도 마지노선({minMatchPercent}%+)과 필터 조건에 맞는 도서가 없습니다.
+              </p>
+              <p className="mt-1 text-xs text-stone-400">
+                마지노선을 낮추거나 인물을 추가·변경해 보세요.
               </p>
             </div>
           ) : (
@@ -472,7 +531,8 @@ export default function BookGraphCurator() {
                           #{kw}
                         </span>
                       ))}
-                      {Array.isArray(book.focusTags) &&
+                      {showFocusTags &&
+                        Array.isArray(book.focusTags) &&
                         book.focusTags.map((ft) => (
                           <span
                             key={ft}
@@ -529,7 +589,7 @@ export default function BookGraphCurator() {
               <p className="mt-4 text-sm leading-relaxed text-stone-700">{activeBook.reason}</p>
             )}
 
-            {Array.isArray(activeBook.focusTags) && activeBook.focusTags.length > 0 && (
+            {showFocusTags && Array.isArray(activeBook.focusTags) && activeBook.focusTags.length > 0 && (
               <div className="mt-4">
                 <div className="text-xs font-semibold text-stone-500">고유 관점 태그 (선택)</div>
                 <div className="mt-1.5 flex flex-wrap gap-1.5">
