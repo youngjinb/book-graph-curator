@@ -27,6 +27,22 @@ export const CURATOR_POOL = [
     ]
   },
   {
+    "id": "buffett",
+    "name": "워런 버핏",
+    "role": "투자자 · 자본 배분 설계자",
+    "keywords": [
+      "장기 복리·해자",
+      "인센티브·제도",
+      "지적 독립·역발상"
+    ],
+    "summary": "경제적 해자, 안전마진, 경영진의 도덕성과 장기 복리 자본 배분을 중시하는 가치투자 관점.",
+    "focusTags": [
+      "경제적 해자",
+      "안전마진",
+      "장기 복리 자본배분"
+    ]
+  },
+  {
     "id": "taleb",
     "name": "나심 탈레브",
     "role": "확률론자 · 리스크 철학가",
@@ -44,6 +60,103 @@ export const CURATOR_POOL = [
     ]
   },
   {
+    "id": "bezos",
+    "name": "제프 베조스",
+    "role": "창업자 · 장기 시스템 설계자",
+    "keywords": [
+      "시스템·복잡계",
+      "현장·실무 지식",
+      "불확실성·확률",
+      "장기 복리·해자"
+    ],
+    "summary": "변하지 않는 본질에 집중하고, 되돌릴 수 있는 결정과 장기 복리 플라이휠을 설계.",
+    "focusTags": [
+      "Day 1 원칙",
+      "가역·비가역 결정",
+      "고객 집착 플라이휠"
+    ]
+  },
+  {
+    "id": "jobs",
+    "name": "스티브 잡스",
+    "role": "제품 비전가 · 디자인 미니멀리스트",
+    "keywords": [
+      "현장·실무 지식",
+      "지적 독립·역발상",
+      "시스템·복잡계"
+    ],
+    "summary": "직관과 본질적 단순성, 인문학과 기술의 교차점에서 파괴적 제품 경험을 설계하는 관점.",
+    "focusTags": [
+      "본질적 단순성",
+      "인문학·기술 교차",
+      "초심자의 마음"
+    ]
+  },
+  {
+    "id": "dorsey",
+    "name": "잭 도시",
+    "role": "창업자 · 실행 프로토콜 설계자",
+    "keywords": [
+      "현장·실무 지식",
+      "시스템·복잡계"
+    ],
+    "summary": "체크리스트와 명확한 성과 기준, 군더더기 없는 제품·조직 운영 원칙을 중시하는 관점.",
+    "focusTags": [
+      "체크리스트 실행",
+      "성과 기준 설계",
+      "간결한 시스템"
+    ]
+  },
+  {
+    "id": "ackman",
+    "name": "빌 애크먼",
+    "role": "행동주의 투자자 · 펀더멘털 분석가",
+    "keywords": [
+      "장기 복리·해자",
+      "인센티브·제도",
+      "지적 독립·역발상"
+    ],
+    "summary": "예측 가능한 현금흐름과 진입장벽, 지배구조 개선을 집중 분석하는 가치투자 관점.",
+    "focusTags": [
+      "집중 가치투자",
+      "지배구조·인센티브",
+      "현금흐름 해자"
+    ]
+  },
+  {
+    "id": "andreessen",
+    "name": "마크 안드레센",
+    "role": "벤처 투자자 · 기술 낙관론자",
+    "keywords": [
+      "시스템·복잡계",
+      "현장·실무 지식",
+      "지적 독립·역발상",
+      "문명·거시 궤적"
+    ],
+    "summary": "소프트웨어와 기술 혁신이 산업과 제도를 재편하는 동력과 창업가적 실행을 강조.",
+    "focusTags": [
+      "기술 낙관론",
+      "창업가 실행력",
+      "제도·권력 전환"
+    ]
+  },
+  {
+    "id": "thiel",
+    "name": "피터 틸",
+    "role": "창업자 · 벤처 투자자 · 역발상 사상가",
+    "keywords": [
+      "지적 독립·역발상",
+      "장기 복리·해자",
+      "인센티브·제도"
+    ],
+    "summary": "모방 경쟁을 피해 숨겨진 비밀과 독점적 기술 해자(0에서 1)를 구축하는 역발상 관점.",
+    "focusTags": [
+      "0에서 1 독점",
+      "모방 욕망 경계",
+      "숨겨진 비밀"
+    ]
+  },
+  {
     "id": "fried",
     "name": "제이슨 프라이드",
     "role": "소프트웨어 창업자 · 제품 설계자",
@@ -56,100 +169,6 @@ export const CURATOR_POOL = [
       "작은 팀·단순성",
       "비동기 실행",
       "차분한 운영"
-    ]
-  },
-  {
-    "id": "bezos",
-    "name": "제프 베조스",
-    "role": "창업자 · 장기 시스템 설계자",
-    "keywords": [
-      "시스템·복잡계",
-      "현장·실무 지식",
-      "불확실성·확률"
-    ],
-    "summary": "변하지 않는 본질에 집중하고, 되돌릴 수 있는 결정과 장기 복리 구조를 설계.",
-    "focusTags": [
-      "Day 1 원칙",
-      "가역·비가역 결정",
-      "고객 집착 플라이휠"
-    ]
-  },
-  {
-    "id": "sowell",
-    "name": "토머스 소웰",
-    "role": "경제학자 · 사회사상가",
-    "keywords": [
-      "현장·실무 지식",
-      "인센티브·제도",
-      "지적 독립·역발상"
-    ],
-    "summary": "추상적 비전보다 현장의 분산된 지식, 트레이드오프, 제도의 의도치 않은 결과를 추적.",
-    "focusTags": [
-      "분산된 지식",
-      "트레이드오프 검증",
-      "제도 부작용"
-    ]
-  },
-  {
-    "id": "silver",
-    "name": "네이트 실버",
-    "role": "통계학자 · 예측 분석가",
-    "keywords": [
-      "불확실성·확률",
-      "시스템·복잡계",
-      "지적 독립·역발상"
-    ],
-    "summary": "확률적 사고와 베이즈식 업데이트로 신호와 소음을 구분하고 예측의 한계를 인정.",
-    "focusTags": [
-      "베이즈 업데이트",
-      "신호와 소음",
-      "오차 범위 인정"
-    ]
-  },
-  {
-    "id": "rosenzweig",
-    "name": "필 로젠츠바이크",
-    "role": "경영학자 · 의사결정 연구자",
-    "keywords": [
-      "불확실성·확률",
-      "현장·실무 지식",
-      "지적 독립·역발상"
-    ],
-    "summary": "사후 결과에 꿰맞춘 성과 신화(헤일로 효과)를 경계하고 통제 가능한 판단 과정을 분리.",
-    "focusTags": [
-      "헤일로 효과 경계",
-      "과정과 결과 분리"
-    ]
-  },
-  {
-    "id": "morris",
-    "name": "이언 모리스",
-    "role": "역사학자 · 고고학자",
-    "keywords": [
-      "문명·거시 궤적",
-      "시스템·복잡계"
-    ],
-    "summary": "에너지 포획과 지리·사회 발전 지표를 통해 문명과 가치관의 장기 궤적을 조망.",
-    "focusTags": [
-      "에너지 포획",
-      "사회발전 지수",
-      "거시 문명사"
-    ]
-  },
-  {
-    "id": "naval",
-    "name": "나발 라비칸트",
-    "role": "투자자 · 창업가 · 사상가",
-    "keywords": [
-      "지적 독립·역발상",
-      "인센티브·제도",
-      "현장·실무 지식"
-    ],
-    "summary": "레버리지와 고유한 지식, 장기 복리 관점에서 부와 판단의 독립성을 추구.",
-    "focusTags": [
-      "고유 지식·레버리지",
-      "장기 게임",
-      "지적 자립"
     ]
   },
   {
@@ -184,36 +203,19 @@ export const CURATOR_POOL = [
     ]
   },
   {
-    "id": "li-lu",
-    "name": "리 루",
-    "role": "투자자 · 찰리 멍거의 가치투자 계승자",
+    "id": "naval",
+    "name": "나발 라비칸트",
+    "role": "투자자 · 창업가 · 사상가",
     "keywords": [
       "지적 독립·역발상",
-      "현장·실무 지식",
-      "인센티브·제도"
-    ],
-    "summary": "심층 현장 조사와 경제적 해자·인센티브 분석을 바탕으로 장기 복리 자산을 선별하는 투자 관점.",
-    "focusTags": [
-      "심층 현장 조사",
-      "경제적 해자",
-      "장기 복리 투자"
-    ]
-  },
-  {
-    "id": "travis-kalanick",
-    "name": "트래비스 캘러닉",
-    "role": "창업자 · 공격적 성장·규제 돌파형 운영가",
-    "keywords": [
-      "현장·실무 지식",
       "인센티브·제도",
-      "시스템·복잡계",
-      "지적 독립·역발상"
+      "현장·실무 지식"
     ],
-    "summary": "기존 시장의 마찰과 규제 장벽을 정면 돌파하며 드라이버·이용자 양면의 인센티브와 현장 실행 속도로 시장을 재편하는 관점.",
+    "summary": "레버리지와 고유한 지식, 장기 복리 관점에서 부와 판단의 독립성을 추구.",
     "focusTags": [
-      "규제·기존 질서 돌파",
-      "공급-수요 유인 설계",
-      "초고속 현장 실행"
+      "고유 지식·레버리지",
+      "장기 게임",
+      "지적 자립"
     ]
   }
 ];
@@ -536,9 +538,7 @@ export const MASTER_BOOKS_DB = [
     ],
     "curators": [],
     "verifiedCurators": [],
-    "ownBookCurators": [
-      "morris"
-    ],
+    "ownBookCurators": [],
     "reason": "에너지 포획 방식이 인간의 도덕·평등·제도를 어떻게 바꾸었는지 거시적으로 추적합니다.",
     "excerpt": "인간의 가치관은 하늘에서 떨어진 추상이 아니라 생존과 에너지 환경에 적응하며 형성된다."
   },
@@ -569,9 +569,7 @@ export const MASTER_BOOKS_DB = [
     ],
     "curators": [],
     "verifiedCurators": [],
-    "ownBookCurators": [
-      "silver"
-    ],
+    "ownBookCurators": [],
     "reason": "방대한 데이터 속에서 진짜 신호를 가려내고 예측의 오차 범위를 정직하게 다루는 확률적 사고서입니다.",
     "excerpt": "가장 훌륭한 예측가는 정답을 맞히는 사람이 아니라 자신이 무엇을 모르는지 아는 사람이다."
   },
@@ -603,9 +601,7 @@ export const MASTER_BOOKS_DB = [
     ],
     "curators": [],
     "verifiedCurators": [],
-    "ownBookCurators": [
-      "rosenzweig"
-    ],
+    "ownBookCurators": [],
     "reason": "기업 성과가 나온 뒤 사후적으로 만들어지는 성공 신화를 걷어내고 의사결정 본질을 짚습니다.",
     "excerpt": "성과가 좋다고 해서 전략이나 문화가 처음부터 완벽했다고 단정하는 것은 착각이다."
   },
@@ -637,9 +633,7 @@ export const MASTER_BOOKS_DB = [
     ],
     "curators": [],
     "verifiedCurators": [],
-    "ownBookCurators": [
-      "sowell"
-    ],
+    "ownBookCurators": [],
     "reason": "인간 본성과 사회 질서에 대한 상반된 비전이 정책과 논쟁을 어떻게 가르는지 명쾌하게 해부합니다.",
     "excerpt": "비전은 검증 가능한 가설이기보다 우리가 세상을 이해하는 출발점이다."
   },
@@ -738,8 +732,12 @@ export const MASTER_BOOKS_DB = [
       "철학·사유 방법",
       "리스크·내구성"
     ],
-    "curators": [],
-    "verifiedCurators": [],
+    "curators": [
+      "andreessen"
+    ],
+    "verifiedCurators": [
+      "andreessen"
+    ],
     "ownBookCurators": [
       "taleb"
     ],
@@ -805,10 +803,12 @@ export const MASTER_BOOKS_DB = [
       "행동경제학"
     ],
     "curators": [
-      "munger"
+      "munger",
+      "andreessen"
     ],
     "verifiedCurators": [
-      "munger"
+      "munger",
+      "andreessen"
     ],
     "ownBookCurators": [],
     "reason": "직관적 시스템1과 숙고하는 시스템2의 작동 원리를 통해 인간 판단의 구조적 편향을 밝힙니다.",
@@ -1119,8 +1119,12 @@ export const MASTER_BOOKS_DB = [
     "focusTags": [
       "실행·몰입 설계"
     ],
-    "curators": [],
-    "verifiedCurators": [],
+    "curators": [
+      "dorsey"
+    ],
+    "verifiedCurators": [
+      "dorsey"
+    ],
     "ownBookCurators": [],
     "reason": "전문성이 높아질수록 놓치기 쉬운 기본 실수를 막아주는 단순한 현장 프로토콜의 힘을 증명합니다.",
     "excerpt": "지식의 양이 한계를 넘어설 때, 우리를 구하는 것은 천재성이 아니라 단순한 점검표다."
@@ -1149,8 +1153,12 @@ export const MASTER_BOOKS_DB = [
     "focusTags": [
       "의사결정 프레임"
     ],
-    "curators": [],
-    "verifiedCurators": [],
+    "curators": [
+      "dorsey"
+    ],
+    "verifiedCurators": [
+      "dorsey"
+    ],
     "ownBookCurators": [],
     "reason": "현실을 기계처럼 직시하고 실패에서 추출한 알고리즘을 의사결정 원칙으로 시스템화하는 방법을 다룹니다.",
     "excerpt": "고통 + 성찰 = 발전. 실수를 숨기지 않고 시스템 개선의 연료로 삼아라."
@@ -1242,8 +1250,12 @@ export const MASTER_BOOKS_DB = [
       "확률·통계 사고",
       "철학·사유 방법"
     ],
-    "curators": [],
-    "verifiedCurators": [],
+    "curators": [
+      "thiel"
+    ],
+    "verifiedCurators": [
+      "thiel"
+    ],
     "ownBookCurators": [
       "taleb"
     ],
@@ -1465,9 +1477,7 @@ export const MASTER_BOOKS_DB = [
     ],
     "curators": [],
     "verifiedCurators": [],
-    "ownBookCurators": [
-      "silver"
-    ],
+    "ownBookCurators": [],
     "reason": "포커 플레이어·벤처 투자자·크립토 시장 등 위험을 감수하는 ‘강(River)’의 세계에서 확률적 우위를 점하는 사고법을 탐구합니다.",
     "excerpt": "불확실성을 두려워하는 사람과 확률 분포로 거래하는 사람은 전혀 다른 세상에 산다."
   },
@@ -1496,8 +1506,12 @@ export const MASTER_BOOKS_DB = [
       "의사결정 프레임",
       "인지심리·편향"
     ],
-    "curators": [],
-    "verifiedCurators": [],
+    "curators": [
+      "andreessen"
+    ],
+    "verifiedCurators": [
+      "andreessen"
+    ],
     "ownBookCurators": [],
     "reason": "결과가 나쁘다고 결정까지 틀렸다고 착각하는 ‘결과론(Resulting)’에서 벗어나 확률적 의사결정을 훈련합니다.",
     "excerpt": "인생은 체스가 아니라 불완전한 정보 속에서 베팅하는 포커에 가깝다."
@@ -1708,7 +1722,8 @@ export const MASTER_BOOKS_DB = [
     ],
     "keywords": [
       "지적 독립·역발상",
-      "시스템·복잡계"
+      "시스템·복잡계",
+      "장기 복리·해자"
     ],
     "focusTags": [
       "역사·거시 흐름",
@@ -1774,7 +1789,8 @@ export const MASTER_BOOKS_DB = [
     ],
     "keywords": [
       "불확실성·확률",
-      "지적 독립·역발상"
+      "지적 독립·역발상",
+      "장기 복리·해자"
     ],
     "focusTags": [
       "금융·자본시장",
@@ -1836,7 +1852,8 @@ export const MASTER_BOOKS_DB = [
     ],
     "keywords": [
       "불확실성·확률",
-      "지적 독립·역발상"
+      "지적 독립·역발상",
+      "장기 복리·해자"
     ],
     "focusTags": [
       "가치·복리 투자",
@@ -1902,17 +1919,22 @@ export const MASTER_BOOKS_DB = [
     ],
     "keywords": [
       "지적 독립·역발상",
-      "불확실성·확률"
+      "불확실성·확률",
+      "장기 복리·해자"
     ],
     "focusTags": [
       "가치·복리 투자",
       "금융·자본시장"
     ],
     "curators": [
-      "munger"
+      "munger",
+      "buffett",
+      "ackman"
     ],
     "verifiedCurators": [
-      "munger"
+      "munger",
+      "buffett",
+      "ackman"
     ],
     "ownBookCurators": [],
     "reason": "미스터 마켓의 조울증을 이용하고 안전마진(Margin of Safety)을 확보하는 가치투자의 정전입니다.",
@@ -1937,7 +1959,8 @@ export const MASTER_BOOKS_DB = [
     ],
     "keywords": [
       "인센티브·제도",
-      "지적 독립·역발상"
+      "지적 독립·역발상",
+      "장기 복리·해자"
     ],
     "focusTags": [
       "가치·복리 투자",
@@ -1945,7 +1968,9 @@ export const MASTER_BOOKS_DB = [
     ],
     "curators": [],
     "verifiedCurators": [],
-    "ownBookCurators": [],
+    "ownBookCurators": [
+      "buffett"
+    ],
     "reason": "주주서한 속 경제적 해자, 자본 배분, 경영진의 도덕성과 장기 복리 원칙을 체계화한 선집입니다.",
     "excerpt": "썰물이 빠져나가야 비로소 누가 발가벗고 수영했는지 알 수 있다."
   },
@@ -2068,8 +2093,12 @@ export const MASTER_BOOKS_DB = [
       "경제·제도 분석",
       "철학·사유 방법"
     ],
-    "curators": [],
-    "verifiedCurators": [],
+    "curators": [
+      "collison"
+    ],
+    "verifiedCurators": [
+      "collison"
+    ],
     "ownBookCurators": [],
     "reason": "분업과 교환, 그리고 각자의 이기심이 보이지 않는 손을 통해 공익을 산출하는 시장 메커니즘의 원전입니다.",
     "excerpt": "우리가 저녁 식사를 기대할 수 있는 것은 푸줏간 주인의 자비심이 아니라 그의 이기심 덕분이다."
@@ -2254,9 +2283,17 @@ export const MASTER_BOOKS_DB = [
     "focusTags": [
       "기술·인프라 진화"
     ],
-    "curators": [],
-    "verifiedCurators": [],
-    "ownBookCurators": [],
+    "curators": [
+      "ackman",
+      "andreessen"
+    ],
+    "verifiedCurators": [
+      "ackman",
+      "andreessen"
+    ],
+    "ownBookCurators": [
+      "thiel"
+    ],
     "reason": "경쟁은 패자들의 몫이며, 0에서 1을 만드는 독점적 기술과 숨겨진 비밀(Secret)에서 가치가 탄생함을 역설합니다.",
     "excerpt": "중요한 진실인데 남들이 당신에게 동의해주지 않는 것은 무엇인가?"
   },
@@ -2285,8 +2322,14 @@ export const MASTER_BOOKS_DB = [
       "조직·운영 시스템",
       "리더십·자본배분"
     ],
-    "curators": [],
-    "verifiedCurators": [],
+    "curators": [
+      "andreessen",
+      "thiel"
+    ],
+    "verifiedCurators": [
+      "andreessen",
+      "thiel"
+    ],
     "ownBookCurators": [],
     "reason": "매뉴얼이 없는 위기 속에서 창업자가 감당해야 하는 잔혹한 트레이드오프와 조직 운영의 실전을 기록합니다.",
     "excerpt": "쉬운 일에는 비결이 있지만, 어려운 일에는 오직 정면 돌파만 있을 뿐이다."
@@ -2316,10 +2359,12 @@ export const MASTER_BOOKS_DB = [
       "전략·경쟁 우위"
     ],
     "curators": [
-      "bezos"
+      "bezos",
+      "jobs"
     ],
     "verifiedCurators": [
-      "bezos"
+      "bezos",
+      "jobs"
     ],
     "ownBookCurators": [],
     "reason": "우수한 기업이 기존 고객의 요구와 수익성 지표에 충실할수록 파괴적 기술에 무너지는 구조적 역설을 규명합니다.",
@@ -2382,10 +2427,12 @@ export const MASTER_BOOKS_DB = [
       "금융·자본시장"
     ],
     "curators": [
-      "munger"
+      "munger",
+      "buffett"
     ],
     "verifiedCurators": [
-      "munger"
+      "munger",
+      "buffett"
     ],
     "ownBookCurators": [],
     "reason": "포드 에드셀의 참패부터 제록스의 혁신까지 기업 흥망의 결정적 순간을 생생히 복원한 경영 논픽션입니다.",
@@ -2410,17 +2457,20 @@ export const MASTER_BOOKS_DB = [
     ],
     "keywords": [
       "지적 독립·역발상",
-      "인센티브·제도"
+      "인센티브·제도",
+      "장기 복리·해자"
     ],
     "focusTags": [
       "가치·복리 투자",
       "리더십·자본배분"
     ],
     "curators": [
-      "bezos"
+      "bezos",
+      "buffett"
     ],
     "verifiedCurators": [
-      "bezos"
+      "bezos",
+      "buffett"
     ],
     "ownBookCurators": [],
     "reason": "월가의 통념을 거부하고 자본 배분과 분권화에 집중해 경이로운 장기 수익률을 올린 8명의 CEO를 해부합니다.",
@@ -2764,9 +2814,7 @@ export const MASTER_BOOKS_DB = [
     ],
     "curators": [],
     "verifiedCurators": [],
-    "ownBookCurators": [
-      "morris"
-    ],
+    "ownBookCurators": [],
     "reason": "사회 발전 지수(에너지 포획·도시화·정보처리·전쟁 수행력)로 동서양 역전의 장기 궤적을 계량화합니다.",
     "excerpt": "지리는 역사의 무대를 정하지만, 그 무대의 의미는 사회 발전 수준에 따라 끊임없이 바뀐다."
   },
@@ -2797,9 +2845,7 @@ export const MASTER_BOOKS_DB = [
     ],
     "curators": [],
     "verifiedCurators": [],
-    "ownBookCurators": [
-      "morris"
-    ],
+    "ownBookCurators": [],
     "reason": "파괴적인 전쟁이 오히려 더 크고 안전한 국가 질서를 만들어 장기적 평화와 번영을 낳은 역설을 탐구합니다.",
     "excerpt": "전쟁은 대량 학살이었지만, 역설적으로 더 안전한 사회를 만드는 가장 강력한 동력이었다."
   },
@@ -2956,8 +3002,12 @@ export const MASTER_BOOKS_DB = [
       "기술·인프라 진화",
       "과학·자연 법칙"
     ],
-    "curators": [],
-    "verifiedCurators": [],
+    "curators": [
+      "ackman"
+    ],
+    "verifiedCurators": [
+      "ackman"
+    ],
     "ownBookCurators": [],
     "reason": "기하급수적 기술 발전과 에너지·자원 혁신이 희소성을 풍요로 전환하는 엔지니어링 낙관론을 제시합니다.",
     "excerpt": "자원의 한계는 물리적 양이 아니라 그것을 추출하고 변환하는 기술의 한계다."
@@ -2987,8 +3037,12 @@ export const MASTER_BOOKS_DB = [
       "역사·거시 흐름",
       "경제·제도 분석"
     ],
-    "curators": [],
-    "verifiedCurators": [],
+    "curators": [
+      "andreessen"
+    ],
+    "verifiedCurators": [
+      "andreessen"
+    ],
     "ownBookCurators": [],
     "reason": "아이디어가 서로 만나 교배(Exchange & Specialization)할 때 인류 생활 수준이 도약한 역사를 추적합니다.",
     "excerpt": "번영은 자급자족이 아니라 타인과의 교환과 전문화에서 탄생한다."
@@ -3450,10 +3504,12 @@ export const MASTER_BOOKS_DB = [
       "철학·사유 방법"
     ],
     "curators": [
-      "naval"
+      "naval",
+      "collison"
     ],
     "verifiedCurators": [
-      "naval"
+      "naval",
+      "collison"
     ],
     "ownBookCurators": [],
     "reason": "타인의 인정을 쫓느라 유한한 시간을 낭비하지 않고 자기 삶의 주권을 되찾으라는 스토아 잠언집입니다.",
@@ -3737,8 +3793,12 @@ export const MASTER_BOOKS_DB = [
     "focusTags": [
       "실전 사유 노트"
     ],
-    "curators": [],
-    "verifiedCurators": [],
+    "curators": [
+      "andreessen"
+    ],
+    "verifiedCurators": [
+      "andreessen"
+    ],
     "ownBookCurators": [],
     "reason": "완벽한 사업계획서 대신 최소기능제품(MVP)과 빠른 검증 학습 루프로 시장의 불확실성을 줄이는 실행 프레임워크입니다.",
     "excerpt": "아무도 원하지 않는 제품을 완벽하게 만드는 것만큼 낭비인 일은 없다."
@@ -3982,8 +4042,12 @@ export const MASTER_BOOKS_DB = [
       "조직·운영 시스템",
       "리더십·자본배분"
     ],
-    "curators": [],
-    "verifiedCurators": [],
+    "curators": [
+      "andreessen"
+    ],
+    "verifiedCurators": [
+      "andreessen"
+    ],
     "ownBookCurators": [],
     "reason": "매니저의 산출물은 팀의 산출물이라는 정의 아래 레버리지 활동·OKR·병목 관리의 실전 원리를 정립한 경영 바이블입니다.",
     "excerpt": "정보가 가장 풍부한 현장의 실무자에게 결정권을 위임하되, 명확한 지표로 정렬하라."
@@ -4013,8 +4077,12 @@ export const MASTER_BOOKS_DB = [
       "전략·경쟁 우위",
       "기술·인프라 진화"
     ],
-    "curators": [],
-    "verifiedCurators": [],
+    "curators": [
+      "andreessen"
+    ],
+    "verifiedCurators": [
+      "andreessen"
+    ],
     "ownBookCurators": [],
     "reason": "기술·경쟁 규칙이 10배로 변하는 ‘전략적 변곡점(Strategic Inflection Point)’을 포착해 조직을 재창조한 기록입니다.",
     "excerpt": "성공은 안주를 낳고, 안주는 변곡점 앞에서 기업을 무너뜨린다."
@@ -4444,21 +4512,26 @@ export const MASTER_BOOKS_DB = [
     ],
     "keywords": [
       "인센티브·제도",
-      "지적 독립·역발상"
+      "지적 독립·역발상",
+      "장기 복리·해자"
     ],
     "focusTags": [
       "가치·복리 투자",
       "금융·자본시장"
     ],
     "curators": [
+      "munger",
       "bezos",
-      "munger"
+      "ackman"
     ],
     "verifiedCurators": [
+      "munger",
       "bezos",
-      "munger"
+      "ackman"
     ],
-    "ownBookCurators": [],
+    "ownBookCurators": [
+      "buffett"
+    ],
     "reason": "기업 지배구조, 회계 착시, 내재가치 평가, 경영진과 주주의 이해관계 일치에 관한 버핏의 원문 에세이 집대성입니다.",
     "excerpt": "경영진의 인센티브가 주당 내재가치 증대가 아니라 외형 확장에 묶여 있다면 주주는 반드시 대가를 치른다."
   },
@@ -4481,16 +4554,19 @@ export const MASTER_BOOKS_DB = [
     ],
     "keywords": [
       "현장·실무 지식",
-      "지적 독립·역발상"
+      "지적 독립·역발상",
+      "장기 복리·해자"
     ],
     "focusTags": [
       "가치·복리 투자"
     ],
     "curators": [
-      "munger"
+      "munger",
+      "buffett"
     ],
     "verifiedCurators": [
-      "munger"
+      "munger",
+      "buffett"
     ],
     "ownBookCurators": [],
     "reason": "재무제표 너머 경쟁사·고객·공급업체를 발로 뛰어 취재하는 ‘사실 수집(Scuttlebutt)’ 리서치 기법의 고전입니다.",
@@ -4522,10 +4598,12 @@ export const MASTER_BOOKS_DB = [
       "금융·자본시장"
     ],
     "curators": [
-      "munger"
+      "munger",
+      "ackman"
     ],
     "verifiedCurators": [
-      "munger"
+      "munger",
+      "ackman"
     ],
     "ownBookCurators": [],
     "reason": "월가 애널리스트보다 소비자와 현장 종사자가 일상에서 먼저 발견하는 정보 우위와 단순한 사업 이해의 힘을 강조합니다.",
@@ -4550,17 +4628,20 @@ export const MASTER_BOOKS_DB = [
     ],
     "keywords": [
       "불확실성·확률",
-      "지적 독립·역발상"
+      "지적 독립·역발상",
+      "장기 복리·해자"
     ],
     "focusTags": [
       "가치·복리 투자",
       "금융·자본시장"
     ],
     "curators": [
-      "munger"
+      "munger",
+      "ackman"
     ],
     "verifiedCurators": [
-      "munger"
+      "munger",
+      "ackman"
     ],
     "ownBookCurators": [],
     "reason": "예측 불가능한 시장과 제도적 강제 매도 속에서 하방 위험을 원천 차단하는 가치투자의 전설적 저작입니다.",
@@ -4585,7 +4666,8 @@ export const MASTER_BOOKS_DB = [
     ],
     "keywords": [
       "지적 독립·역발상",
-      "인센티브·제도"
+      "인센티브·제도",
+      "장기 복리·해자"
     ],
     "focusTags": [
       "가치·복리 투자",
@@ -6154,8 +6236,12 @@ export const MASTER_BOOKS_DB = [
       "인지심리·편향",
       "창의·탐구 과정"
     ],
-    "curators": [],
-    "verifiedCurators": [],
+    "curators": [
+      "thiel"
+    ],
+    "verifiedCurators": [
+      "thiel"
+    ],
     "ownBookCurators": [],
     "reason": "무모한 도박꾼이 아니라 한쪽 발을 안전지대에 둔 채 다작과 전략적 지연으로 통념을 깨뜨린 독창적 사상가들의 조건을 탐구합니다.",
     "excerpt": "독창성은 위험을 무턱대고 껴안는 것이 아니라 위험 포트폴리오를 영리하게 분산하는 데서 나온다."
@@ -7061,8 +7147,12 @@ export const MASTER_BOOKS_DB = [
     "focusTags": [
       "정치·권력 질서"
     ],
-    "curators": [],
-    "verifiedCurators": [],
+    "curators": [
+      "andreessen"
+    ],
+    "verifiedCurators": [
+      "andreessen"
+    ],
     "ownBookCurators": [],
     "reason": "정보 폭발이 기존 엘리트 권위와 제도의 정당성을 해체하고 대중의 부정적 네트워크를 탄생시킨 메커니즘을 파헤칩니다.",
     "excerpt": "정보의 독점이 무너지자 권위는 실패를 숨길 수 없게 되었고, 대중은 대안 없이 거부하는 힘을 얻었다."
@@ -7158,9 +7248,7 @@ export const MASTER_BOOKS_DB = [
     ],
     "curators": [],
     "verifiedCurators": [],
-    "ownBookCurators": [
-      "sowell"
-    ],
+    "ownBookCurators": [],
     "reason": "실증적 결과 검증 없이 도덕적 우월감만으로 밀어붙이는 지식인·정책 엘리트의 자기기만 구조를 해부합니다.",
     "excerpt": "정책의 성패는 의도의 순수함이 아니라 실제 현장에서 나타난 결과로 심판받아야 한다."
   },
@@ -7192,9 +7280,7 @@ export const MASTER_BOOKS_DB = [
     ],
     "curators": [],
     "verifiedCurators": [],
-    "ownBookCurators": [
-      "sowell"
-    ],
+    "ownBookCurators": [],
     "reason": "사회 각 주체가 가진 현장 지식이 의사결정 권한과 비용·책임 구조와 분리될 때 제도가 실패하는 원리를 정밀하게 논증합니다.",
     "excerpt": "지식이 있는 곳에 결정권이 없고, 결정권이 있는 곳에 결과에 대한 책임이 없을 때 비효율이 극대화된다."
   },
@@ -7224,8 +7310,12 @@ export const MASTER_BOOKS_DB = [
       "기술·인프라 진화",
       "에너지·물리 기반"
     ],
-    "curators": [],
-    "verifiedCurators": [],
+    "curators": [
+      "collison"
+    ],
+    "verifiedCurators": [
+      "collison"
+    ],
     "ownBookCurators": [],
     "reason": "1970년대 이후 에너지 밀도 정체와 과잉 규제가 물리 세계의 기술 혁신을 어떻게 늦추었는지 카르다쇼프 척도로 추적합니다.",
     "excerpt": "우리가 날아다니는 자동차를 잃어버린 이유는 물리학의 한계가 아니라 에너지와 제도의 정체 때문이다."
@@ -7437,8 +7527,14 @@ export const MASTER_BOOKS_DB = [
       "경제·제도 분석",
       "기술·인프라 진화"
     ],
-    "curators": [],
-    "verifiedCurators": [],
+    "curators": [
+      "andreessen",
+      "thiel"
+    ],
+    "verifiedCurators": [
+      "andreessen",
+      "thiel"
+    ],
     "ownBookCurators": [],
     "reason": "폭력과 지리의 물리적 독점에 기반한 국민국가 시대를 넘어 정보 기술이 개인의 주권과 자본 이동성을 해방하는 거시 전환을 예견했습니다.",
     "excerpt": "폭력의 수익률이 떨어지고 인지 레버리지의 수익률이 올라갈 때 사회 계약의 판도가 바뀐다."
@@ -7637,9 +7733,7 @@ export const MASTER_BOOKS_DB = [
     ],
     "curators": [],
     "verifiedCurators": [],
-    "ownBookCurators": [
-      "sowell"
-    ],
+    "ownBookCurators": [],
     "reason": "수식과 그래프 없이 희소한 자원의 배분, 가격 통제의 부작용, 이윤과 손실의 정보 기능을 명쾌하게 설명한 경제학 입문 고전입니다.",
     "excerpt": "가격은 탐욕의 표현이 아니라 희소성과 선호에 관한 정보를 수백만 명에게 실시간으로 전달하는 신호다."
   },
@@ -7671,9 +7765,7 @@ export const MASTER_BOOKS_DB = [
     ],
     "curators": [],
     "verifiedCurators": [],
-    "ownBookCurators": [
-      "sowell"
-    ],
+    "ownBookCurators": [],
     "reason": "자신의 발언 결과에 아무런 책임을 지지 않는 지식인 계층의 인센티브 구조가 어떻게 사회 정책을 왜곡하는지 해부합니다.",
     "excerpt": "지식인 시장에서는 현실의 검증보다 동료 집단 내의 평판과 도덕적 수사학이 보상을 결정한다."
   },
@@ -7704,9 +7796,7 @@ export const MASTER_BOOKS_DB = [
     ],
     "curators": [],
     "verifiedCurators": [],
-    "ownBookCurators": [
-      "sowell"
-    ],
+    "ownBookCurators": [],
     "reason": "모든 조건과 우연의 차이까지 교정하려는 ‘우주적 정의’의 추구가 오히려 법의 지배와 개인의 자유를 훼손하는 역설을 논증합니다.",
     "excerpt": "세상의 모든 불균등을 교정하려는 시도는 결국 무제한적 권력을 휘두르는 교정자를 탄생시킨다."
   },
@@ -7766,8 +7856,14 @@ export const MASTER_BOOKS_DB = [
       "멘탈모델",
       "인지심리·편향"
     ],
-    "curators": [],
-    "verifiedCurators": [],
+    "curators": [
+      "munger",
+      "fried"
+    ],
+    "verifiedCurators": [
+      "munger",
+      "fried"
+    ],
     "ownBookCurators": [],
     "reason": "진화생물학·심리학·물리학·수학의 핵심 원리를 찰리 멍거의 격자틀 사고와 오판 심리학으로 엮어낸 멘탈모델 집대성입니다.",
     "excerpt": "무엇을 해야 할지 모를 때는 먼저 무엇이 우리를 어리석게 만드는지 목록을 작성해 피하라."
@@ -7822,7 +7918,8 @@ export const MASTER_BOOKS_DB = [
     ],
     "keywords": [
       "지적 독립·역발상",
-      "인센티브·제도"
+      "인센티브·제도",
+      "장기 복리·해자"
     ],
     "focusTags": [
       "가치·복리 투자",
@@ -7853,7 +7950,8 @@ export const MASTER_BOOKS_DB = [
     ],
     "keywords": [
       "지적 독립·역발상",
-      "인센티브·제도"
+      "인센티브·제도",
+      "장기 복리·해자"
     ],
     "focusTags": [
       "가치·복리 투자",
@@ -7884,7 +7982,8 @@ export const MASTER_BOOKS_DB = [
     ],
     "keywords": [
       "현장·실무 지식",
-      "인센티브·제도"
+      "인센티브·제도",
+      "장기 복리·해자"
     ],
     "focusTags": [
       "가치·복리 투자",
@@ -8208,8 +8307,12 @@ export const MASTER_BOOKS_DB = [
       "공학·제조 현장",
       "인물·실전 기록"
     ],
-    "curators": [],
-    "verifiedCurators": [],
+    "curators": [
+      "collison"
+    ],
+    "verifiedCurators": [
+      "collison"
+    ],
     "ownBookCurators": [],
     "reason": "관료제를 차단한 소수 정예 엔지니어링 팀이 U-2, SR-71 블랙버드, 스텔스 전투기를 기록적인 속도로 설계·제작한 실전 기록입니다.",
     "excerpt": "엔지니어에게 현장 결정권을 주고 보고서와 위원회를 없애면 불가능해 보이던 일정이 현실이 된다."
@@ -8399,10 +8502,12 @@ export const MASTER_BOOKS_DB = [
       "조직·운영 시스템"
     ],
     "curators": [
-      "bezos"
+      "bezos",
+      "dorsey"
     ],
     "verifiedCurators": [
-      "bezos"
+      "bezos",
+      "dorsey"
     ],
     "ownBookCurators": [],
     "reason": "승리라는 결과 지표에 집착하는 대신 모든 세부 실행의 ‘성과 기준(Standard of Performance)’을 설계해 조직을 재건한 코칭 철학입니다.",
@@ -8428,7 +8533,8 @@ export const MASTER_BOOKS_DB = [
     "keywords": [
       "지적 독립·역발상",
       "인센티브·제도",
-      "현장·실무 지식"
+      "현장·실무 지식",
+      "장기 복리·해자"
     ],
     "focusTags": [
       "인물·실전 기록",
@@ -8749,8 +8855,12 @@ export const MASTER_BOOKS_DB = [
       "멘탈모델",
       "가치·복리 투자"
     ],
-    "curators": [],
-    "verifiedCurators": [],
+    "curators": [
+      "buffett"
+    ],
+    "verifiedCurators": [
+      "buffett"
+    ],
     "ownBookCurators": [
       "munger"
     ],
@@ -8845,7 +8955,8 @@ export const MASTER_BOOKS_DB = [
     "keywords": [
       "현장·실무 지식",
       "인센티브·제도",
-      "지적 독립·역발상"
+      "지적 독립·역발상",
+      "장기 복리·해자"
     ],
     "focusTags": [
       "전략·경쟁 우위",
@@ -9049,7 +9160,8 @@ export const MASTER_BOOKS_DB = [
     "keywords": [
       "지적 독립·역발상",
       "인센티브·제도",
-      "불확실성·확률"
+      "불확실성·확률",
+      "장기 복리·해자"
     ],
     "focusTags": [],
     "curators": [],
@@ -9169,7 +9281,8 @@ export const MASTER_BOOKS_DB = [
     "keywords": [
       "지적 독립·역발상",
       "현장·실무 지식",
-      "인센티브·제도"
+      "인센티브·제도",
+      "장기 복리·해자"
     ],
     "focusTags": [],
     "curators": [],
@@ -9195,7 +9308,8 @@ export const MASTER_BOOKS_DB = [
     ],
     "keywords": [
       "인센티브·제도",
-      "현장·실무 지식"
+      "현장·실무 지식",
+      "장기 복리·해자"
     ],
     "focusTags": [],
     "curators": [],
@@ -9446,47 +9560,905 @@ export const MASTER_BOOKS_DB = [
     "ownBookCurators": [],
     "reason": "진화생물학의 생존·적응 논리를 투자에 적용해 파멸 위험을 피하고 장기 복리 기업을 남기는 진화적 접근입니다.",
     "excerpt": "시장에서는 가장 영리한 예측가보다 치명적 실수를 피하며 오래 살아남는 쪽이 이긴다."
+  },
+  {
+    "id": "kr-227",
+    "title": "증권분석",
+    "originalTitle": "Security Analysis",
+    "author": "벤저민 그레이엄 · 데이비드 도드",
+    "translator": "이건",
+    "publisher": "리더스북",
+    "year": 2010,
+    "hasKoreanEdition": true,
+    "status": "출간됨",
+    "priority": "일반",
+    "goodreadsRating": 4.18,
+    "shelves": [
+      "investing",
+      "finance",
+      "valuation"
+    ],
+    "keywords": [
+      "장기 복리·해자",
+      "불확실성·확률",
+      "지적 독립·역발상"
+    ],
+    "focusTags": [
+      "안전마진",
+      "가치·복리 투자"
+    ],
+    "curators": [
+      "buffett",
+      "ackman",
+      "munger"
+    ],
+    "verifiedCurators": [
+      "buffett",
+      "ackman",
+      "munger"
+    ],
+    "ownBookCurators": [],
+    "reason": "재무제표 분석과 내재가치 평가, 채권과 주식의 안전마진 원칙을 정립한 가치투자의 원전입니다.",
+    "excerpt": "투자는 철저한 분석을 바탕으로 원금의 안전과 만족할 만한 수익을 약속하는 행위다."
+  },
+  {
+    "id": "kr-228",
+    "title": "모든 주식을 소유하라",
+    "originalTitle": "The Little Book of Common Sense Investing",
+    "author": "존 보글",
+    "translator": "이건",
+    "publisher": "비즈니스북스",
+    "year": 2018,
+    "hasKoreanEdition": true,
+    "status": "출간됨",
+    "priority": "일반",
+    "goodreadsRating": 4.25,
+    "shelves": [
+      "investing",
+      "finance",
+      "index-funds"
+    ],
+    "keywords": [
+      "장기 복리·해자",
+      "인센티브·제도",
+      "불확실성·확률"
+    ],
+    "focusTags": [
+      "장기 복리 자본배분",
+      "비용·인센티브 구조"
+    ],
+    "curators": [
+      "buffett"
+    ],
+    "verifiedCurators": [
+      "buffett"
+    ],
+    "ownBookCurators": [],
+    "reason": "높은 수수료와 단기 매매 마찰을 걷어내고 저비용 인덱스 장기 보유로 시장 복리를 온전히 취하는 원리를 입증합니다.",
+    "excerpt": "건초더미에서 바늘을 찾으려 애쓰지 말고 건초더미 전체를 사라."
+  },
+  {
+    "id": "kr-229",
+    "title": "고객의 요트는 어디에 있는가",
+    "originalTitle": "Where Are the Customers' Yachts?",
+    "author": "프레드 슈웨드",
+    "translator": "이건",
+    "publisher": "부크온",
+    "year": 2012,
+    "hasKoreanEdition": true,
+    "status": "출간됨",
+    "priority": "일반",
+    "goodreadsRating": 4.06,
+    "shelves": [
+      "finance",
+      "investing",
+      "humor"
+    ],
+    "keywords": [
+      "인센티브·제도",
+      "불확실성·확률",
+      "지적 독립·역발상"
+    ],
+    "focusTags": [
+      "제도 부작용",
+      "금융·자본시장"
+    ],
+    "curators": [
+      "buffett",
+      "munger"
+    ],
+    "verifiedCurators": [
+      "buffett",
+      "munger"
+    ],
+    "ownBookCurators": [],
+    "reason": "월스트리트 중개인과 펀드매니저의 수수료 인센티브가 고객의 수익과 어떻게 어긋나는지 신랄하게 풍자한 고전입니다.",
+    "excerpt": "은행가와 브로커들의 호화 요트는 보이지만, 정작 그들의 조언을 따른 고객들의 요트는 어디에도 없다."
+  },
+  {
+    "id": "kr-230",
+    "title": "설득의 에세이 (예언과 설득)",
+    "originalTitle": "Essays in Persuasion",
+    "author": "존 메이너드 케인스",
+    "translator": "윤기향",
+    "publisher": "필맥",
+    "year": 2016,
+    "hasKoreanEdition": true,
+    "status": "출간됨",
+    "priority": "일반",
+    "goodreadsRating": 4.04,
+    "shelves": [
+      "economics",
+      "history",
+      "finance"
+    ],
+    "keywords": [
+      "문명·거시 궤적",
+      "장기 복리·해자",
+      "불확실성·확률"
+    ],
+    "focusTags": [
+      "거시 문명사",
+      "장기 복리 자본배분"
+    ],
+    "curators": [
+      "buffett"
+    ],
+    "verifiedCurators": [
+      "buffett"
+    ],
+    "ownBookCurators": [],
+    "reason": "전간기 통화·경제 위기의 진단과 함께 복리 축적·기술 진보가 인류의 경제 문제를 해결할 장기 궤적을 통찰한 에세이집입니다.",
+    "excerpt": "장기적으로 복리의 힘과 기술 축적은 인류가 직면한 물질적 결핍의 지평을 근본적으로 바꾼다."
+  },
+  {
+    "id": "kr-231",
+    "title": "스트레스 테스트",
+    "originalTitle": "Stress Test: Reflections on Financial Crises",
+    "author": "티모시 가이트너",
+    "translator": "안진환",
+    "publisher": "비즈니스북스",
+    "year": 2015,
+    "hasKoreanEdition": true,
+    "status": "출간됨",
+    "priority": "일반",
+    "goodreadsRating": 4.03,
+    "shelves": [
+      "finance",
+      "economics",
+      "leadership"
+    ],
+    "keywords": [
+      "시스템·복잡계",
+      "불확실성·확률",
+      "인센티브·제도"
+    ],
+    "focusTags": [
+      "꼬리 위험",
+      "의사결정 프레임"
+    ],
+    "curators": [
+      "buffett"
+    ],
+    "verifiedCurators": [
+      "buffett"
+    ],
+    "ownBookCurators": [],
+    "reason": "2008년 글로벌 금융위기의 연쇄 붕괴 한복판에서 시스템 패닉을 진화하기 위해 내린 고위험 정책 결정의 실전 기록입니다.",
+    "excerpt": "시스템 위기에서는 완벽한 해법이 아니라 더 큰 파국을 막기 위한 최악의 선택지들 사이에서 결단해야 한다."
+  },
+  {
+    "id": "kr-232",
+    "title": "잭 웰치 끝없는 도전과 용기",
+    "originalTitle": "Jack: Straight from the Gut",
+    "author": "잭 웰치",
+    "translator": "이동현",
+    "publisher": "청림출판",
+    "year": 2001,
+    "hasKoreanEdition": true,
+    "status": "절판/희귀",
+    "priority": "일반",
+    "goodreadsRating": 3.96,
+    "shelves": [
+      "business",
+      "leadership",
+      "management"
+    ],
+    "keywords": [
+      "현장·실무 지식",
+      "인센티브·제도"
+    ],
+    "focusTags": [
+      "조직·운영 시스템",
+      "리더십·자본배분"
+    ],
+    "curators": [
+      "buffett"
+    ],
+    "verifiedCurators": [
+      "buffett"
+    ],
+    "ownBookCurators": [],
+    "reason": "거대 대기업의 관료주의를 깨고 인재 평가와 사업 포트폴리오 재편을 밀어붙인 경영 회고록입니다.",
+    "excerpt": "관료주의는 조직의 에너지를 안으로 소모시키고 현장의 속도를 마비시킨다."
+  },
+  {
+    "id": "kr-233",
+    "title": "초심 (선심)",
+    "originalTitle": "Zen Mind, Beginner's Mind",
+    "author": "스즈키 순류",
+    "translator": "김영욱",
+    "publisher": "불광출판사",
+    "year": 2016,
+    "hasKoreanEdition": true,
+    "status": "출간됨",
+    "priority": "일반",
+    "goodreadsRating": 4.2,
+    "shelves": [
+      "philosophy",
+      "zen",
+      "mindfulness"
+    ],
+    "keywords": [
+      "지적 독립·역발상",
+      "현장·실무 지식"
+    ],
+    "focusTags": [
+      "초심자의 마음",
+      "본질적 단순성"
+    ],
+    "curators": [
+      "jobs",
+      "collison"
+    ],
+    "verifiedCurators": [
+      "jobs",
+      "collison"
+    ],
+    "ownBookCurators": [],
+    "reason": "스티브 잡스가 평생 곁에 두고 사유와 제품 철학의 뿌리로 삼은 책으로, 선입견을 비운 ‘초심(Beginner's Mind)’의 태도를 일깨웁니다.",
+    "excerpt": "초심자의 마음에는 많은 가능성이 있지만, 전문가의 마음에는 가능성이 거의 없다."
+  },
+  {
+    "id": "kr-234",
+    "title": "어느 요기의 자서전",
+    "originalTitle": "Autobiography of a Yogi",
+    "author": "파라마한사 요가난다",
+    "translator": "김진영",
+    "publisher": "한문화",
+    "year": 2012,
+    "hasKoreanEdition": true,
+    "status": "출간됨",
+    "priority": "일반",
+    "goodreadsRating": 4.25,
+    "shelves": [
+      "spirituality",
+      "biography",
+      "philosophy"
+    ],
+    "keywords": [
+      "지적 독립·역발상"
+    ],
+    "focusTags": [
+      "인문학·기술 교차",
+      "직관·본질 탐구"
+    ],
+    "curators": [
+      "jobs"
+    ],
+    "verifiedCurators": [
+      "jobs"
+    ],
+    "ownBookCurators": [],
+    "reason": "잡스가 10대 시절부터 매년 다시 읽고 자신의 추도식 선물로도 남긴 책으로, 직관과 내면 탐구의 중요성을 일깨웁니다.",
+    "excerpt": "합리적 이성 너머의 직관을 신뢰할 때 비로소 본질적인 통찰이 열린다."
+  },
+  {
+    "id": "kr-235",
+    "title": "지금 여기에 있어라",
+    "originalTitle": "Be Here Now",
+    "author": "람 다스",
+    "translator": "류시화",
+    "publisher": "연금술사",
+    "year": 2021,
+    "hasKoreanEdition": true,
+    "status": "출간됨",
+    "priority": "일반",
+    "goodreadsRating": 4.33,
+    "shelves": [
+      "philosophy",
+      "spirituality",
+      "mindfulness"
+    ],
+    "keywords": [
+      "지적 독립·역발상"
+    ],
+    "focusTags": [
+      "초심자의 마음",
+      "인문학·기술 교차"
+    ],
+    "curators": [
+      "jobs"
+    ],
+    "verifiedCurators": [
+      "jobs"
+    ],
+    "ownBookCurators": [],
+    "reason": "잡스가 젊은 시절 깊이 감명받았다고 밝힌 저작으로, 관습적 사고의 틀을 깨고 현재 순간에 온전히 집중하는 사유를 담았습니다.",
+    "excerpt": "과거의 관성과 미래의 불안을 내려놓을 때 지금 눈앞의 본질이 선명해진다."
+  },
+  {
+    "id": "kr-236",
+    "title": "작은 별을 위한 식단",
+    "originalTitle": "Diet for a Small Planet",
+    "author": "프랜시스 무어 라페",
+    "translator": "김현구",
+    "publisher": "물병자리",
+    "year": 2005,
+    "hasKoreanEdition": true,
+    "status": "절판/희귀",
+    "priority": "일반",
+    "goodreadsRating": 3.97,
+    "shelves": [
+      "ecology",
+      "food",
+      "systems-thinking"
+    ],
+    "keywords": [
+      "시스템·복잡계",
+      "문명·거시 궤적"
+    ],
+    "focusTags": [
+      "시스템 사고",
+      "자원·에너지 효율"
+    ],
+    "curators": [
+      "jobs"
+    ],
+    "verifiedCurators": [
+      "jobs"
+    ],
+    "ownBookCurators": [],
+    "reason": "잡스가 대학 시절 읽고 식습관과 생태적 자원 순환에 대한 관점을 바꾼 책으로, 식량 생산의 에너지·자원 효율 구조를 짚습니다.",
+    "excerpt": "우리가 매일 소비하는 방식은 지구 생태계와 자원 배분 시스템에 직접 연결되어 있다."
+  },
+  {
+    "id": "kr-237",
+    "title": "도덕경",
+    "originalTitle": "Tao Te Ching",
+    "author": "노자",
+    "translator": "오강남",
+    "publisher": "현암사",
+    "year": 2015,
+    "hasKoreanEdition": true,
+    "status": "출간됨",
+    "priority": "일반",
+    "goodreadsRating": 4.31,
+    "shelves": [
+      "philosophy",
+      "classics",
+      "taoism"
+    ],
+    "keywords": [
+      "지적 독립·역발상",
+      "현장·실무 지식"
+    ],
+    "focusTags": [
+      "간결한 시스템",
+      "본질적 단순성"
+    ],
+    "curators": [
+      "dorsey"
+    ],
+    "verifiedCurators": [
+      "dorsey"
+    ],
+    "ownBookCurators": [],
+    "reason": "잭 도시가 핵심 애독서로 꼽은 고전으로, 덜어냄과 무위(無爲)의 질서로 복잡한 시스템을 단순하게 이끄는 지혜를 담았습니다.",
+    "excerpt": "덜어내고 또 덜어내어 억지로 꾸미지 않는 지점에 이르면 이루지 못할 것이 없다."
+  },
+  {
+    "id": "kr-238",
+    "title": "네 가지 약속",
+    "originalTitle": "The Four Agreements",
+    "author": "돈 미겔 루이스",
+    "translator": "이주영",
+    "publisher": "나무심는사람",
+    "year": 2016,
+    "hasKoreanEdition": true,
+    "status": "출간됨",
+    "priority": "일반",
+    "goodreadsRating": 4.19,
+    "shelves": [
+      "philosophy",
+      "psychology",
+      "self-help"
+    ],
+    "keywords": [
+      "현장·실무 지식",
+      "지적 독립·역발상"
+    ],
+    "focusTags": [
+      "간결한 시스템",
+      "명확한 기준"
+    ],
+    "curators": [
+      "dorsey"
+    ],
+    "verifiedCurators": [
+      "dorsey"
+    ],
+    "ownBookCurators": [],
+    "reason": "잭 도시가 개인과 조직의 의사소통 원칙으로 자주 추천한 책으로, 추측하지 않고 명료한 언어로 최선을 다하는 4가지 실행 규율을 제시합니다.",
+    "excerpt": "근거 없는 추측을 멈추고 명확하게 질문하고 소통할 때 오해와 마찰이 사라진다."
+  },
+  {
+    "id": "kr-239",
+    "title": "마인드셋",
+    "originalTitle": "Mindset: The New Psychology of Success",
+    "author": "캐럴 드웩",
+    "translator": "김영미",
+    "publisher": "비즈니스북스",
+    "year": 2017,
+    "hasKoreanEdition": true,
+    "status": "출간됨",
+    "priority": "일반",
+    "goodreadsRating": 4.09,
+    "shelves": [
+      "psychology",
+      "learning",
+      "leadership"
+    ],
+    "keywords": [
+      "현장·실무 지식",
+      "지적 독립·역발상"
+    ],
+    "focusTags": [
+      "성장 마인드셋",
+      "실행·몰입 설계"
+    ],
+    "curators": [
+      "dorsey"
+    ],
+    "verifiedCurators": [
+      "dorsey"
+    ],
+    "ownBookCurators": [],
+    "reason": "잭 도시가 추천 도서로 꼽은 심리학 저작으로, 고정 마인드셋을 넘어 실패를 학습 피드백으로 전환하는 성장 마인드셋을 규명합니다.",
+    "excerpt": "능력이 고정되어 있다고 믿는 순간 도전을 피하게 되고, 성장할 수 있다고 믿을 때 실패는 데이터가 된다."
+  },
+  {
+    "id": "kr-240",
+    "title": "주식시장의 숨은 보석 찾기",
+    "originalTitle": "You Can Be a Stock Market Genius",
+    "author": "조엘 그린블라트",
+    "translator": "이건",
+    "publisher": "에프엔미디어",
+    "year": 2015,
+    "hasKoreanEdition": true,
+    "status": "출간됨",
+    "priority": "일반",
+    "goodreadsRating": 4.21,
+    "shelves": [
+      "investing",
+      "finance",
+      "special-situations"
+    ],
+    "keywords": [
+      "장기 복리·해자",
+      "인센티브·제도",
+      "지적 독립·역발상"
+    ],
+    "focusTags": [
+      "집중 가치투자",
+      "지배구조·인센티브"
+    ],
+    "curators": [
+      "ackman"
+    ],
+    "verifiedCurators": [
+      "ackman"
+    ],
+    "ownBookCurators": [],
+    "reason": "빌 애크먼이 필수 투자서로 추천한 책으로, 기업 분할·구조조정 등 제도적 특수 상황에서 비대칭 가치 기회를 포착하는 법을 다룹니다.",
+    "excerpt": "기관투자자들이 구조적 제약 때문에 외면하는 구석에 가장 매력적인 가치와 인센티브 변화가 숨어 있다."
+  },
+  {
+    "id": "kr-241",
+    "title": "월스트리트를 이긴 영웅",
+    "originalTitle": "Beating the Street",
+    "author": "피터 린치 · 존 로스차일드",
+    "translator": "이건",
+    "publisher": "국일증권경제연구소",
+    "year": 2017,
+    "hasKoreanEdition": true,
+    "status": "출간됨",
+    "priority": "일반",
+    "goodreadsRating": 4.22,
+    "shelves": [
+      "investing",
+      "finance",
+      "business"
+    ],
+    "keywords": [
+      "장기 복리·해자",
+      "현장·실무 지식"
+    ],
+    "focusTags": [
+      "집중 가치투자",
+      "심층 현장 조사"
+    ],
+    "curators": [
+      "ackman"
+    ],
+    "verifiedCurators": [
+      "ackman"
+    ],
+    "ownBookCurators": [],
+    "reason": "빌 애크먼의 추천 목록에 포함된 실전 투자서로, 개별 기업의 현금흐름과 사업 본질을 직접 추적해 장기 보유하는 원칙을 보여줍니다.",
+    "excerpt": "주가 뒤에는 반드시 기업이 있다. 기업이 어떻게 돈을 버는지 이해하면 변동성을 견딜 수 있다."
+  },
+  {
+    "id": "kr-242",
+    "title": "미움받을 용기",
+    "originalTitle": "嫌われる勇気",
+    "author": "기시미 이치로 · 고가 후미타케",
+    "translator": "전경아",
+    "publisher": "인플루엔셜",
+    "year": 2014,
+    "hasKoreanEdition": true,
+    "status": "출간됨",
+    "priority": "일반",
+    "goodreadsRating": 4.13,
+    "shelves": [
+      "philosophy",
+      "psychology",
+      "stoicism"
+    ],
+    "keywords": [
+      "지적 독립·역발상"
+    ],
+    "focusTags": [
+      "지적 자립",
+      "과제 분리"
+    ],
+    "curators": [
+      "andreessen"
+    ],
+    "verifiedCurators": [
+      "andreessen"
+    ],
+    "ownBookCurators": [],
+    "reason": "마크 안드레센이 추천 도서 25선에서 ‘아들러 심리학과 스토아 철학의 만남’으로 극찬한 책으로, 타인의 인정 욕구에서 벗어나는 과제 분리를 다룹니다.",
+    "excerpt": "타인의 기대를 충족시키기 위해 살지 마라. 그것은 타인의 과제이지 당신의 과제가 아니다."
+  },
+  {
+    "id": "kr-243",
+    "title": "극한의 오너십",
+    "originalTitle": "Extreme Ownership",
+    "author": "조코 윌링크 · 레이프 바빈",
+    "translator": "박선령",
+    "publisher": "비즈니스북스",
+    "year": 2017,
+    "hasKoreanEdition": true,
+    "status": "출간됨",
+    "priority": "일반",
+    "goodreadsRating": 4.25,
+    "shelves": [
+      "leadership",
+      "management",
+      "military"
+    ],
+    "keywords": [
+      "현장·실무 지식",
+      "인센티브·제도",
+      "시스템·복잡계"
+    ],
+    "focusTags": [
+      "창업가 실행력",
+      "책임·오너십"
+    ],
+    "curators": [
+      "andreessen"
+    ],
+    "verifiedCurators": [
+      "andreessen"
+    ],
+    "ownBookCurators": [],
+    "reason": "마크 안드레센이 ‘남들에게 가장 많이 선물하는 책’으로 꼽은 리더십서로, 외부 탓을 멈추고 모든 결과에 주인의식을 지는 실행 원칙을 다룹니다.",
+    "excerpt": "리더는 자신의 세계에서 일어나는 모든 일에 100% 책임을 진다. 변명은 실행을 멈추게 할 뿐이다."
+  },
+  {
+    "id": "kr-244",
+    "title": "인에비터블",
+    "originalTitle": "The Inevitable",
+    "author": "케빈 켈리",
+    "translator": "이한음",
+    "publisher": "청림출판",
+    "year": 2017,
+    "hasKoreanEdition": true,
+    "status": "출간됨",
+    "priority": "일반",
+    "goodreadsRating": 4.02,
+    "shelves": [
+      "technology",
+      "future",
+      "systems"
+    ],
+    "keywords": [
+      "시스템·복잡계",
+      "문명·거시 궤적"
+    ],
+    "focusTags": [
+      "기술 낙관론",
+      "기술·인프라 진화"
+    ],
+    "curators": [
+      "andreessen"
+    ],
+    "verifiedCurators": [
+      "andreessen"
+    ],
+    "ownBookCurators": [],
+    "reason": "마크 안드레센의 추천 목록에 오른 기술 트렌드서로, 인공지능·클라우드·스트리밍·트래킹 등 디지털 시스템이 향하는 12가지 필연적 흐름을 짚습니다.",
+    "excerpt": "기술의 거대한 흐름은 막을 수 없지만, 그 방향과 규칙을 설계하는 것은 우리의 선택이다."
+  },
+  {
+    "id": "kr-245",
+    "title": "탤런트",
+    "originalTitle": "Talent: How to Identify Energizers, Creatives, and Winners Around the World",
+    "author": "타일러 코웬 · 대니얼 그로스",
+    "translator": "박선령",
+    "publisher": "리더스북",
+    "year": 2023,
+    "hasKoreanEdition": true,
+    "status": "출간됨",
+    "priority": "일반",
+    "goodreadsRating": 4.04,
+    "shelves": [
+      "business",
+      "psychology",
+      "hiring"
+    ],
+    "keywords": [
+      "현장·실무 지식",
+      "지적 독립·역발상"
+    ],
+    "focusTags": [
+      "창업가 실행력",
+      "인재 선별"
+    ],
+    "curators": [
+      "andreessen"
+    ],
+    "verifiedCurators": [
+      "andreessen"
+    ],
+    "ownBookCurators": [],
+    "reason": "마크 안드레센이 추천한 인재 발굴서로, 이력서 스펙 너머 에너지를 불어넣고 스스로 학습 곡선을 그리는 비범한 인재를 판별하는 법을 다룹니다.",
+    "excerpt": "진정한 인재는 정형화된 면접 질문이 아니라 그들이 스스로 어떤 문제를 파고들었는지에서 드러난다."
+  },
+  {
+    "id": "kr-246",
+    "title": "7 Powers (7가지 권력의 원천)",
+    "originalTitle": "7 Powers: The Foundations of Business Strategy",
+    "author": "해밀턴 헬머",
+    "translator": "박세연",
+    "publisher": "부키",
+    "year": 2022,
+    "hasKoreanEdition": true,
+    "status": "출간됨",
+    "priority": "일반",
+    "goodreadsRating": 4.26,
+    "shelves": [
+      "strategy",
+      "business",
+      "economics"
+    ],
+    "keywords": [
+      "장기 복리·해자",
+      "시스템·복잡계",
+      "인센티브·제도"
+    ],
+    "focusTags": [
+      "0에서 1 독점",
+      "경제적 해자"
+    ],
+    "curators": [
+      "thiel"
+    ],
+    "verifiedCurators": [
+      "thiel"
+    ],
+    "ownBookCurators": [],
+    "reason": "피터 틸이 《제로 투 원》 이후 기업이 지속적 초과수익(해자)을 지키는 메커니즘을 이해하기 위해 추천한 전략서입니다.",
+    "excerpt": "지속 가능한 기업 가치는 규모의 경제, 네트워크 경제, 전환 비용 등 7가지 구조적 권력에서 나온다."
+  },
+  {
+    "id": "kr-247",
+    "title": "폭력의 기원 (세상 창조 이래 숨겨진 것들)",
+    "originalTitle": "Things Hidden Since the Foundation of the World",
+    "author": "르네 지라르",
+    "translator": "김진식",
+    "publisher": "민음사",
+    "year": 2012,
+    "hasKoreanEdition": true,
+    "status": "절판/희귀",
+    "priority": "일반",
+    "goodreadsRating": 4.28,
+    "shelves": [
+      "philosophy",
+      "anthropology",
+      "psychology"
+    ],
+    "keywords": [
+      "지적 독립·역발상",
+      "인센티브·제도",
+      "시스템·복잡계"
+    ],
+    "focusTags": [
+      "모방 욕망 경계",
+      "철학·사유 방법"
+    ],
+    "curators": [
+      "thiel"
+    ],
+    "verifiedCurators": [
+      "thiel"
+    ],
+    "ownBookCurators": [],
+    "reason": "피터 틸의 세계관과 《제로 투 원》의 ‘경쟁 비판’에 결정적 영향을 준 르네 지라르의 주저로, 모방 욕망과 희생양 메커니즘을 해부합니다.",
+    "excerpt": "인간은 스스로 욕망을 발명하지 않고 타인의 욕망을 모방하며, 그 모방이 격화될수록 파괴적 경쟁에 빠진다."
+  },
+  {
+    "id": "kr-248",
+    "title": "거장과 마르가리타",
+    "originalTitle": "The Master and Margarita",
+    "author": "미하일 불가코프",
+    "translator": "홍대화",
+    "publisher": "민음사",
+    "year": 2010,
+    "hasKoreanEdition": true,
+    "status": "출간됨",
+    "priority": "일반",
+    "goodreadsRating": 4.29,
+    "shelves": [
+      "fiction",
+      "classics",
+      "philosophy"
+    ],
+    "keywords": [
+      "지적 독립·역발상",
+      "인센티브·제도"
+    ],
+    "focusTags": [
+      "숨겨진 비밀",
+      "전체주의 비판"
+    ],
+    "curators": [
+      "thiel",
+      "dorsey"
+    ],
+    "verifiedCurators": [
+      "thiel",
+      "dorsey"
+    ],
+    "ownBookCurators": [],
+    "reason": "피터 틸과 잭 도시가 모두 추천한 문학 고전으로, 경직된 관료주의와 검열 체제의 위선을 날카로운 풍자로 해체합니다.",
+    "excerpt": "원고는 불타지 않는다. 억압된 진실은 가장 예상치 못한 방식으로 체제의 허위를 드러낸다."
+  },
+  {
+    "id": "kr-249",
+    "title": "다이아몬드 시대",
+    "originalTitle": "The Diamond Age",
+    "author": "닐 스티븐슨",
+    "translator": "김상훈",
+    "publisher": "책세상",
+    "year": 2005,
+    "hasKoreanEdition": true,
+    "status": "절판/희귀",
+    "priority": "일반",
+    "goodreadsRating": 4.18,
+    "shelves": [
+      "science-fiction",
+      "technology",
+      "education"
+    ],
+    "keywords": [
+      "시스템·복잡계",
+      "현장·실무 지식",
+      "문명·거시 궤적"
+    ],
+    "focusTags": [
+      "기술·인프라 진화",
+      "맞춤형 학습"
+    ],
+    "curators": [
+      "thiel"
+    ],
+    "verifiedCurators": [
+      "thiel"
+    ],
+    "ownBookCurators": [],
+    "reason": "피터 틸이 미래 기술과 교육의 비전을 담은 작품으로 꼽은 SF 고전으로, 나노기술과 인터랙티브 지침서가 사회 계층과 개인의 성장을 바꾸는 세계를 그립니다.",
+    "excerpt": "획일적 공교육을 넘어 개인의 맥락에 반응하는 지능형 도구가 한 인간의 잠재력을 깨운다."
+  },
+  {
+    "id": "kr-250",
+    "title": "피의 땅",
+    "originalTitle": "Bloodlands: Europe Between Hitler and Stalin",
+    "author": "티모시 스나이더",
+    "translator": "함규진",
+    "publisher": "글항아리",
+    "year": 2016,
+    "hasKoreanEdition": true,
+    "status": "출간됨",
+    "priority": "일반",
+    "goodreadsRating": 4.35,
+    "shelves": [
+      "history",
+      "politics",
+      "war"
+    ],
+    "keywords": [
+      "문명·거시 궤적",
+      "인센티브·제도",
+      "시스템·복잡계"
+    ],
+    "focusTags": [
+      "거시 문명사",
+      "정치·권력 질서"
+    ],
+    "curators": [
+      "thiel"
+    ],
+    "verifiedCurators": [
+      "thiel"
+    ],
+    "ownBookCurators": [],
+    "reason": "피터 틸이 추천한 현대사 역작으로, 히틀러와 스탈린이라는 두 전체주의 시스템이 충돌하며 낳은 대량 학살의 정치·제도적 메커니즘을 추적합니다.",
+    "excerpt": "이념적 유토피아와 국가 권력이 결합해 인간의 개별성을 지울 때 역사는 최악의 참극을 낳는다."
   }
 ];
 
 export const PRESETS = [
   {
-    "label": "레버리지 · 인센티브 · 지적 독립성",
+    "label": "경제적 해자 · 안전마진 · 장기 복리",
     "curators": [
-      "naval",
+      "buffett",
       "munger",
-      "sowell"
+      "ackman"
     ],
     "anchorIds": [
-      "kr-10",
-      "kr-4"
+      "kr-40",
+      "kr-11"
     ],
-    "query": "인센티브와 독립성"
+    "query": "해자와 안전마진"
   },
   {
-    "label": "물리 시스템 · 현장 엔지니어링",
+    "label": "0에서 1 독점 · 기술 낙관 · 실행력",
     "curators": [
-      "musk",
-      "collison",
-      "bezos"
+      "thiel",
+      "andreessen",
+      "musk"
     ],
     "anchorIds": [
-      "kr-15",
-      "kr-18"
+      "kr-14",
+      "kr-172"
     ],
-    "query": "시스템과 현장 설계"
+    "query": "시스템과 독점"
   },
   {
-    "label": "비대칭 리스크 · 확률 · 문명 거시사",
+    "label": "본질적 단순성 · 프로토콜 · 비대칭 리스크",
     "curators": [
-      "taleb",
-      "morris",
-      "silver"
+      "jobs",
+      "dorsey",
+      "taleb"
     ],
     "anchorIds": [
-      "kr-7",
-      "kr-1"
+      "kr-17",
+      "kr-40"
     ],
-    "query": "확률과 시스템 역설"
+    "query": "단순성과 리스크"
   }
 ];
