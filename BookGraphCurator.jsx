@@ -16,6 +16,7 @@ import {
   EyeOff,
   SlidersHorizontal,
   Info,
+  UserX,
 } from 'lucide-react';
 import { CURATOR_POOL, MASTER_BOOKS_DB, PRESETS } from './data/booksData';
 
@@ -23,6 +24,21 @@ const STATUS_BADGE = {
   '출간됨': 'bg-emerald-50 text-emerald-700 border-emerald-200',
   '절판/희귀': 'bg-amber-50 text-amber-800 border-amber-200',
   '미출간': 'bg-indigo-50 text-indigo-700 border-indigo-200',
+};
+
+const MATCH_TYPE_BADGE = {
+  verified: {
+    label: '검증된 추천',
+    className: 'bg-sky-50 text-sky-800 border-sky-200',
+  },
+  own_book: {
+    label: '본인 저작',
+    className: 'bg-violet-50 text-violet-800 border-violet-200',
+  },
+  axis_match: {
+    label: '사고 축 일치',
+    className: 'bg-stone-100 text-stone-700 border-stone-200',
+  },
 };
 
 const QUERY_AXIS_RULES = [
@@ -35,6 +51,185 @@ const QUERY_AXIS_RULES = [
   { axis: '지적 독립·역발상', terms: ['역발상', '독립', '편향', '반증', '제1원칙', '회의'] },
 ];
 
+const V2_WEIGHTS = {
+  verifiedCurator: 5.0,
+  boostKeyword: 3.0,
+  keyword: 2.0,
+  anchorOverlap: 2.0,
+  queryToken: 1.5,
+};
+
+function isCuratorOwnBook(book, curator) {
+  if (!book || !curator) return false;
+  if (Array.isArray(book.ownBookCurators) && book.ownBookCurators.includes(curator.id)) {
+    return true;
+  }
+  if (Array.isArray(curator.ownBookIds) && curator.ownBookIds.includes(book.id)) {
+    return true;
+  }
+  const author = (book.author || '').toLowerCase();
+  const name = (curator.name || '').trim().toLowerCase();
+  if (name && author.includes(name)) return true;
+  const aliases = Array.isArray(curator.aliases) ? curator.aliases : [];
+  return aliases.some((al) => al && author.includes(String(al).toLowerCase()));
+}
+
+function hasVerifiedEndorsement(book, curatorId) {
+  if (!book || !curatorId) return false;
+  if (Array.isArray(book.unverifiedCurators) && book.unverifiedCurators.includes(curatorId)) {
+    return false;
+  }
+  if (Array.isArray(book.verifiedCurators) && book.verifiedCurators.includes(curatorId)) {
+    return true;
+  }
+  const ev = book.curatorEvidence;
+  if (ev && typeof ev === 'object') {
+    const entry = Array.isArray(ev)
+      ? ev.find((item) => item?.curatorId === curatorId)
+      : ev[curatorId];
+    if (entry && (entry.sourceUrl || entry.url || entry.source || entry.note || entry.quote)) {
+      return true;
+    }
+  }
+  return false;
+}
+
+function evaluateBookMatchesV2({
+  books = [],
+  activeCuratorObjs = [],
+  selectedAnchorObjs = [],
+  selectedCurators = [],
+  customQuery = '',
+  extractedKeywords = [],
+  keywordModes = {},
+  statusFilter = 'ALL',
+  minMatchPercent = 0,
+  excludeCuratorBooks = false,
+}) {
+  const hasSelection =
+    selectedCurators.length > 0 ||
+    selectedAnchorObjs.length > 0 ||
+    customQuery.trim().length > 0;
+
+  if (!hasSelection) return [];
+
+  const anchorKeywords = new Set(
+    selectedAnchorObjs.flatMap((b) => b.keywords || [])
+  );
+
+  const excludedKeywords = Object.entries(keywordModes)
+    .filter(([, mode]) => mode === 'exclude')
+    .map(([kw]) => kw);
+
+  const boostedKeywords = Object.entries(keywordModes)
+    .filter(([, mode]) => mode === 'boost')
+    .map(([kw]) => kw);
+
+  const normalKeywords = extractedKeywords
+    .map((item) => (typeof item === 'string' ? item : item.keyword))
+    .filter((kw) => !boostedKeywords.includes(kw) && !excludedKeywords.includes(kw));
+
+  const queryTokens = customQuery
+    .trim()
+    .toLowerCase()
+    .split(/\s+/)
+    .filter(Boolean);
+
+  const maxPossibleScore = Math.max(
+    1,
+    selectedCurators.length * V2_WEIGHTS.verifiedCurator +
+      boostedKeywords.length * V2_WEIGHTS.boostKeyword +
+      Math.min(normalKeywords.length, 4) * V2_WEIGHTS.keyword +
+      (selectedAnchorObjs.length > 0 ? V2_WEIGHTS.anchorOverlap : 0) +
+      queryTokens.length * V2_WEIGHTS.queryToken
+  );
+
+  return books
+    .filter((book) => {
+      if (book.hasKoreanEdition === false) return false;
+      if (statusFilter !== 'ALL' && book.status !== statusFilter) return false;
+
+      const bookKws = book.keywords || [];
+      if (excludedKeywords.some((ex) => bookKws.includes(ex))) return false;
+
+      if (
+        excludeCuratorBooks &&
+        activeCuratorObjs.some((curator) => isCuratorOwnBook(book, curator))
+      ) {
+        return false;
+      }
+
+      return true;
+    })
+    .map((book) => {
+      const bookKws = book.keywords || [];
+      const candidateCurators = Array.from(
+        new Set([...(book.verifiedCurators || []), ...(book.curators || [])])
+      );
+
+      const verifiedCuratorIds = selectedCurators.filter(
+        (cid) => candidateCurators.includes(cid) && hasVerifiedEndorsement(book, cid)
+      );
+
+      const matchedOwnCurators = activeCuratorObjs.filter((curator) =>
+        isCuratorOwnBook(book, curator)
+      );
+
+      const boostMatches = bookKws.filter((kw) => boostedKeywords.includes(kw));
+      const keywordMatches = bookKws.filter((kw) => normalKeywords.includes(kw));
+      const anchorMatches = bookKws.filter((kw) => anchorKeywords.has(kw));
+
+      const haystack = `${book.title || ''} ${book.author || ''} ${book.reason || ''} ${bookKws.join(' ')} ${(book.focusTags || []).join(' ')} ${(book.shelves || []).join(' ')}`.toLowerCase();
+      const queryMatches = queryTokens.filter((token) => haystack.includes(token));
+
+      let matchType = 'axis_match';
+      if (verifiedCuratorIds.length > 0) {
+        matchType = 'verified';
+      } else if (matchedOwnCurators.length > 0) {
+        matchType = 'own_book';
+      }
+
+      const relevancePoints =
+        verifiedCuratorIds.length * V2_WEIGHTS.verifiedCurator +
+        boostMatches.length * V2_WEIGHTS.boostKeyword +
+        keywordMatches.length * V2_WEIGHTS.keyword +
+        (anchorMatches.length > 0 ? V2_WEIGHTS.anchorOverlap : 0) +
+        queryMatches.length * V2_WEIGHTS.queryToken;
+
+      const matchPercent =
+        relevancePoints > 0
+          ? Math.min(100, Math.round((relevancePoints / maxPossibleScore) * 100))
+          : 0;
+
+      const tieBreaker =
+        relevancePoints > 0 ? relevancePoints + ((book.goodreadsRating || 4.0) - 3.8) * 0.2 : 0;
+
+      const totalMatchedKeywords = boostMatches.length + keywordMatches.length;
+      const overlapSummaryParts = [];
+      if (verifiedCuratorIds.length > 0) overlapSummaryParts.push(`검증 추천 ${verifiedCuratorIds.length}`);
+      if (matchedOwnCurators.length > 0) overlapSummaryParts.push(`본인 저작`);
+      if (totalMatchedKeywords > 0) overlapSummaryParts.push(`사고 축 ${totalMatchedKeywords}`);
+
+      return {
+        ...book,
+        matchType,
+        verifiedCuratorIds,
+        matchedOwnCurators,
+        curatorMatches: verifiedCuratorIds.length,
+        keywordMatches: totalMatchedKeywords,
+        relevancePoints,
+        matchPercent,
+        tieBreaker,
+        overlapSummary: overlapSummaryParts.join(' · ') || '검색어 일치',
+      };
+    })
+    .filter((book) => book.relevancePoints > 0 && book.matchPercent >= minMatchPercent)
+    .sort((a, b) => {
+      if (b.tieBreaker !== a.tieBreaker) return b.tieBreaker - a.tieBreaker;
+      return b.verifiedCuratorIds.length - a.verifiedCuratorIds.length;
+    });
+}
+
 export default function BookGraphCurator() {
   const [selectedCurators, setSelectedCurators] = useState([]);
   const [selectedAnchors, setSelectedAnchors] = useState([]);
@@ -44,6 +239,7 @@ export default function BookGraphCurator() {
   const [activeBook, setActiveBook] = useState(null);
   const [showFocusTags, setShowFocusTags] = useState(true);
   const [minMatchPercent, setMinMatchPercent] = useState(30);
+  const [excludeCuratorBooks, setExcludeCuratorBooks] = useState(false);
 
   const visibleBooksPool = useMemo(() => {
     return MASTER_BOOKS_DB.filter((b) => b.hasKoreanEdition !== false);
@@ -111,85 +307,38 @@ export default function BookGraphCurator() {
       .map(([keyword, count]) => ({ keyword, count }));
   }, [selectedCurators, selectedAnchors, customQuery, anchorBooks]);
 
+  const activeCuratorObjs = useMemo(() => {
+    return CURATOR_POOL.filter((c) => selectedCurators.includes(c.id));
+  }, [selectedCurators]);
+
+  const selectedAnchorObjs = useMemo(() => {
+    return anchorBooks.filter((b) => selectedAnchors.includes(b.id));
+  }, [anchorBooks, selectedAnchors]);
+
   const rankedBooks = useMemo(() => {
-    if (!hasAnySelection) return [];
-
-    const excluded = Object.entries(keywordModes)
-      .filter(([, mode]) => mode === 'exclude')
-      .map(([kw]) => kw);
-
-    const boosted = Object.entries(keywordModes)
-      .filter(([, mode]) => mode === 'boost')
-      .map(([kw]) => kw);
-
-    const activeKeywords = extractedKeywords.map((ek) => ek.keyword);
-    const queryTerms = customQuery.trim()
-      ? customQuery.toLowerCase().split(/\s+/).filter(Boolean)
-      : [];
-
-    const maxPossiblePoints = Math.max(
-      1,
-      selectedCurators.length * 4.0 +
-        Math.min(activeKeywords.length, 4) * 1.8 +
-        boosted.length * 2.5 +
-        queryTerms.length * 1.5
-    );
-
-    return visibleBooksPool
-      .filter((book) => {
-        if (statusFilter !== 'ALL' && book.status !== statusFilter) return false;
-        const bookKws = book.keywords || [];
-        if (excluded.some((ex) => bookKws.includes(ex))) return false;
-        return true;
-      })
-      .map((book) => {
-        const bookKws = book.keywords || [];
-        const bookCurators = book.curators || [];
-        const curatorMatches = bookCurators.filter((c) => selectedCurators.includes(c)).length;
-        const keywordMatches = bookKws.filter((k) => activeKeywords.includes(k)).length;
-        const boostBonus = bookKws.filter((k) => boosted.includes(k)).length * 2.5;
-
-        let queryBonus = 0;
-        if (queryTerms.length > 0) {
-          const haystack = `${book.title} ${book.author} ${book.reason || ''} ${bookKws.join(' ')} ${(book.focusTags || []).join(' ')} ${(book.shelves || []).join(' ')}`.toLowerCase();
-          queryTerms.forEach((t) => {
-            if (haystack.includes(t)) queryBonus += 1.5;
-          });
-        }
-
-        const relevancePoints = curatorMatches * 4.0 + keywordMatches * 1.8 + boostBonus + queryBonus;
-        const rawPercent =
-          relevancePoints > 0
-            ? Math.min(100, Math.round((relevancePoints / maxPossiblePoints) * 100))
-            : 0;
-        const tieBreaker =
-          relevancePoints > 0 ? relevancePoints + ((book.goodreadsRating || 4.0) - 3.8) * 0.2 : 0;
-
-        const overlapSummaryParts = [];
-        if (curatorMatches > 0) overlapSummaryParts.push(`인물 ${curatorMatches}`);
-        if (keywordMatches > 0) overlapSummaryParts.push(`키워드 ${keywordMatches}`);
-
-        return {
-          ...book,
-          curatorMatches,
-          keywordMatches,
-          relevancePoints,
-          matchPercent: rawPercent,
-          tieBreaker,
-          overlapSummary: overlapSummaryParts.join(' · ') || '검색어 일치',
-        };
-      })
-      .filter((book) => book.relevancePoints > 0 && book.matchPercent >= minMatchPercent)
-      .sort((a, b) => b.tieBreaker - a.tieBreaker);
+    return evaluateBookMatchesV2({
+      books: visibleBooksPool,
+      activeCuratorObjs,
+      selectedAnchorObjs,
+      selectedCurators,
+      customQuery,
+      extractedKeywords,
+      keywordModes,
+      statusFilter,
+      minMatchPercent,
+      excludeCuratorBooks,
+    });
   }, [
-    hasAnySelection,
+    visibleBooksPool,
+    activeCuratorObjs,
+    selectedAnchorObjs,
     selectedCurators,
+    customQuery,
     extractedKeywords,
     keywordModes,
     statusFilter,
-    customQuery,
-    visibleBooksPool,
     minMatchPercent,
+    excludeCuratorBooks,
   ]);
 
   const applyPreset = (preset) => {
@@ -206,11 +355,13 @@ export default function BookGraphCurator() {
     setKeywordModes({});
     setStatusFilter('ALL');
     setMinMatchPercent(30);
+    setExcludeCuratorBooks(false);
   };
 
-  const activeCuratorObjs = useMemo(() => {
-    return CURATOR_POOL.filter((c) => selectedCurators.includes(c.id));
-  }, [selectedCurators]);
+  const getCuratorNames = (ids = []) =>
+    ids
+      .map((id) => CURATOR_POOL.find((c) => c.id === id)?.name)
+      .filter(Boolean);
 
   return (
     <div className="min-h-screen bg-stone-50 text-stone-900">
@@ -278,22 +429,36 @@ export default function BookGraphCurator() {
             </div>
 
             <div className="mt-4">
-              <div className="mb-2 flex items-center justify-between gap-2">
+              <div className="mb-2 flex flex-wrap items-center justify-between gap-2">
                 <span className="text-xs font-semibold text-stone-700">
                   인물 풀 ({selectedCurators.length}명 선택 / 전체 {CURATOR_POOL.length}명)
                 </span>
-                <button
-                  type="button"
-                  onClick={() => setShowFocusTags((prev) => !prev)}
-                  className={`inline-flex items-center gap-1 rounded-lg border px-2 py-1 text-[11px] font-medium transition ${
-                    showFocusTags
-                      ? 'border-amber-300 bg-amber-50 text-amber-900'
-                      : 'border-stone-200 bg-stone-50 text-stone-500 hover:bg-stone-100'
-                  }`}
-                >
-                  {showFocusTags ? <Eye className="h-3 w-3" /> : <EyeOff className="h-3 w-3" />}
-                  {showFocusTags ? '고유 태그 포함' : '고유 태그 미포함'}
-                </button>
+                <div className="flex flex-wrap items-center gap-1.5">
+                  <button
+                    type="button"
+                    onClick={() => setExcludeCuratorBooks((prev) => !prev)}
+                    className={`inline-flex items-center gap-1 rounded-lg border px-2 py-1 text-[11px] font-medium transition ${
+                      excludeCuratorBooks
+                        ? 'border-stone-900 bg-stone-900 text-white'
+                        : 'border-stone-200 bg-stone-50 text-stone-600 hover:bg-stone-100'
+                    }`}
+                  >
+                    <UserX className="h-3 w-3" />
+                    {excludeCuratorBooks ? '본인 책 제외 중' : '본인 책 포함 중'}
+                  </button>
+                  <button
+                    type="button"
+                    onClick={() => setShowFocusTags((prev) => !prev)}
+                    className={`inline-flex items-center gap-1 rounded-lg border px-2 py-1 text-[11px] font-medium transition ${
+                      showFocusTags
+                        ? 'border-amber-300 bg-amber-50 text-amber-900'
+                        : 'border-stone-200 bg-stone-50 text-stone-500 hover:bg-stone-100'
+                    }`}
+                  >
+                    {showFocusTags ? <Eye className="h-3 w-3" /> : <EyeOff className="h-3 w-3" />}
+                    {showFocusTags ? '고유 태그 포함' : '고유 태그 미포함'}
+                  </button>
+                </div>
               </div>
               <div className="flex flex-wrap gap-2">
                 {CURATOR_POOL.map((curator) => {
@@ -462,7 +627,13 @@ export default function BookGraphCurator() {
               <Info className="mt-0.5 h-3.5 w-3.5 shrink-0 text-stone-500" />
               <div>
                 <span className="font-semibold text-stone-800">매칭 기준 안내: </span>
-                현재 <strong>일치도 {minMatchPercent}% 이상</strong>인 도서만 표시합니다. 선택한 인물 연결 가중치와 공통 사고 축 일치도를 합산해 정렬하며, 키워드 <strong>강조</strong> 시 가산점이 더해지고 <strong>제외</strong> 시 해당 키워드 도서가 빠집니다.
+                현재 <strong>일치도 {minMatchPercent}% 이상</strong>인 도서만 표시합니다. 실제 추천 기록이 확인된 <strong>검증된 추천</strong>과 <strong>사고 축 일치</strong>·<strong>본인 저작</strong>을 구분해 계산하며, 키워드 <strong>강조</strong> 시 가산점이 더해지고 <strong>제외</strong> 시 해당 키워드 도서가 빠집니다.
+                {excludeCuratorBooks && (
+                  <>
+                    {' '}
+                    선택한 추천자 <strong>본인 책은 제외</strong> 중입니다.
+                  </>
+                )}
               </div>
             </div>
           </div>
@@ -487,67 +658,79 @@ export default function BookGraphCurator() {
             </div>
           ) : (
             <div className="space-y-3">
-              {rankedBooks.map((book) => (
-                <article
-                  key={book.id}
-                  onClick={() => setActiveBook(book)}
-                  className="cursor-pointer rounded-2xl border border-stone-200 bg-white p-5 shadow-sm transition hover:border-stone-400"
-                >
-                  <div className="flex flex-wrap items-start justify-between gap-2">
-                    <div>
-                      <div className="flex flex-wrap items-center gap-2">
-                        <h3 className="font-editorial text-base font-bold text-stone-900">{book.title}</h3>
-                        <span
-                          className={`rounded-full border px-2.5 py-0.5 text-[11px] font-medium ${
-                            STATUS_BADGE[book.status] || 'bg-stone-100 text-stone-700'
-                          }`}
-                        >
-                          {book.status}
-                        </span>
-                      </div>
-                      <p className="mt-0.5 text-xs text-stone-500">
-                        {book.author} · {book.publisher} ({book.year}) · Goodreads ★ {book.goodreadsRating}
-                      </p>
-                    </div>
-                    <div className="text-right">
-                      <span className="font-editorial inline-block rounded-lg bg-stone-100 px-2.5 py-1 text-xs font-bold text-stone-800">
-                        일치도 {book.matchPercent}%
-                      </span>
-                      <div className="mt-1 text-[11px] text-stone-500">{book.overlapSummary}</div>
-                    </div>
-                  </div>
+              {rankedBooks.map((book) => {
+                const matchBadge = MATCH_TYPE_BADGE[book.matchType] || MATCH_TYPE_BADGE.axis_match;
+                const verifiedNames = getCuratorNames(book.verifiedCuratorIds);
 
-                  {book.reason && (
-                    <p className="mt-3 text-sm leading-relaxed text-stone-700">{book.reason}</p>
-                  )}
-
-                  <div className="mt-3 flex flex-wrap items-center justify-between gap-2">
-                    <div className="flex flex-wrap gap-1.5">
-                      {(book.keywords || []).map((kw) => (
-                        <span
-                          key={kw}
-                          className="rounded-md bg-stone-100 px-2 py-0.5 text-[11px] font-medium text-stone-700"
-                        >
-                          #{kw}
-                        </span>
-                      ))}
-                      {showFocusTags &&
-                        Array.isArray(book.focusTags) &&
-                        book.focusTags.map((ft) => (
+                return (
+                  <article
+                    key={book.id}
+                    onClick={() => setActiveBook(book)}
+                    className="cursor-pointer rounded-2xl border border-stone-200 bg-white p-5 shadow-sm transition hover:border-stone-400"
+                  >
+                    <div className="flex flex-wrap items-start justify-between gap-2">
+                      <div>
+                        <div className="flex flex-wrap items-center gap-2">
+                          <h3 className="font-editorial text-base font-bold text-stone-900">{book.title}</h3>
                           <span
-                            key={ft}
-                            className="rounded-md bg-amber-50 border border-amber-200 px-2 py-0.5 text-[11px] font-medium text-amber-900"
+                            className={`rounded-full border px-2.5 py-0.5 text-[11px] font-medium ${
+                              STATUS_BADGE[book.status] || 'bg-stone-100 text-stone-700'
+                            }`}
                           >
-                            #{ft}
+                            {book.status}
+                          </span>
+                          <span
+                            className={`rounded-full border px-2.5 py-0.5 text-[11px] font-medium ${matchBadge.className}`}
+                          >
+                            {book.matchType === 'verified' && verifiedNames.length > 0
+                              ? `${matchBadge.label} · ${verifiedNames.join(', ')}`
+                              : matchBadge.label}
+                          </span>
+                        </div>
+                        <p className="mt-0.5 text-xs text-stone-500">
+                          {book.author} · {book.publisher} ({book.year}) · Goodreads ★ {book.goodreadsRating}
+                        </p>
+                      </div>
+                      <div className="text-right">
+                        <span className="font-editorial inline-block rounded-lg bg-stone-100 px-2.5 py-1 text-xs font-bold text-stone-800">
+                          일치도 {book.matchPercent}%
+                        </span>
+                        <div className="mt-1 text-[11px] text-stone-500">{book.overlapSummary}</div>
+                      </div>
+                    </div>
+
+                    {book.reason && (
+                      <p className="mt-3 text-sm leading-relaxed text-stone-700">{book.reason}</p>
+                    )}
+
+                    <div className="mt-3 flex flex-wrap items-center justify-between gap-2">
+                      <div className="flex flex-wrap gap-1.5">
+                        {(book.keywords || []).map((kw) => (
+                          <span
+                            key={kw}
+                            className="rounded-md bg-stone-100 px-2 py-0.5 text-[11px] font-medium text-stone-700"
+                          >
+                            #{kw}
                           </span>
                         ))}
+                        {showFocusTags &&
+                          Array.isArray(book.focusTags) &&
+                          book.focusTags.map((ft) => (
+                            <span
+                              key={ft}
+                              className="rounded-md bg-amber-50 border border-amber-200 px-2 py-0.5 text-[11px] font-medium text-amber-900"
+                            >
+                              #{ft}
+                            </span>
+                          ))}
+                      </div>
+                      <span className="inline-flex items-center gap-1 text-xs font-medium text-stone-500">
+                        상세 보기 <ExternalLink className="h-3 w-3" />
+                      </span>
                     </div>
-                    <span className="inline-flex items-center gap-1 text-xs font-medium text-stone-500">
-                      상세 보기 <ExternalLink className="h-3 w-3" />
-                    </span>
-                  </div>
-                </article>
-              ))}
+                  </article>
+                );
+              })}
             </div>
           )}
         </section>
@@ -558,13 +741,24 @@ export default function BookGraphCurator() {
           <div className="w-full max-w-lg rounded-2xl bg-white p-6 shadow-xl">
             <div className="flex items-start justify-between gap-4">
               <div>
-                <span
-                  className={`inline-block rounded-full border px-2.5 py-0.5 text-xs font-medium ${
-                    STATUS_BADGE[activeBook.status] || 'bg-stone-100 text-stone-700'
-                  }`}
-                >
-                  {activeBook.status}
-                </span>
+                <div className="flex flex-wrap items-center gap-1.5">
+                  <span
+                    className={`inline-block rounded-full border px-2.5 py-0.5 text-xs font-medium ${
+                      STATUS_BADGE[activeBook.status] || 'bg-stone-100 text-stone-700'
+                    }`}
+                  >
+                    {activeBook.status}
+                  </span>
+                  {activeBook.matchType && (
+                    <span
+                      className={`inline-block rounded-full border px-2.5 py-0.5 text-xs font-medium ${
+                        (MATCH_TYPE_BADGE[activeBook.matchType] || MATCH_TYPE_BADGE.axis_match).className
+                      }`}
+                    >
+                      {(MATCH_TYPE_BADGE[activeBook.matchType] || MATCH_TYPE_BADGE.axis_match).label}
+                    </span>
+                  )}
+                </div>
                 <h3 className="font-editorial mt-2 text-xl font-bold text-stone-900">{activeBook.title}</h3>
                 <p className="text-xs text-stone-500">
                   {activeBook.author} · {activeBook.publisher} ({activeBook.year}) · Goodreads ★{' '}
@@ -587,6 +781,22 @@ export default function BookGraphCurator() {
 
             {activeBook.reason && (
               <p className="mt-4 text-sm leading-relaxed text-stone-700">{activeBook.reason}</p>
+            )}
+
+            {Array.isArray(activeBook.verifiedCurators) && activeBook.verifiedCurators.length > 0 && (
+              <div className="mt-4">
+                <div className="text-xs font-semibold text-stone-500">검증된 추천 인물</div>
+                <div className="mt-1.5 flex flex-wrap gap-1.5">
+                  {getCuratorNames(activeBook.verifiedCurators).map((name) => (
+                    <span
+                      key={name}
+                      className="rounded-md border border-sky-200 bg-sky-50 px-2 py-0.5 text-xs font-medium text-sky-800"
+                    >
+                      {name}
+                    </span>
+                  ))}
+                </div>
+              </div>
             )}
 
             {showFocusTags && Array.isArray(activeBook.focusTags) && activeBook.focusTags.length > 0 && (
