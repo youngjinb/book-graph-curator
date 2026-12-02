@@ -246,7 +246,7 @@ export default function BookGraphCurator() {
   }, []);
 
   const anchorBooks = useMemo(() => {
-    const pickedIds = ['kr-9', 'kr-69', 'kr-17', 'kr-2'];
+    const pickedIds = ['kr-14', 'kr-40', 'kr-172', 'kr-11', 'kr-17'];
     const found = pickedIds
       .map((id) => visibleBooksPool.find((b) => b.id === id))
       .filter(Boolean);
