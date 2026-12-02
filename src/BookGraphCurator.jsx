@@ -16,6 +16,7 @@ import {
   EyeOff,
   SlidersHorizontal,
   Info,
+  UserX,
 } from 'lucide-react';
 import { CURATOR_POOL, MASTER_BOOKS_DB, PRESETS } from './data/booksData';
 
@@ -35,6 +36,21 @@ const QUERY_AXIS_RULES = [
   { axis: '지적 독립·역발상', terms: ['역발상', '독립', '편향', '반증', '제1원칙', '회의'] },
 ];
 
+function isCuratorOwnBook(book, curator) {
+  if (!book || !curator) return false;
+  if (Array.isArray(book.ownBookCurators) && book.ownBookCurators.includes(curator.id)) {
+    return true;
+  }
+  if (Array.isArray(curator.ownBookIds) && curator.ownBookIds.includes(book.id)) {
+    return true;
+  }
+  const author = (book.author || '').toLowerCase();
+  const name = (curator.name || '').trim().toLowerCase();
+  if (name && author.includes(name)) return true;
+  const aliases = Array.isArray(curator.aliases) ? curator.aliases : [];
+  return aliases.some((al) => al && author.includes(String(al).toLowerCase()));
+}
+
 export default function BookGraphCurator() {
   const [selectedCurators, setSelectedCurators] = useState([]);
   const [selectedAnchors, setSelectedAnchors] = useState([]);
@@ -44,6 +60,7 @@ export default function BookGraphCurator() {
   const [activeBook, setActiveBook] = useState(null);
   const [showFocusTags, setShowFocusTags] = useState(true);
   const [minMatchPercent, setMinMatchPercent] = useState(30);
+  const [excludeCuratorBooks, setExcludeCuratorBooks] = useState(false);
 
   const visibleBooksPool = useMemo(() => {
     return MASTER_BOOKS_DB.filter((b) => b.hasKoreanEdition !== false);
@@ -111,6 +128,10 @@ export default function BookGraphCurator() {
       .map(([keyword, count]) => ({ keyword, count }));
   }, [selectedCurators, selectedAnchors, customQuery, anchorBooks]);
 
+  const activeCuratorObjs = useMemo(() => {
+    return CURATOR_POOL.filter((c) => selectedCurators.includes(c.id));
+  }, [selectedCurators]);
+
   const rankedBooks = useMemo(() => {
     if (!hasAnySelection) return [];
 
@@ -140,6 +161,12 @@ export default function BookGraphCurator() {
         if (statusFilter !== 'ALL' && book.status !== statusFilter) return false;
         const bookKws = book.keywords || [];
         if (excluded.some((ex) => bookKws.includes(ex))) return false;
+        if (
+          excludeCuratorBooks &&
+          activeCuratorObjs.some((curator) => isCuratorOwnBook(book, curator))
+        ) {
+          return false;
+        }
         return true;
       })
       .map((book) => {
@@ -184,12 +211,14 @@ export default function BookGraphCurator() {
   }, [
     hasAnySelection,
     selectedCurators,
+    activeCuratorObjs,
     extractedKeywords,
     keywordModes,
     statusFilter,
     customQuery,
     visibleBooksPool,
     minMatchPercent,
+    excludeCuratorBooks,
   ]);
 
   const applyPreset = (preset) => {
@@ -206,11 +235,8 @@ export default function BookGraphCurator() {
     setKeywordModes({});
     setStatusFilter('ALL');
     setMinMatchPercent(30);
+    setExcludeCuratorBooks(false);
   };
-
-  const activeCuratorObjs = useMemo(() => {
-    return CURATOR_POOL.filter((c) => selectedCurators.includes(c.id));
-  }, [selectedCurators]);
 
   return (
     <div className="min-h-screen bg-stone-50 text-stone-900">
@@ -278,22 +304,36 @@ export default function BookGraphCurator() {
             </div>
 
             <div className="mt-4">
-              <div className="mb-2 flex items-center justify-between gap-2">
+              <div className="mb-2 flex flex-wrap items-center justify-between gap-2">
                 <span className="text-xs font-semibold text-stone-700">
                   인물 풀 ({selectedCurators.length}명 선택 / 전체 {CURATOR_POOL.length}명)
                 </span>
-                <button
-                  type="button"
-                  onClick={() => setShowFocusTags((prev) => !prev)}
-                  className={`inline-flex items-center gap-1 rounded-lg border px-2 py-1 text-[11px] font-medium transition ${
-                    showFocusTags
-                      ? 'border-amber-300 bg-amber-50 text-amber-900'
-                      : 'border-stone-200 bg-stone-50 text-stone-500 hover:bg-stone-100'
-                  }`}
-                >
-                  {showFocusTags ? <Eye className="h-3 w-3" /> : <EyeOff className="h-3 w-3" />}
-                  {showFocusTags ? '고유 태그 포함' : '고유 태그 미포함'}
-                </button>
+                <div className="flex flex-wrap items-center gap-1.5">
+                  <button
+                    type="button"
+                    onClick={() => setExcludeCuratorBooks((prev) => !prev)}
+                    className={`inline-flex items-center gap-1 rounded-lg border px-2 py-1 text-[11px] font-medium transition ${
+                      excludeCuratorBooks
+                        ? 'border-stone-900 bg-stone-900 text-white'
+                        : 'border-stone-200 bg-stone-50 text-stone-600 hover:bg-stone-100'
+                    }`}
+                  >
+                    <UserX className="h-3 w-3" />
+                    {excludeCuratorBooks ? '본인 책 제외 중' : '본인 책 포함 중'}
+                  </button>
+                  <button
+                    type="button"
+                    onClick={() => setShowFocusTags((prev) => !prev)}
+                    className={`inline-flex items-center gap-1 rounded-lg border px-2 py-1 text-[11px] font-medium transition ${
+                      showFocusTags
+                        ? 'border-amber-300 bg-amber-50 text-amber-900'
+                        : 'border-stone-200 bg-stone-50 text-stone-500 hover:bg-stone-100'
+                    }`}
+                  >
+                    {showFocusTags ? <Eye className="h-3 w-3" /> : <EyeOff className="h-3 w-3" />}
+                    {showFocusTags ? '고유 태그 포함' : '고유 태그 미포함'}
+                  </button>
+                </div>
               </div>
               <div className="flex flex-wrap gap-2">
                 {CURATOR_POOL.map((curator) => {
@@ -463,6 +503,12 @@ export default function BookGraphCurator() {
               <div>
                 <span className="font-semibold text-stone-800">매칭 기준 안내: </span>
                 현재 <strong>일치도 {minMatchPercent}% 이상</strong>인 도서만 표시합니다. 선택한 인물 연결 가중치와 공통 사고 축 일치도를 합산해 정렬하며, 키워드 <strong>강조</strong> 시 가산점이 더해지고 <strong>제외</strong> 시 해당 키워드 도서가 빠집니다.
+                {excludeCuratorBooks && (
+                  <>
+                    {' '}
+                    선택한 추천자 <strong>본인 책은 제외</strong> 중입니다.
+                  </>
+                )}
               </div>
             </div>
           </div>
